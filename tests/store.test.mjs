@@ -313,6 +313,48 @@ test('failed catalog persistence keeps the exact saved copy and usable session, 
   assert.equal(retried.store.user().id, 1);
 });
 
+test('THPT refresh adds maps, photos and corrected links without replacing saved work', async () => {
+  const legacy = structuredClone(seed);
+  for (const [name, rows] of Object.entries(legacy)) if (Array.isArray(rows)) {
+    legacy[name] = rows.filter(row => row.catalog !== 'thpt-vn-v1');
+    for (const row of legacy[name]) {
+      if (!row.catalog) delete row.grades;
+      if (row.previousImage) row.image = row.previousImage;
+      if (row.previousSource) row.source = row.previousSource;
+      if (row.scope === 'world' && ['events', 'courses'].includes(name)) row.image = '';
+      for (const key of ['imageAlt', 'previousImage', 'previousSource', 'locator']) delete row[key];
+    }
+  }
+  legacy.seedCatalogs = ['world-history-v1'];
+  legacy.contentVersion = 'world-history-v1';
+  legacy.events[3].image = '/assets/photos/teacher.jpg';
+  legacy.events[4].archived = true;
+  legacy.events[5].desc = 'Nội dung đã chỉnh sửa';
+  legacy.events[6].updatedAt = '2026-12-29T07:01:00Z';
+  const storage = memoryStorage();
+  storage.setItem('timeline:data:v1', JSON.stringify(legacy));
+  storage.setItem('timeline:user:v1', '2');
+  const { store } = await fresh(storage);
+  assert.equal(store.all('events').length, seed.events.length);
+  assert.equal(store.user().id, 2);
+  assert.deepEqual(store.all('progress'), legacy.progress);
+  assert.deepEqual(store.all('quizResults'), legacy.quizResults);
+  assert.deepEqual(store.find('events', 1).grades, [11]);
+  assert.equal(store.find('events', 2).image, '');
+  assert.equal(store.find('events', 3).image, seed.events[2].image);
+  assert.equal(store.find('events', 4).image, legacy.events[3].image);
+  for (const i of [4, 5, 6]) assert.deepEqual(store.find('events', i + 1), legacy.events[i]);
+  for (const event of worldRows(seed.events)) {
+    const row = store.find('events', event.id);
+    assert.equal(row.source, event.source);
+    assert.equal(row.image, event.image);
+    assert.deepEqual(row.locator, event.locator);
+  }
+  for (const course of worldRows(seed.courses)) assert.equal(store.find('courses', course.id).image, course.image);
+  assert.equal((await fresh(storage)).store.exportData(), store.exportData());
+  function worldRows(rows) { return rows.filter(row => row.scope === 'world'); }
+});
+
 test('explicit imports retain their chosen catalog and receive only genuinely newer releases', async () => {
   const { legacy, template } = catalogFixture();
   const { store, storage } = await fresh(memoryStorage(), template);

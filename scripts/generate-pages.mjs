@@ -1,7 +1,7 @@
 import { writeFile, mkdir } from 'node:fs/promises';
 const pages = {
   'index':'Lịch sử, một hành trình sống động', 'visitor-preview':'Khám phá trục thời gian', 'login':'Đăng nhập', 'register':'Đăng ký', 'forgot-password':'Khôi phục tài khoản',
-  'student-dashboard':'Màn hình chính', 'student-timeline':'Trục thời gian', 'student-causality':'Sơ đồ nhân quả', 'student-quiz':'Quiz ôn tập', 'student-submission':'Được giao', 'student-courses':'Khóa học', 'student-feed':'Bảng tin',
+  'student-dashboard':'Màn hình chính', 'student-timeline':'Trục thời gian', 'student-causality':'Sơ đồ nhân quả', 'student-quiz':'Trắc nghiệm ôn tập', 'student-submission':'Được giao', 'student-courses':'Khóa học', 'student-feed':'Bảng tin',
   'teacher-dashboard':'Màn hình chính', 'teacher-event-manage':'Quản lý sự kiện', 'teacher-timeline-build':'Dựng trục thời gian', 'teacher-causality-build':'Dựng sơ đồ nhân quả', 'teacher-assignment':'Bài tập', 'teacher-exams':'Đề thi', 'teacher-classes':'Quản lý lớp', 'teacher-questions':'Ngân hàng câu hỏi', 'teacher-courses':'Khóa học', 'teacher-library':'Kho nội dung', 'teacher-feed':'Bảng tin lớp',
   'admin-dashboard':'Tổng quan hệ thống', 'admin-user-management':'Quản lý tài khoản', 'admin-config':'Cấu hình & giai đoạn', 'profile':'Hồ sơ cá nhân', 'settings':'Cài đặt', 'notifications':'Thông báo', 'trash':'Thùng rác', '403':'Không có quyền truy cập', '404':'Không tìm thấy trang'
 };

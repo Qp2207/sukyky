@@ -125,7 +125,10 @@
       "image": "/assets/photos/history-1.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        11
+      ]
     },
     {
       "id": 2,
@@ -137,7 +140,10 @@
       "image": "/assets/photos/history-2.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 3,
@@ -149,7 +155,10 @@
       "image": "/assets/photos/history-4.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 4,
@@ -161,7 +170,10 @@
       "image": "/assets/photos/history-5.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 5,
@@ -173,7 +185,10 @@
       "image": "/assets/photos/history-6.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": "world-period-civilizations",
@@ -312,6 +327,132 @@
       "description": "Theo dõi quá trình liên kết từ ngành kinh tế đến các thiết chế chung; phân biệt các cộng đồng châu Âu, EU và khu vực đồng euro.",
       "color": "#6d87ab",
       "image": ""
+    },
+    {
+      "id": "vn-period-co-dai",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "name": "Văn minh trên đất nước Việt Nam",
+      "startYear": -500,
+      "endYear": 700,
+      "description": "Từ trống đồng đến đền tháp, tìm hiểu cư dân từng vùng qua hiện vật họ để lại.",
+      "color": "#94702e",
+      "image": "/assets/photos/thpt-61.jpg",
+      "imageAlt": "Trống đồng Sông Đà thuộc văn hóa Đông Sơn"
+    },
+    {
+      "id": "vn-period-dai-viet",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "name": "Văn minh Đại Việt và truyền thống hiếu học",
+      "startYear": 1010,
+      "endYear": 1484,
+      "description": "Tìm hiểu cách kinh đô, trường học, khoa thi và bia đá phản ánh đời sống văn hóa Đại Việt.",
+      "color": "#94702e",
+      "image": "/assets/photos/thpt-59.jpg",
+      "imageAlt": "Khuê Văn Các trong khu di tích Văn Miếu – Quốc Tử Giám ngày nay"
+    },
+    {
+      "id": "vn-period-giu-nuoc",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "name": "Khởi nghĩa và chiến tranh bảo vệ Tổ quốc",
+      "startYear": 40,
+      "endYear": 1288,
+      "description": "Phân biệt đấu tranh giành quyền tự chủ với kháng chiến bảo vệ một quốc gia độc lập.",
+      "color": "#28706b",
+      "image": "/assets/photos/thpt-56.jpg",
+      "imageAlt": "Tranh dân gian Đông Hồ về Hai Bà Trưng"
+    },
+    {
+      "id": "vn-period-cai-cach",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "name": "Ba cuộc cải cách trong lịch sử Việt Nam",
+      "startYear": 1397,
+      "endYear": 1832,
+      "description": "So sánh bối cảnh, biện pháp và tác dụng của các cải cách thời Hồ, Lê sơ và Nguyễn.",
+      "color": "#28706b",
+      "image": "/assets/photos/thpt-91.jpg",
+      "imageAlt": "Cổng Nam Thành Nhà Hồ ở Thanh Hóa"
+    },
+    {
+      "id": "vn-period-lam-son",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "name": "Từ khởi nghĩa Lam Sơn đến phong trào Tây Sơn",
+      "startYear": 1418,
+      "endYear": 1789,
+      "description": "Đọc diễn biến của hai phong trào, phân biệt nhiệm vụ giành độc lập và bảo vệ đất nước.",
+      "color": "#28706b",
+      "image": "/assets/photos/thpt-64.jpg",
+      "imageAlt": "Tượng Quang Trung tại bảo tàng ở Bình Định"
+    },
+    {
+      "id": "vn-period-khang-chien",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "name": "Từ độc lập đến hòa bình và thống nhất",
+      "startYear": 1945,
+      "endYear": 1975,
+      "description": "Đối chiếu diễn biến trên chiến trường với hoạt động ngoại giao từ năm 1945 đến năm 1975.",
+      "color": "#9e2435",
+      "image": "/assets/photos/history-4.jpg",
+      "imageAlt": "Lăng Chủ tịch Hồ Chí Minh, Quảng trường Ba Đình, Hà Nội (2022)"
+    },
+    {
+      "id": "vn-period-hoi-nhap",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "name": "Việt Nam sau năm 1975, Đổi mới và hội nhập",
+      "startYear": 1976,
+      "endYear": 2007,
+      "description": "Phân biệt thống nhất về mặt nhà nước, đổi mới kinh tế và mở rộng quan hệ đối ngoại.",
+      "color": "#9e2435",
+      "image": "/assets/photos/history-6.jpg",
+      "imageAlt": "Dinh Độc Lập tại Thành phố Hồ Chí Minh, di tích gắn với ngày 30/04/1975"
     }
   ],
   "events": [
@@ -329,7 +470,17 @@
       "status": "published",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "imageAlt": "Thành Điện Hải, Đà Nẵng (ảnh chụp di tích hiện nay)",
+      "grades": [
+        11
+      ],
+      "locator": {
+        "region": "vn",
+        "place": "Đà Nẵng",
+        "x": 53.0,
+        "y": 49.71
+      }
     },
     {
       "id": 2,
@@ -339,13 +490,24 @@
       "date": "1930-02-03",
       "desc": "Hội nghị hợp nhất các tổ chức cộng sản do Nguyễn Ái Quốc chủ trì diễn ra đầu năm 1930 tại Hương Cảng. Ngày 3/2 được lấy làm ngày thành lập Đảng.",
       "significance": "Thống nhất tổ chức lãnh đạo và đường lối của cách mạng Việt Nam.",
-      "image": "/assets/photos/history-2.jpg",
+      "image": "",
       "location": "Hương Cảng",
       "source": "https://baotanglichsu.vn/VI/Articles/3097/15722/ky-niem-84-nam-thanh-lap-djang-cong-san-viet-nam-3-2-1930-3-2-2014-con-dau-cua-djang-cong-san-djong-duong.html",
       "status": "published",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "imageAlt": "",
+      "grades": [
+        12
+      ],
+      "locator": {
+        "region": "vn",
+        "place": "Hương Cảng",
+        "x": 67.92,
+        "y": 23.67
+      },
+      "previousImage": "/assets/photos/history-2.jpg"
     },
     {
       "id": 3,
@@ -355,13 +517,24 @@
       "date": "1941-05-19",
       "desc": "Ngày 19/5/1941, Việt Nam Độc lập Đồng minh, gọi tắt là Việt Minh, được thành lập để tập hợp lực lượng đấu tranh giành độc lập.",
       "significance": "Mở rộng khối đoàn kết dân tộc và chuẩn bị lực lượng giành chính quyền.",
-      "image": "/assets/photos/history-3.jpg",
+      "image": "/assets/photos/thpt-68.jpg",
       "location": "Cao Bằng",
       "source": "https://luutru.gov.vn/tin-tong-hop/chuong-trinh-viet-minh-van-kien-lich-su-quan-trong-gop-phan-lam-nen-thang-loi-cua-cach-mang-thang-tam-nam-1945.htm",
       "status": "published",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "imageAlt": "Di tích Pác Bó, Cao Bằng, nơi gắn với hoạt động cách mạng năm 1941",
+      "grades": [
+        12
+      ],
+      "locator": {
+        "region": "vn",
+        "place": "Pác Bó",
+        "x": 47.62,
+        "y": 20.92
+      },
+      "previousImage": "/assets/photos/history-3.jpg"
     },
     {
       "id": 4,
@@ -371,13 +544,24 @@
       "date": "1945-08-19",
       "desc": "Ngày 19/8/1945, khởi nghĩa giành chính quyền tại Hà Nội thắng lợi, một dấu mốc tiêu biểu của Cách mạng tháng Tám.",
       "significance": "Góp phần thúc đẩy làn sóng giành chính quyền trong cả nước.",
-      "image": "/assets/photos/history-4.jpg",
+      "image": "/assets/photos/thpt-90.jpg",
       "location": "Hà Nội",
       "source": "https://baotanglichsu.vn/VI/Articles/3096/71018/ky-niem-74-nam-cach-mang-thang-tam-thanh-cong-19-8-1945-19-8-2019-tu-ve-ha-noi-trong-nhung-ngay-thang-tam-lich-su.html",
       "status": "published",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "imageAlt": "Nhân dân trước Bắc Bộ phủ trong cuộc khởi nghĩa ở Hà Nội ngày 19/08/1945",
+      "grades": [
+        12
+      ],
+      "locator": {
+        "region": "vn",
+        "place": "Hà Nội",
+        "x": 47.12,
+        "y": 29.04
+      },
+      "previousImage": "/assets/photos/history-4.jpg"
     },
     {
       "id": 5,
@@ -393,7 +577,17 @@
       "status": "published",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "imageAlt": "Lăng Chủ tịch Hồ Chí Minh, Quảng trường Ba Đình, Hà Nội (2022)",
+      "grades": [
+        12
+      ],
+      "locator": {
+        "region": "vn",
+        "place": "Quảng trường Ba Đình",
+        "x": 47.1,
+        "y": 29.0
+      }
     },
     {
       "id": 6,
@@ -409,7 +603,17 @@
       "status": "published",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "imageAlt": "Tượng đài chiến thắng Điện Biên Phủ (2007)",
+      "grades": [
+        12
+      ],
+      "locator": {
+        "region": "vn",
+        "place": "Điện Biên Phủ",
+        "x": 40.03,
+        "y": 27.54
+      }
     },
     {
       "id": 7,
@@ -419,13 +623,24 @@
       "date": "1954-07-21",
       "desc": "Các văn kiện Genève năm 1954 đặt cơ sở đình chỉ chiến sự tại Việt Nam và Đông Dương; Tuyên bố cuối cùng được công bố ngày 21/7/1954.",
       "significance": "Bước ngoặt ngoại giao, tạo bối cảnh mới sau cuộc kháng chiến chống Pháp.",
-      "image": "/assets/photos/history-5.jpg",
+      "image": "",
       "location": "Genève, Thụy Sĩ",
       "source": "https://luutru.gov.vn/hiep-dinh-gionevo-va-loi-keu-goi-ngay-22-7-1954-cua-chu-tich-ho-chi-minh-sau-khi-hiep-dinh-gionevo-duoc-ky-ket.htm",
       "status": "published",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "imageAlt": "",
+      "grades": [
+        12
+      ],
+      "locator": {
+        "region": "europe",
+        "place": "Genève",
+        "x": 40.37,
+        "y": 60.56
+      },
+      "previousImage": "/assets/photos/history-5.jpg"
     },
     {
       "id": 8,
@@ -441,7 +656,17 @@
       "status": "published",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "imageAlt": "Dinh Độc Lập, Thành phố Hồ Chí Minh (2019)",
+      "grades": [
+        12
+      ],
+      "locator": {
+        "region": "vn",
+        "place": "Sài Gòn",
+        "x": 49.25,
+        "y": 71.75
+      }
     },
     {
       "id": "world-event-001",
@@ -462,8 +687,16 @@
       "significance": "Chữ viết giúp lưu giữ thông tin và mở rộng khả năng tổ chức xã hội.",
       "image": "",
       "location": "Lưỡng Hà",
-      "source": "https://www.metmuseum.org/essays/cuneiform",
-      "status": "published"
+      "source": "https://www.loc.gov/exhibitions/treasures-from-the-library-of-congress/about-this-exhibition/guiding-memory/learning-an-ancient-system-of-writing/",
+      "status": "published",
+      "imageAlt": "",
+      "locator": {
+        "region": "east",
+        "place": "Lưỡng Hà",
+        "x": 50.72,
+        "y": 40.54
+      },
+      "previousSource": "https://www.metmuseum.org/essays/cuneiform"
     },
     {
       "id": "world-event-002",
@@ -482,10 +715,17 @@
       "datePrecision": "century",
       "desc": "Đại Kim tự tháp tại Giza là lăng mộ của pharaon Khufu thuộc Vương triều IV. Công trình phản ánh năng lực tổ chức lao động, đo đạc và xây dựng của Ai Cập cổ đại.",
       "significance": "Kiến trúc là một nguồn tư liệu để tìm hiểu nhà nước và tín ngưỡng Ai Cập.",
-      "image": "",
+      "image": "/assets/photos/thpt-2.jpg",
       "location": "Giza, Ai Cập",
       "source": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "Đại Kim tự tháp Khufu tại Giza",
+      "locator": {
+        "region": "east",
+        "place": "Giza",
+        "x": 30.62,
+        "y": 46.0
+      }
     },
     {
       "id": "world-event-003",
@@ -504,10 +744,17 @@
       "datePrecision": "century",
       "desc": "Athens xây dựng nhiều công trình quan trọng trên Acropolis trong thế kỉ V TCN, nổi bật là đền Parthenon. Cần phân biệt dấu tích kiến trúc với toàn bộ lịch sử của nền dân chủ Athens.",
       "significance": "Di sản cho thấy thành tựu nghệ thuật, kiến trúc và đời sống tôn giáo Hy Lạp.",
-      "image": "",
+      "image": "/assets/photos/thpt-0.jpg",
       "location": "Athens, Hy Lạp",
       "source": "https://whc.unesco.org/en/list/404/",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "Quần thể Acropolis ở Athens về đêm",
+      "locator": {
+        "region": "europe",
+        "place": "Athens",
+        "x": 59.49,
+        "y": 83.42
+      }
     },
     {
       "id": "world-event-004",
@@ -526,10 +773,17 @@
       "datePrecision": "year",
       "desc": "Tần Thủy Hoàng thống nhất các nước thời Chiến Quốc, thiết lập đế chế Tần. Quá trình củng cố quyền lực đi kèm các biện pháp thống nhất quản lí trên lãnh thổ rộng lớn.",
       "significance": "Đánh dấu bước hình thành nhà nước quân chủ thống nhất ở Trung Hoa.",
-      "image": "",
+      "image": "/assets/photos/thpt-8.jpg",
       "location": "Trung Hoa",
       "source": "https://whc.unesco.org/en/list/441/",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "Đội quân đất nung tại lăng Tần Thủy Hoàng, Tây An",
+      "locator": {
+        "region": "asia",
+        "place": "Hàm Dương",
+        "x": 55.04,
+        "y": 47.23
+      }
     },
     {
       "id": "world-event-005",
@@ -548,10 +802,17 @@
       "datePrecision": "century",
       "desc": "Nalanda hình thành ở vùng Bihar và trở thành trung tâm học thuật Phật giáo có ảnh hưởng rộng. Khu di tích phản ánh truyền thống giảng dạy, nghiên cứu và giao lưu tri thức lâu dài tại Nam Á.",
       "significance": "Làm rõ vai trò của giáo dục và giao lưu văn hóa trong văn minh Ấn Độ.",
-      "image": "",
+      "image": "/assets/photos/thpt-12.jpg",
       "location": "Bihar, Ấn Độ",
       "source": "https://whc.unesco.org/en/list/1502/",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "Phế tích đền số 3 tại Nalanda, Ấn Độ",
+      "locator": {
+        "region": "asia",
+        "place": "Nalanda",
+        "x": 36.13,
+        "y": 61.32
+      }
     },
     {
       "id": "world-event-006",
@@ -570,10 +831,18 @@
       "datePrecision": "century",
       "desc": "Angkor Wat được xây dựng dưới triều Suryavarman II. Công trình kết hợp kiến trúc, điêu khắc và biểu tượng tôn giáo, thể hiện thành tựu của văn minh Khmer trong không gian Đông Nam Á.",
       "significance": "Cho thấy Đông Nam Á chủ động tiếp nhận và sáng tạo các ảnh hưởng văn hóa.",
-      "image": "",
+      "image": "/assets/photos/thpt-11.jpg",
       "location": "Angkor, Campuchia",
-      "source": "https://apsaraauthority.gov.kh/temples/angkor-wat/",
-      "status": "published"
+      "source": "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/",
+      "status": "published",
+      "imageAlt": "Đền Angkor Wat, Campuchia",
+      "locator": {
+        "region": "sea",
+        "place": "Angkor",
+        "x": 43.12,
+        "y": 33.13
+      },
+      "previousSource": "https://apsaraauthority.gov.kh/temples/angkor-wat/"
     },
     {
       "id": "world-event-007",
@@ -592,10 +861,17 @@
       "datePrecision": "year",
       "desc": "Xưởng in của Gutenberg ở Mainz tạo ra Kinh Thánh bằng công nghệ chữ rời kim loại tại châu Âu. Không nên đồng nhất dấu mốc này với sự khởi đầu của mọi kĩ thuật in trên thế giới.",
       "significance": "Việc nhân bản sách góp phần mở rộng lưu thông tri thức ở châu Âu.",
-      "image": "",
+      "image": "/assets/photos/thpt-13.jpg",
       "location": "Mainz, Đức",
       "source": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "Bản Kinh Thánh Gutenberg lưu giữ tại Thư viện Công cộng New York",
+      "locator": {
+        "region": "europe",
+        "place": "Mainz",
+        "x": 42.68,
+        "y": 50.0
+      }
     },
     {
       "id": "world-event-008",
@@ -618,7 +894,14 @@
       "location": "Caribe",
       "source": "https://www.loc.gov/item/today-in-history/october-12/",
       "status": "published",
-      "date": "1492-10-12"
+      "date": "1492-10-12",
+      "imageAlt": "",
+      "locator": {
+        "region": "america",
+        "place": "Vùng Caribe",
+        "x": 69.51,
+        "y": 66.0
+      }
     },
     {
       "id": "world-event-009",
@@ -637,10 +920,18 @@
       "datePrecision": "year",
       "desc": "Tác phẩm De revolutionibus trình bày hệ thống thiên văn đặt Mặt Trời gần trung tâm các quỹ đạo hành tinh. Những tranh luận, quan sát và điều chỉnh về sau tiếp tục làm thay đổi nhận thức khoa học.",
       "significance": "Là dấu mốc của sự đổi mới phương pháp và tư duy khoa học châu Âu.",
-      "image": "",
+      "image": "/assets/photos/thpt-20.jpg",
       "location": "Châu Âu",
-      "source": "https://science.nasa.gov/solar-system/our-solar-system/what-is-a-planet/",
-      "status": "published"
+      "source": "https://science.nasa.gov/earth/earth-observatory/planetary-motion/",
+      "status": "published",
+      "imageAlt": "Trang nhan đề công trình của Copernicus xuất bản năm 1543",
+      "locator": {
+        "region": "europe",
+        "place": "Nürnberg, nơi in sách",
+        "x": 45.74,
+        "y": 51.53
+      },
+      "previousSource": "https://science.nasa.gov/solar-system/our-solar-system/what-is-a-planet/"
     },
     {
       "id": "world-event-010",
@@ -659,10 +950,18 @@
       "datePrecision": "year",
       "desc": "Bằng sáng chế của James Watt liên quan tới bộ ngưng tụ tách biệt, giúp cải thiện hiệu suất máy hơi nước. Máy hơi nước có lịch sử phát triển trước Watt và tiếp tục được nhiều người hoàn thiện.",
       "significance": "Nguồn động lực hiệu quả hơn góp phần thúc đẩy cơ giới hóa sản xuất.",
-      "image": "",
+      "image": "/assets/photos/thpt-10.jpg",
       "location": "Anh",
-      "source": "https://www.sciencemuseum.org.uk/objects-and-stories/james-watt-and-industrial-revolution",
-      "status": "published"
+      "source": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/",
+      "status": "published",
+      "imageAlt": "Máy hơi nước kiểu Watt được trưng bày ở Madrid",
+      "locator": {
+        "region": "europe",
+        "place": "Anh",
+        "x": 33.7,
+        "y": 44.44
+      },
+      "previousSource": "https://www.sciencemuseum.org.uk/objects-and-stories/james-watt-and-industrial-revolution"
     },
     {
       "id": "world-event-011",
@@ -681,10 +980,18 @@
       "datePrecision": "year",
       "desc": "James Hargreaves nhận bằng sáng chế cho máy kéo sợi Jenny. Thiết bị cho phép vận hành nhiều cọc sợi, thể hiện quá trình cơ giới hóa ngành dệt trong cuộc cách mạng công nghiệp đầu tiên.",
       "significance": "Sản xuất hàng dệt tăng lên đồng thời làm biến đổi việc làm và tổ chức lao động.",
-      "image": "",
+      "image": "/assets/photos/thpt-16.jpg",
       "location": "Anh",
-      "source": "https://collection.sciencemuseumgroup.org.uk/objects/co50980/model-of-a-spinning-jenny",
-      "status": "published"
+      "source": "https://collection.sciencemuseumgroup.org.uk/objects/co8404951/spinning-jenny-replica",
+      "status": "published",
+      "imageAlt": "Máy kéo sợi Jenny trưng bày trong bảo tàng",
+      "locator": {
+        "region": "europe",
+        "place": "Lancashire",
+        "x": 30.98,
+        "y": 39.72
+      },
+      "previousSource": "https://collection.sciencemuseumgroup.org.uk/objects/co50980/model-of-a-spinning-jenny"
     },
     {
       "id": "world-event-012",
@@ -703,11 +1010,19 @@
       "datePrecision": "day",
       "desc": "Tuyến Stockton – Darlington khai trương tại Anh, sử dụng đầu máy hơi nước trên tuyến đường sắt công cộng. Đây là một dấu mốc trong quá trình thương mại hóa vận tải đường sắt.",
       "significance": "Giao thông mới góp phần gắn kết thị trường, nguồn nguyên liệu và đô thị.",
-      "image": "",
+      "image": "/assets/photos/thpt-14.jpg",
       "location": "Anh",
-      "source": "https://www.railwaymuseum.org.uk/objects-and-stories/stockton-darlington-railway",
+      "source": "https://blog.railwaymuseum.org.uk/shildon-the-cradle-of-the-railways-and-locomotion-no-1/",
       "status": "published",
-      "date": "1825-09-27"
+      "date": "1825-09-27",
+      "imageAlt": "Bản vẽ quy hoạch đường sắt Stockton – Darlington năm 1821",
+      "locator": {
+        "region": "europe",
+        "place": "Darlington",
+        "x": 32.01,
+        "y": 37.42
+      },
+      "previousSource": "https://www.railwaymuseum.org.uk/objects-and-stories/stockton-darlington-railway"
     },
     {
       "id": "world-event-013",
@@ -729,7 +1044,14 @@
       "image": "",
       "location": "Menlo Park, Hoa Kỳ",
       "source": "https://www.nps.gov/edis/learn/historyculture/edison-biography.htm",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "",
+      "locator": {
+        "region": "america",
+        "place": "Menlo Park, New Jersey",
+        "x": 70.32,
+        "y": 28.9
+      }
     },
     {
       "id": "world-event-014",
@@ -748,10 +1070,17 @@
       "datePrecision": "year",
       "desc": "Xung đột giữa nhà vua và Nghị viện dẫn tới nội chiến. Tranh chấp về quyền lực, tài chính và tôn giáo đan xen; tiến trình cách mạng Anh kéo dài qua nhiều giai đoạn.",
       "significance": "Đặt vấn đề về giới hạn quyền lực quân chủ và vai trò của Nghị viện.",
-      "image": "",
+      "image": "/assets/photos/thpt-1.jpg",
       "location": "Anh",
       "source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "Tranh khắc tô màu về trận Naseby trong Nội chiến Anh",
+      "locator": {
+        "region": "europe",
+        "place": "Anh",
+        "x": 32.61,
+        "y": 44.44
+      }
     },
     {
       "id": "world-event-015",
@@ -773,7 +1102,14 @@
       "image": "",
       "location": "Anh",
       "source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/collections1/collections-glorious-revolution/billofrights/",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "",
+      "locator": {
+        "region": "europe",
+        "place": "London",
+        "x": 33.57,
+        "y": 45.81
+      }
     },
     {
       "id": "world-event-016",
@@ -792,11 +1128,18 @@
       "datePrecision": "day",
       "desc": "Đại hội Lục địa thông qua Tuyên ngôn Độc lập, tuyên bố các thuộc địa tách khỏi Anh. Các nguyên tắc quyền con người trong văn kiện tồn tại cùng những giới hạn lịch sử về nô lệ và quyền công dân.",
       "significance": "Đánh dấu bước ngoặt của cuộc đấu tranh giành độc lập ở Bắc Mỹ.",
-      "image": "",
+      "image": "/assets/photos/thpt-5.jpg",
       "location": "Philadelphia, Hoa Kỳ",
       "source": "https://www.archives.gov/founding-docs/declaration",
       "status": "published",
-      "date": "1776-07-04"
+      "date": "1776-07-04",
+      "imageAlt": "Bản khắc Tuyên ngôn Độc lập Hoa Kỳ của William Stone",
+      "locator": {
+        "region": "america",
+        "place": "Philadelphia",
+        "x": 69.33,
+        "y": 30.1
+      }
     },
     {
       "id": "world-event-017",
@@ -815,11 +1158,18 @@
       "datePrecision": "day",
       "desc": "Cuộc tiến công Bastille diễn ra trong bối cảnh khủng hoảng của chế độ cũ và sự vận động của các lực lượng xã hội Pháp. Dấu mốc này trở thành biểu tượng của Cách mạng Pháp.",
       "significance": "Thể hiện vai trò của quần chúng trong bước ngoặt cách mạng năm 1789.",
-      "image": "",
+      "image": "/assets/photos/thpt-19.jpg",
       "location": "Paris, Pháp",
       "source": "https://www.elysee.fr/la-presidence/la-fete-nationale-du-14-juillet",
       "status": "published",
-      "date": "1789-07-14"
+      "date": "1789-07-14",
+      "imageAlt": "Tranh mô tả cuộc tấn công pháo đài Bastille",
+      "locator": {
+        "region": "europe",
+        "place": "Paris",
+        "x": 36.27,
+        "y": 53.19
+      }
     },
     {
       "id": "world-event-018",
@@ -840,8 +1190,16 @@
       "significance": "Cho thấy một con đường cải cách ở châu Á nhằm tăng cường sức mạnh quốc gia.",
       "image": "",
       "location": "Nhật Bản",
-      "source": "https://www.ndl.go.jp/modern/e/cha1/description01.html",
-      "status": "published"
+      "source": "https://www.ndl.go.jp/modern/e/cha1/description03.html",
+      "status": "published",
+      "imageAlt": "",
+      "locator": {
+        "region": "asia",
+        "place": "Kyoto",
+        "x": 77.05,
+        "y": 46.14
+      },
+      "previousSource": "https://www.ndl.go.jp/modern/e/cha1/description01.html"
     },
     {
       "id": "world-event-019",
@@ -860,11 +1218,19 @@
       "datePrecision": "day",
       "desc": "Hiến pháp Minh Trị được ban hành, thiết lập khuôn khổ nhà nước của Nhật Bản thời cận đại. Văn kiện duy trì vị trí trung tâm của Thiên hoàng và quy định các thiết chế nghị viện.",
       "significance": "Minh họa kết quả và giới hạn của tiến trình cải cách thể chế ở Nhật Bản.",
-      "image": "",
+      "image": "/assets/photos/thpt-17.jpg",
       "location": "Nhật Bản",
-      "source": "https://www.ndl.go.jp/constitution/e/etc/history.html",
+      "source": "https://www.ndl.go.jp/modern/e/cha2/",
       "status": "published",
-      "date": "1889-02-11"
+      "date": "1889-02-11",
+      "imageAlt": "Hiến pháp Đế quốc Nhật Bản thời Minh Trị",
+      "locator": {
+        "region": "asia",
+        "place": "Tokyo",
+        "x": 80.24,
+        "y": 45.11
+      },
+      "previousSource": "https://www.ndl.go.jp/constitution/e/etc/history.html"
     },
     {
       "id": "world-event-020",
@@ -884,11 +1250,18 @@
       "datePrecision": "day",
       "desc": "Áo-Hung tuyên chiến với Serbia; hệ thống liên minh và các quyết định leo thang nhanh chóng mở rộng chiến tranh. Vụ ám sát Sarajevo là ngòi nổ, không phải nguyên nhân duy nhất.",
       "significance": "Chiến tranh làm biến đổi trật tự quốc tế và gây tổn thất lớn cho nhiều xã hội.",
-      "image": "",
+      "image": "/assets/photos/thpt-21.jpg",
       "location": "Châu Âu và nhiều chiến trường",
       "source": "https://www.iwm.org.uk/history/how-the-world-went-to-war-in-1914",
       "status": "published",
-      "date": "1914-07-28"
+      "date": "1914-07-28",
+      "imageAlt": "Chiến trường Verdun năm 1916 trong Chiến tranh thế giới thứ nhất",
+      "locator": {
+        "region": "europe",
+        "place": "Trung Âu",
+        "x": 51.49,
+        "y": 54.97
+      }
     },
     {
       "id": "world-event-021",
@@ -908,11 +1281,19 @@
       "datePrecision": "day",
       "desc": "Lực lượng Bolshevik lãnh đạo khởi nghĩa giành chính quyền tại Petrograd. Ngày 7/11 theo lịch Gregory tương ứng ngày 25/10 theo lịch Julius được sử dụng ở Nga lúc bấy giờ.",
       "significance": "Mở ra một bước ngoặt trong lịch sử nước Nga và phong trào xã hội chủ nghĩa.",
-      "image": "",
+      "image": "/assets/photos/thpt-4.jpg",
       "location": "Petrograd, Nga",
-      "source": "https://www.nam.ac.uk/explore/russian-revolution",
+      "source": "https://www.theworldwar.org/learn/about-wwi/key-dates",
       "status": "published",
-      "date": "1917-11-07"
+      "date": "1917-11-07",
+      "imageAlt": "Cung điện Mùa Đông sau khi lực lượng cách mạng giành quyền kiểm soát, năm 1917",
+      "locator": {
+        "region": "europe",
+        "place": "Petrograd",
+        "x": 66.66,
+        "y": 22.39
+      },
+      "previousSource": "https://www.nam.ac.uk/explore/russian-revolution"
     },
     {
       "id": "world-event-022",
@@ -932,11 +1313,18 @@
       "datePrecision": "day",
       "desc": "Hiệp định đình chiến với Đức có hiệu lực lúc 11 giờ ngày 11/11. Đây là chấm dứt giao tranh trên Mặt trận phía Tây; các hiệp ước hòa bình và xung đột khác còn tiếp diễn sau đó.",
       "significance": "Tạo điều kiện cho việc đàm phán lại trật tự quốc tế sau chiến tranh.",
-      "image": "",
+      "image": "/assets/photos/thpt-18.jpg",
       "location": "Compiègne, Pháp",
       "source": "https://www.iwm.org.uk/history/what-was-the-armistice",
       "status": "published",
-      "date": "1918-11-11"
+      "date": "1918-11-11",
+      "imageAlt": "Đoàn đại biểu bên toa tàu tại Compiègne sau khi kí đình chiến năm 1918",
+      "locator": {
+        "region": "europe",
+        "place": "Compiègne",
+        "x": 36.76,
+        "y": 51.61
+      }
     },
     {
       "id": "world-event-023",
@@ -960,7 +1348,14 @@
       "location": "Geneva, Thụy Sĩ",
       "source": "https://www.ungeneva.org/en/about/league-of-nations/overview",
       "status": "published",
-      "date": "1920-01-10"
+      "date": "1920-01-10",
+      "imageAlt": "",
+      "locator": {
+        "region": "europe",
+        "place": "Genève",
+        "x": 40.37,
+        "y": 60.56
+      }
     },
     {
       "id": "world-event-024",
@@ -980,11 +1375,18 @@
       "datePrecision": "day",
       "desc": "Đợt bán tháo cuối tháng 10, trong đó có ngày Thứ Ba Đen tối 29/10, là dấu mốc của khủng hoảng tài chính. Đại khủng hoảng có nhiều nguyên nhân cơ cấu, tiền tệ và quốc tế.",
       "significance": "Khủng hoảng tác động sâu đến việc làm, thương mại và lựa chọn chính sách.",
-      "image": "",
+      "image": "/assets/photos/thpt-9.jpg",
       "location": "Hoa Kỳ",
       "source": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
       "status": "published",
-      "date": "1929-10-29"
+      "date": "1929-10-29",
+      "imageAlt": "Đám đông bên ngoài Sở Giao dịch chứng khoán New York năm 1929",
+      "locator": {
+        "region": "america",
+        "place": "New York",
+        "x": 70.73,
+        "y": 28.58
+      }
     },
     {
       "id": "world-event-025",
@@ -1008,7 +1410,14 @@
       "location": "Ba Lan, châu Âu",
       "source": "https://www.iwm.org.uk/history/how-europe-went-to-war-in-1939",
       "status": "published",
-      "date": "1939-09-01"
+      "date": "1939-09-01",
+      "imageAlt": "",
+      "locator": {
+        "region": "europe",
+        "place": "Ba Lan",
+        "x": 54.35,
+        "y": 44.44
+      }
     },
     {
       "id": "world-event-026",
@@ -1028,11 +1437,18 @@
       "datePrecision": "day",
       "desc": "Văn kiện đầu hàng được kí trên thiết giáp hạm USS Missouri sau tuyên bố chấp nhận đầu hàng tháng 8. Ngày kí đánh dấu việc kết thúc chính thức Chiến tranh thế giới thứ hai.",
       "significance": "Thế giới bước sang thời kì tổ chức lại trật tự và tái thiết sau chiến tranh.",
-      "image": "",
+      "image": "/assets/photos/thpt-40.jpg",
       "location": "Vịnh Tokyo, Nhật Bản",
       "source": "https://www.archives.gov/milestone-documents/surrender-of-japan",
       "status": "published",
-      "date": "1945-09-02"
+      "date": "1945-09-02",
+      "imageAlt": "Lễ kí văn kiện Nhật Bản đầu hàng trên chiến hạm USS Missouri năm 1945",
+      "locator": {
+        "region": "asia",
+        "place": "Vịnh Tokyo",
+        "x": 80.33,
+        "y": 45.38
+      }
     },
     {
       "id": "world-event-027",
@@ -1055,7 +1471,14 @@
       "location": "Quốc tế",
       "source": "https://www.un.org/en/about-us/history-of-the-un",
       "status": "published",
-      "date": "1945-10-24"
+      "date": "1945-10-24",
+      "imageAlt": "",
+      "locator": {
+        "region": "america",
+        "place": "San Francisco, nơi kí Hiến chương",
+        "x": 11.68,
+        "y": 34.46
+      }
     },
     {
       "id": "world-event-028",
@@ -1078,7 +1501,14 @@
       "location": "Washington, D.C., Hoa Kỳ",
       "source": "https://www.trumanlibrary.gov/education/presidential-inquiries/truman-doctrine",
       "status": "published",
-      "date": "1947-03-12"
+      "date": "1947-03-12",
+      "imageAlt": "",
+      "locator": {
+        "region": "america",
+        "place": "Washington, D.C.",
+        "x": 67.02,
+        "y": 32.2
+      }
     },
     {
       "id": "world-event-029",
@@ -1097,11 +1527,18 @@
       "datePrecision": "day",
       "desc": "Mười hai nước kí Hiệp ước Bắc Đại Tây Dương tại Washington, thành lập NATO. Nguyên tắc phòng thủ tập thể trở thành nền tảng của liên minh.",
       "significance": "Cho thấy sự định hình một liên minh quân sự trong bối cảnh đối đầu sau chiến tranh.",
-      "image": "",
+      "image": "/assets/photos/thpt-29.jpg",
       "location": "Washington, D.C., Hoa Kỳ",
       "source": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm",
       "status": "published",
-      "date": "1949-04-04"
+      "date": "1949-04-04",
+      "imageAlt": "Trang chứng thực bản sao Hiệp ước Bắc Đại Tây Dương",
+      "locator": {
+        "region": "america",
+        "place": "Washington, D.C.",
+        "x": 67.02,
+        "y": 32.2
+      }
     },
     {
       "id": "world-event-030",
@@ -1123,7 +1560,14 @@
       "image": "",
       "location": "Warszawa, Ba Lan",
       "source": "https://history.state.gov/milestones/1953-1960/warsaw-treaty",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "",
+      "locator": {
+        "region": "europe",
+        "place": "Warszawa",
+        "x": 56.53,
+        "y": 43.81
+      }
     },
     {
       "id": "world-event-031",
@@ -1142,11 +1586,19 @@
       "datePrecision": "day",
       "desc": "Sputnik 1 trở thành vệ tinh nhân tạo đầu tiên được đưa vào quỹ đạo Trái Đất. Thành tựu khoa học này đồng thời diễn ra trong cạnh tranh chiến lược và công nghệ giữa các cường quốc.",
       "significance": "Mở đầu kỉ nguyên vệ tinh và thúc đẩy cuộc chạy đua không gian.",
-      "image": "",
+      "image": "/assets/photos/thpt-31.jpg",
       "location": "Liên Xô",
-      "source": "https://www.nasa.gov/history/sputnik-and-the-dawn-of-the-space-age/",
+      "source": "https://www.nasa.gov/history/dawn-of-the-space-age/",
       "status": "published",
-      "date": "1957-10-04"
+      "date": "1957-10-04",
+      "imageAlt": "Mô hình vệ tinh Sputnik 1 tại bảo tàng ở Saint Petersburg",
+      "locator": {
+        "region": "asia",
+        "place": "Baikonur",
+        "x": 18.13,
+        "y": 29.35
+      },
+      "previousSource": "https://www.nasa.gov/history/sputnik-and-the-dawn-of-the-space-age/"
     },
     {
       "id": "world-event-032",
@@ -1168,7 +1620,14 @@
       "image": "",
       "location": "Cuba và quan hệ Hoa Kỳ – Liên Xô",
       "source": "https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/cuban-missile-crisis",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "",
+      "locator": {
+        "region": "america",
+        "place": "Cuba",
+        "x": 64.02,
+        "y": 67.0
+      }
     },
     {
       "id": "world-event-033",
@@ -1187,11 +1646,19 @@
       "datePrecision": "day",
       "desc": "Quy định đi lại mới và sức ép của người dân dẫn tới mở các cửa khẩu Berlin. Việc mở biên giới khác với thời điểm thống nhất nước Đức vào tháng 10/1990.",
       "significance": "Trở thành biểu tượng của sự suy yếu trật tự chia cắt ở châu Âu.",
-      "image": "",
+      "image": "/assets/photos/thpt-46.jpg",
       "location": "Berlin, Đức",
-      "source": "https://www.bundesregierung.de/breg-en/service/archive/fall-of-the-wall-1989-1685898",
+      "source": "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html",
       "status": "published",
-      "date": "1989-11-09"
+      "date": "1989-11-09",
+      "imageAlt": "Người dân tại cổng Brandenburg, Berlin năm 1989",
+      "locator": {
+        "region": "europe",
+        "place": "Berlin",
+        "x": 48.26,
+        "y": 43.0
+      },
+      "previousSource": "https://www.bundesregierung.de/breg-en/service/archive/fall-of-the-wall-1989-1685898"
     },
     {
       "id": "world-event-034",
@@ -1213,7 +1680,14 @@
       "image": "",
       "location": "Không gian Liên Xô",
       "source": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "",
+      "locator": {
+        "region": "europe",
+        "place": "Moskva",
+        "x": 74.59,
+        "y": 34.03
+      }
     },
     {
       "id": "world-event-035",
@@ -1233,11 +1707,19 @@
       "datePrecision": "day",
       "desc": "Sukarno và Mohammad Hatta tuyên đọc Tuyên ngôn Độc lập Indonesia. Đấu tranh để bảo vệ nền độc lập và được thừa nhận tiếp tục trong những năm sau đó.",
       "significance": "Là dấu mốc tiêu biểu của phong trào giải phóng dân tộc ở Đông Nam Á.",
-      "image": "",
+      "image": "/assets/photos/thpt-42.jpg",
       "location": "Jakarta, Indonesia",
-      "source": "https://kemlu.go.id/portal/en/read/1442/berita/indonesian-independence-day",
+      "source": "https://mkaa.kemlu.go.id/halaman/KAA-1955",
       "status": "published",
-      "date": "1945-08-17"
+      "date": "1945-08-17",
+      "imageAlt": "Sukarno đọc Tuyên ngôn Độc lập Indonesia ngày 17/08/1945",
+      "locator": {
+        "region": "sea",
+        "place": "Jakarta",
+        "x": 48.08,
+        "y": 84.76
+      },
+      "previousSource": "https://kemlu.go.id/portal/en/read/1442/berita/indonesian-independence-day"
     },
     {
       "id": "world-event-036",
@@ -1259,9 +1741,17 @@
       "significance": "Thể hiện bước lùi lớn của hệ thống thuộc địa, đồng thời đặt ra thách thức xây dựng quốc gia.",
       "image": "",
       "location": "Nam Á",
-      "source": "https://www.nam.ac.uk/explore/indian-independence",
+      "source": "https://www.nam.ac.uk/explore/independence-and-partition-1947",
       "status": "published",
-      "date": "1947-08-15"
+      "date": "1947-08-15",
+      "imageAlt": "",
+      "locator": {
+        "region": "asia",
+        "place": "New Delhi",
+        "x": 29.44,
+        "y": 55.98
+      },
+      "previousSource": "https://www.nam.ac.uk/explore/indian-independence"
     },
     {
       "id": "world-event-037",
@@ -1281,11 +1771,19 @@
       "datePrecision": "day",
       "desc": "Nước Cộng hòa Nhân dân Trung Hoa được tuyên bố thành lập tại Bắc Kinh sau tiến trình cách mạng và nội chiến kéo dài. Dấu mốc làm thay đổi tương quan chính trị ở châu Á.",
       "significance": "Là một biến đổi lớn của châu Á sau Chiến tranh thế giới thứ hai.",
-      "image": "",
+      "image": "/assets/photos/thpt-47.jpg",
       "location": "Bắc Kinh, Trung Quốc",
-      "source": "https://mkaa.go.id/en/history/",
+      "source": "https://mkaa.kemlu.go.id/halaman/KAA-1955",
       "status": "published",
-      "date": "1949-10-01"
+      "date": "1949-10-01",
+      "imageAlt": "Mao Trạch Đông tại lễ thành lập nước Cộng hòa Nhân dân Trung Hoa năm 1949",
+      "locator": {
+        "region": "asia",
+        "place": "Bắc Kinh",
+        "x": 61.29,
+        "y": 38.62
+      },
+      "previousSource": "https://mkaa.go.id/en/history/"
     },
     {
       "id": "world-event-038",
@@ -1305,11 +1803,19 @@
       "datePrecision": "day",
       "desc": "Đại diện 29 nước châu Á và châu Phi dự hội nghị tại Bandung từ 18 đến 24/4. Hội nghị thảo luận hợp tác, chủ quyền, chống chủ nghĩa thực dân và cùng tồn tại hòa bình.",
       "significance": "Góp phần tăng tiếng nói và sự hợp tác của các nước Á – Phi.",
-      "image": "",
+      "image": "/assets/photos/thpt-44.jpg",
       "location": "Bandung, Indonesia",
-      "source": "https://mkaa.go.id/en/history/",
+      "source": "https://mkaa.kemlu.go.id/halaman/Tentang-Museum-KAA",
       "status": "published",
-      "date": "1955-04-18"
+      "date": "1955-04-18",
+      "imageAlt": "Phiên họp toàn thể Hội nghị Bandung năm 1955",
+      "locator": {
+        "region": "sea",
+        "place": "Bandung",
+        "x": 49.37,
+        "y": 86.63
+      },
+      "previousSource": "https://mkaa.go.id/en/history/"
     },
     {
       "id": "world-event-039",
@@ -1333,7 +1839,14 @@
       "location": "Liên hợp quốc",
       "source": "https://www.un.org/dppa/decolonization/en/general-assembly",
       "status": "published",
-      "date": "1960-12-14"
+      "date": "1960-12-14",
+      "imageAlt": "",
+      "locator": {
+        "region": "america",
+        "place": "New York",
+        "x": 70.73,
+        "y": 28.58
+      }
     },
     {
       "id": "world-event-040",
@@ -1353,11 +1866,19 @@
       "datePrecision": "day",
       "desc": "Cuộc tổng tuyển cử mở rộng quyền bỏ phiếu cho người trưởng thành thuộc mọi nhóm chủng tộc. Sự chuyển đổi là kết quả của đấu tranh lâu dài và thương lượng chính trị.",
       "significance": "Đánh dấu bước ngoặt chấm dứt chế độ apartheid về chính trị và xây dựng nền dân chủ mới.",
-      "image": "",
+      "image": "/assets/photos/thpt-41.jpg",
       "location": "Nam Phi",
-      "source": "https://www.gov.za/27-april-freedom-day",
+      "source": "https://www.gov.za/issues/20years/milestones-20-years-freedom",
       "status": "published",
-      "date": "1994-04-27"
+      "date": "1994-04-27",
+      "imageAlt": "Nelson Mandela trong năm diễn ra cuộc tổng tuyển cử 1994",
+      "locator": {
+        "region": "south",
+        "place": "Nam Phi",
+        "x": 48.48,
+        "y": 72.5
+      },
+      "previousSource": "https://www.gov.za/27-april-freedom-day"
     },
     {
       "id": "world-event-041",
@@ -1380,7 +1901,14 @@
       "location": "Bangkok, Thái Lan",
       "source": "https://asean.org/the-founding-of-asean/",
       "status": "published",
-      "date": "1967-08-08"
+      "date": "1967-08-08",
+      "imageAlt": "",
+      "locator": {
+        "region": "sea",
+        "place": "Bangkok",
+        "x": 37.5,
+        "y": 32.21
+      }
     },
     {
       "id": "world-event-042",
@@ -1403,7 +1931,14 @@
       "location": "Bali, Indonesia",
       "source": "https://asean.org/treaty-amity-cooperation-southeast-asia-indonesia-24-february-1976/",
       "status": "published",
-      "date": "1976-02-24"
+      "date": "1976-02-24",
+      "imageAlt": "",
+      "locator": {
+        "region": "sea",
+        "place": "Bali",
+        "x": 61.83,
+        "y": 90.37
+      }
     },
     {
       "id": "world-event-043",
@@ -1424,9 +1959,17 @@
       "significance": "Cho thấy tiến trình mở rộng tổ chức từ nhóm năm nước sáng lập.",
       "image": "",
       "location": "Đông Nam Á",
-      "source": "https://asean.org/member-states/",
+      "source": "https://asean.org/wp-content/uploads/2012/05/ASEAN50_Master_Publication.pdf",
       "status": "published",
-      "date": "1984-01-07"
+      "date": "1984-01-07",
+      "imageAlt": "",
+      "locator": {
+        "region": "sea",
+        "place": "Brunei",
+        "x": 61.55,
+        "y": 55.53
+      },
+      "previousSource": "https://asean.org/member-states/"
     },
     {
       "id": "world-event-044",
@@ -1447,9 +1990,17 @@
       "significance": "Tạo thêm điều kiện tăng cường quan hệ và hợp tác giữa Việt Nam với các nước trong khu vực.",
       "image": "",
       "location": "Bandar Seri Begawan, Brunei",
-      "source": "https://asean.org/member-states/",
+      "source": "https://asean.org/wp-content/uploads/2012/05/ASEAN50_Master_Publication.pdf",
       "status": "published",
-      "date": "1995-07-28"
+      "date": "1995-07-28",
+      "imageAlt": "",
+      "locator": {
+        "region": "sea",
+        "place": "Bandar Seri Begawan",
+        "x": 61.57,
+        "y": 55.53
+      },
+      "previousSource": "https://asean.org/member-states/"
     },
     {
       "id": "world-event-045",
@@ -1470,9 +2021,17 @@
       "significance": "Đặt khuôn khổ pháp lí và thể chế rõ hơn cho hợp tác ASEAN.",
       "image": "",
       "location": "Singapore",
-      "source": "https://asean.org/asean-charter/",
+      "source": "https://agreement.asean.org/home/index/2.html",
       "status": "published",
-      "date": "2007-11-20"
+      "date": "2007-11-20",
+      "imageAlt": "",
+      "locator": {
+        "region": "sea",
+        "place": "Singapore",
+        "x": 43.03,
+        "y": 64.87
+      },
+      "previousSource": "https://asean.org/asean-charter/"
     },
     {
       "id": "world-event-046",
@@ -1493,9 +2052,17 @@
       "significance": "Đánh dấu mức độ hợp tác sâu rộng hơn của ASEAN trong nhiều lĩnh vực.",
       "image": "",
       "location": "Đông Nam Á",
-      "source": "https://asean.org/asean-community/",
+      "source": "https://www.asean.org/wp-content/uploads/2015/12/KL-Declaration-on-Establishment-of-ASEAN-Community-2015.pdf",
       "status": "published",
-      "date": "2015-12-31"
+      "date": "2015-12-31",
+      "imageAlt": "",
+      "locator": {
+        "region": "sea",
+        "place": "Đông Nam Á",
+        "x": 53.33,
+        "y": 52.63
+      },
+      "previousSource": "https://asean.org/asean-community/"
     },
     {
       "id": "world-event-047",
@@ -1518,7 +2085,14 @@
       "location": "Paris, Pháp",
       "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
       "status": "published",
-      "date": "1951-04-18"
+      "date": "1951-04-18",
+      "imageAlt": "",
+      "locator": {
+        "region": "europe",
+        "place": "Paris",
+        "x": 36.25,
+        "y": 53.17
+      }
     },
     {
       "id": "world-event-048",
@@ -1541,7 +2115,14 @@
       "location": "Rome, Italy",
       "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
       "status": "published",
-      "date": "1957-03-25"
+      "date": "1957-03-25",
+      "imageAlt": "",
+      "locator": {
+        "region": "europe",
+        "place": "Roma",
+        "x": 47.27,
+        "y": 72.5
+      }
     },
     {
       "id": "world-event-049",
@@ -1563,7 +2144,14 @@
       "image": "",
       "location": "Các nước thành viên Cộng đồng châu Âu",
       "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_en",
-      "status": "published"
+      "status": "published",
+      "imageAlt": "",
+      "locator": {
+        "region": "europe",
+        "place": "Strasbourg, nơi Nghị viện họp",
+        "x": 42.12,
+        "y": 53.94
+      }
     },
     {
       "id": "world-event-050",
@@ -1582,11 +2170,18 @@
       "datePrecision": "day",
       "desc": "Các nước thành viên kí Hiệp ước về Liên minh châu Âu tại Maastricht. Văn kiện đặt nền tảng cho EU, quyền công dân châu Âu và tiến trình liên minh kinh tế – tiền tệ.",
       "significance": "Đánh dấu bước mở rộng về phạm vi và mức độ liên kết châu Âu.",
-      "image": "",
+      "image": "/assets/photos/thpt-53.jpg",
       "location": "Maastricht, Hà Lan",
       "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
       "status": "published",
-      "date": "1992-02-07"
+      "date": "1992-02-07",
+      "imageAlt": "Bản Hiệp ước Maastricht trưng bày tại bảo tàng",
+      "locator": {
+        "region": "europe",
+        "place": "Maastricht",
+        "x": 39.88,
+        "y": 47.64
+      }
     },
     {
       "id": "world-event-051",
@@ -1609,7 +2204,14 @@
       "location": "Châu Âu",
       "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
       "status": "published",
-      "date": "1993-11-01"
+      "date": "1993-11-01",
+      "imageAlt": "",
+      "locator": {
+        "region": "europe",
+        "place": "Bruxelles, một trung tâm của EU",
+        "x": 38.42,
+        "y": 47.64
+      }
     },
     {
       "id": "world-event-052",
@@ -1632,7 +2234,1097 @@
       "location": "Khu vực đồng euro",
       "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_en",
       "status": "published",
-      "date": "2002-01-01"
+      "date": "2002-01-01",
+      "imageAlt": "",
+      "locator": {
+        "region": "europe",
+        "place": "Frankfurt, trụ sở Ngân hàng Trung ương châu Âu",
+        "x": 43.13,
+        "y": 49.69
+      }
+    },
+    {
+      "id": "vn-event-dong-son",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "name": "Văn hóa Đông Sơn và cư dân Văn Lang",
+      "year": -500,
+      "datePrecision": "century",
+      "desc": "Hoa văn trên trống đồng cho thấy hình thuyền, người và chim. Cùng với lưỡi cày, vũ khí và đồ trang sức, các hiện vật giúp tìm hiểu sinh hoạt của cư dân Việt cổ.",
+      "significance": "Đồ đồng cho thấy trình độ luyện kim và sự phân công lao động. Mốc thời gian chỉ giai đoạn văn hóa, không xác định năm thành lập Văn Lang.",
+      "image": "/assets/photos/thpt-61.jpg",
+      "imageAlt": "Trống đồng Sông Đà thuộc văn hóa Đông Sơn",
+      "location": "Lưu vực sông Hồng, sông Mã và sông Cả",
+      "source": "https://baotanglichsu.vn/vi/Articles/4017/van-hoa-djong-son-khoang-2-500-2-000-nam-cach-ngay-nay",
+      "status": "published",
+      "dateLabel": "Khoảng thế kỉ V TCN",
+      "locator": {
+        "region": "vn",
+        "place": "Đông Sơn, Thanh Hóa",
+        "x": 47.0,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "vn-event-co-loa",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "name": "Cổ Loa trở thành kinh đô Âu Lạc",
+      "year": -250,
+      "datePrecision": "century",
+      "desc": "An Dương Vương chọn Cổ Loa làm kinh đô. Những vòng thành đất kết hợp với hào nước và địa hình tự nhiên tạo thành hệ thống phòng thủ. Khảo cổ học còn phát hiện dấu tích đúc mũi tên đồng.",
+      "significance": "Quy mô công trình cho thấy khả năng huy động nhân lực và vận dụng kĩ thuật vào việc bảo vệ cộng đồng.",
+      "image": "/assets/photos/thpt-86.jpg",
+      "imageAlt": "Cổng đền thờ An Dương Vương tại khu di tích Cổ Loa",
+      "location": "Cổ Loa, Hà Nội",
+      "source": "https://thanhcoloa.vn/gioi-thieu",
+      "status": "published",
+      "dateLabel": "Khoảng thế kỉ III TCN",
+      "locator": {
+        "region": "vn",
+        "place": "Cổ Loa",
+        "x": 47.18,
+        "y": 28.71
+      }
+    },
+    {
+      "id": "vn-event-oc-eo",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "name": "Văn hóa Óc Eo và vương quốc Phù Nam",
+      "year": 1,
+      "datePrecision": "century",
+      "desc": "Tại vùng đồng bằng có nhiều sông rạch, cư dân phát triển nghề thủ công và trao đổi hàng hóa bằng đường thủy. Đồ trang sức, tượng và hiện vật có nguồn gốc xa cho thấy vai trò của cảng thị Óc Eo.",
+      "significance": "Óc Eo cung cấp bằng chứng về mạng lưới thương mại kết nối Phù Nam với nhiều khu vực.",
+      "image": "/assets/photos/thpt-63.jpg",
+      "imageAlt": "Núi Ba Thê tại vùng di tích Óc Eo, An Giang",
+      "location": "Hạ lưu sông Mê Kông",
+      "source": "https://baotanglichsu.vn/vi/Articles/4013/van-hoa-oc-eo-phu-nam-tu-the-ky-1-djen-the-ky-7",
+      "status": "published",
+      "dateLabel": "Thế kỉ I – VII",
+      "locator": {
+        "region": "vn",
+        "place": "Óc Eo",
+        "x": 45.38,
+        "y": 73.96
+      }
+    },
+    {
+      "id": "vn-event-champa",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "name": "Lâm Ấp ra đời ở miền Trung",
+      "year": 192,
+      "datePrecision": "year",
+      "desc": "Năm 192 thường được chọn làm mốc mở đầu lịch sử Lâm Ấp, một tiền thân của Champa. Truyền thống văn hóa Sa Huỳnh và giao lưu đường biển góp phần hình thành văn minh Chăm.",
+      "significance": "Cần phân biệt mốc hình thành chính quyền với quá trình phát triển văn hóa qua nhiều thế kỉ.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Miền Trung Việt Nam",
+      "source": "https://baotanglichsu.vn/vi/Articles/4014/suu-tap-nghe-thuat-champa-tu-the-ky-7-djen-the-ky-16",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Miền Trung",
+        "x": 53.25,
+        "y": 51.25
+      }
+    },
+    {
+      "id": "vn-event-my-son",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "name": "Điêu khắc và kiến trúc đền tháp Champa",
+      "year": 700,
+      "datePrecision": "century",
+      "desc": "Những đền tháp bằng gạch và phù điêu đá thể hiện tài nghệ của thợ Chăm. Tại Mỹ Sơn, hình tượng tôn giáo có nguồn gốc Ấn Độ được thể hiện qua nhiều phong cách địa phương.",
+      "significance": "Có thể nhận ra sự tiếp thu sáng tạo văn hóa bên ngoài qua cách tạo hình, vật liệu và kĩ thuật xây dựng.",
+      "image": "/assets/photos/thpt-78.jpg",
+      "imageAlt": "Các cụm tháp B, C và D tại thánh địa Mỹ Sơn ngày nay",
+      "location": "Mỹ Sơn, miền Trung",
+      "source": "https://baotanglichsu.vn/vi/Articles/4014/suu-tap-nghe-thuat-champa-tu-the-ky-7-djen-the-ky-16",
+      "status": "published",
+      "dateLabel": "Từ thế kỉ VII",
+      "locator": {
+        "region": "vn",
+        "place": "Mỹ Sơn",
+        "x": 52.8,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "vn-event-thang-long",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "name": "Lý Công Uẩn dời đô ra Thăng Long",
+      "year": 1010,
+      "datePrecision": "year",
+      "desc": "Lý Công Uẩn quyết định chuyển kinh đô từ Hoa Lư ra thành Đại La và đổi tên thành Thăng Long. Vùng đất này có đồng bằng rộng, thuận lợi cho giao thông và trao đổi hàng hóa.",
+      "significance": "Kinh đô mới trở thành trung tâm chính trị, kinh tế và văn hóa lâu dài của Đại Việt.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Từ Hoa Lư đến Đại La",
+      "source": "https://hoangthanhthanglong.vn/khu-di-tich-trung-tam-hoang-thanh-thang-long/",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Thăng Long",
+        "x": 47.1,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-van-mieu",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "name": "Nhà Lý dựng Văn Miếu",
+      "year": 1070,
+      "datePrecision": "year",
+      "desc": "Triều Lý cho dựng Văn Miếu để thờ Khổng Tử và các bậc hiền triết. Đây cũng là nơi gắn với việc học tập của hoàng thái tử.",
+      "significance": "Dấu mốc phản ánh vị trí ngày càng rõ của Nho học trong đời sống triều đình.",
+      "image": "/assets/photos/thpt-59.jpg",
+      "imageAlt": "Khuê Văn Các trong khu di tích Văn Miếu – Quốc Tử Giám ngày nay",
+      "location": "Thăng Long",
+      "source": "https://www.vanmieu.gov.vn/vi/introduction/site-history",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Văn Miếu",
+        "x": 47.1,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-khoa-thi",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "name": "Nhà Lý mở khoa thi Nho học đầu tiên",
+      "year": 1075,
+      "datePrecision": "year",
+      "desc": "Triều đình tổ chức thi tuyển người có kiến thức Nho học. Lê Văn Thịnh đứng đầu khoa thi này. Các kì thi về sau dần hình thành quy củ.",
+      "significance": "Khoa cử mở thêm con đường lựa chọn người có học vấn tham gia bộ máy nhà nước.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Thăng Long",
+      "source": "https://www.vanmieu.gov.vn/vi/introduction/site-history",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Thăng Long",
+        "x": 47.1,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-quoc-tu-giam",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "name": "Thành lập Quốc Tử Giám",
+      "year": 1076,
+      "datePrecision": "year",
+      "desc": "Nhà Lý lập Quốc Tử Giám để đào tạo người học cho triều đình. Ban đầu, đối tượng học chủ yếu là con em hoàng tộc và quý tộc. Phạm vi tuyển sinh được mở rộng dần về sau.",
+      "significance": "Việc lập trường cho thấy nhà nước quan tâm đến đào tạo nhân lực bên cạnh thi tuyển.",
+      "image": "/assets/photos/thpt-59.jpg",
+      "imageAlt": "Khuê Văn Các trong khu di tích Văn Miếu – Quốc Tử Giám ngày nay",
+      "location": "Thăng Long",
+      "source": "https://www.vanmieu.gov.vn/vi/introduction/site-history",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Quốc Tử Giám",
+        "x": 47.1,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-bia-tien-si",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "name": "Dựng bia ghi danh tiến sĩ ở Văn Miếu",
+      "year": 1484,
+      "datePrecision": "year",
+      "desc": "Vua Lê Thánh Tông cho dựng bia ghi danh người đỗ đại khoa từ khoa thi năm 1442. Vì thế, năm thi được ghi trên bia có thể sớm hơn năm dựng bia.",
+      "significance": "Bia đá vừa khuyến khích việc học vừa lưu lại thông tin về khoa cử, quê quán và những người đỗ đạt.",
+      "image": "/assets/photos/thpt-94.jpg",
+      "imageAlt": "Bia tiến sĩ dựng năm 1484 tại Văn Miếu",
+      "location": "Thăng Long",
+      "source": "https://www.vanmieu.gov.vn/vi/introduction/site-history",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Văn Miếu",
+        "x": 47.1,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-trung",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "name": "Hai Bà Trưng phất cờ khởi nghĩa",
+      "year": 40,
+      "datePrecision": "year",
+      "desc": "Trưng Trắc và Trưng Nhị lãnh đạo cuộc nổi dậy chống chính quyền Đông Hán. Nghĩa quân giành quyền làm chủ trên phạm vi rộng. Chính quyền tự chủ tồn tại đến năm 43.",
+      "significance": "Cuộc khởi nghĩa cho thấy khả năng tập hợp lực lượng và vai trò lãnh đạo của phụ nữ trong lịch sử dân tộc.",
+      "image": "/assets/photos/thpt-56.jpg",
+      "imageAlt": "Tranh dân gian Đông Hồ về Hai Bà Trưng",
+      "location": "Hát Môn và Mê Linh",
+      "source": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Mê Linh",
+        "x": 46.8,
+        "y": 28.46
+      }
+    },
+    {
+      "id": "vn-event-van-xuan",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "name": "Lý Bí lập nước Vạn Xuân",
+      "year": 544,
+      "datePrecision": "year",
+      "desc": "Sau khi đánh đuổi chính quyền đô hộ nhà Lương, Lý Bí lên ngôi hoàng đế và đặt quốc hiệu Vạn Xuân. Việc đặt niên hiệu riêng cũng thể hiện ý thức làm chủ đất nước.",
+      "significance": "Từ đấu tranh giành chính quyền, nghĩa quân chuyển sang tổ chức một nhà nước độc lập.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Bắc Bộ",
+      "source": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Bắc Bộ",
+        "x": 47.25,
+        "y": 28.75
+      }
+    },
+    {
+      "id": "vn-event-bd938",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "name": "Ngô Quyền đánh bại quân Nam Hán",
+      "year": 938,
+      "datePrecision": "year",
+      "desc": "Ngô Quyền bố trí trận địa cọc và lợi dụng thủy triều để đánh đạo thủy quân Nam Hán. Khi nước rút, thuyền đối phương gặp trở ngại và bị tiến công.",
+      "significance": "Chiến thắng chấm dứt thời kì Bắc thuộc, mở ra thời kì độc lập tự chủ lâu dài.",
+      "image": "/assets/photos/thpt-65.jpg",
+      "imageAlt": "Cửa sông Bạch Đằng gần Đình Vũ ngày nay",
+      "location": "Cửa sông Bạch Đằng",
+      "source": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Cửa sông Bạch Đằng",
+        "x": 49.5,
+        "y": 29.58
+      }
+    },
+    {
+      "id": "vn-event-nhu-nguyet",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "name": "Phòng tuyến Như Nguyệt chặn quân Tống",
+      "year": 1077,
+      "datePrecision": "year",
+      "desc": "Trong cuộc kháng chiến chống Tống, Lý Thường Kiệt tổ chức phòng tuyến trên sông Như Nguyệt, bảo vệ hướng tiến về Thăng Long. Quân Đại Việt kết hợp phòng ngự, phản công và giảng hòa.",
+      "significance": "Chủ động chọn địa bàn và thời điểm kết thúc chiến sự giúp bảo vệ nền độc lập, giảm tổn thất.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Sông Như Nguyệt, tức sông Cầu",
+      "source": "https://baotanglichsu.vn/vi/Articles/4047/trieu-ly-tran-1009-1400",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Sông Cầu",
+        "x": 47.5,
+        "y": 28.33
+      }
+    },
+    {
+      "id": "vn-event-tran",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "name": "Nhà Trần đánh bại cuộc xâm lược lần thứ hai",
+      "year": 1285,
+      "datePrecision": "year",
+      "desc": "Trước thế tiến công mạnh của quân Nguyên, nhà Trần bảo toàn lực lượng, tổ chức phản công tại Hàm Tử, Chương Dương và giành lại kinh thành.",
+      "significance": "Việc chủ động thay đổi cách đánh giúp quân dân Đại Việt chuyển từ thế phòng ngự sang phản công.",
+      "image": "/assets/photos/thpt-76.jpg",
+      "imageAlt": "Tượng Trần Hưng Đạo tại đền Kiếp Bạc",
+      "location": "Thăng Long và đồng bằng Bắc Bộ",
+      "source": "https://baotanglichsu.vn/vi/Articles/4047/trieu-ly-tran-1009-1400",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Thăng Long",
+        "x": 47.1,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-bd1288",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "name": "Chiến thắng Bạch Đằng thời Trần",
+      "year": 1288,
+      "datePrecision": "year",
+      "desc": "Trần Quốc Tuấn chỉ huy quân dân Đại Việt chặn đánh đoàn thuyền quân Nguyên rút lui. Bãi cọc, con nước và lực lượng mai phục được phối hợp để khóa đường thoát.",
+      "significance": "Trận đánh góp phần quyết định thắng lợi của cuộc kháng chiến lần thứ ba chống quân Mông – Nguyên.",
+      "image": "/assets/photos/thpt-65.jpg",
+      "imageAlt": "Cửa sông Bạch Đằng gần Đình Vũ ngày nay",
+      "location": "Sông Bạch Đằng",
+      "source": "https://baotanglichsu.vn/vi/Articles/4047/trieu-ly-tran-1009-1400",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Sông Bạch Đằng",
+        "x": 49.5,
+        "y": 29.58
+      }
+    },
+    {
+      "id": "vn-event-tay-do",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "name": "Xây dựng Tây Đô ở Thanh Hóa",
+      "year": 1397,
+      "datePrecision": "year",
+      "desc": "Cuối thời Trần, Hồ Quý Ly cho xây thành ở vùng An Tôn và chuyển kinh đô về đây. Những khối đá lớn ghép ở cổng thành cho thấy khả năng tổ chức xây dựng.",
+      "significance": "Tây Đô trở thành trung tâm quyền lực của nhà Hồ và là dấu tích để tìm hiểu giai đoạn chuyển triều.",
+      "image": "/assets/photos/thpt-91.jpg",
+      "imageAlt": "Cổng Nam Thành Nhà Hồ ở Thanh Hóa",
+      "location": "Vĩnh Lộc, Thanh Hóa",
+      "source": "https://baotanglichsu.vn/vi/Articles/4048/trieu-ho-1400-1407",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Vĩnh Lộc",
+        "x": 46.5,
+        "y": 33.0
+      }
+    },
+    {
+      "id": "vn-event-ho",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "name": "Nhà Hồ thành lập, lấy quốc hiệu Đại Ngu",
+      "year": 1400,
+      "datePrecision": "year",
+      "desc": "Hồ Quý Ly lên ngôi và tiếp tục những thay đổi đã khởi xướng cuối thời Trần. Chính sách về ruộng đất, tiền tệ và giáo dục nhằm giải quyết khó khăn của đất nước.",
+      "significance": "Đánh giá cải cách cần xem cả mục tiêu củng cố nhà nước và những khó khăn khi triển khai trong thời gian ngắn.",
+      "image": "/assets/photos/thpt-91.jpg",
+      "imageAlt": "Cổng Nam Thành Nhà Hồ ở Thanh Hóa",
+      "location": "Tây Đô, Thanh Hóa",
+      "source": "https://baotanglichsu.vn/vi/Articles/4048/trieu-ho-1400-1407",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Tây Đô",
+        "x": 46.5,
+        "y": 33.0
+      }
+    },
+    {
+      "id": "vn-event-dao",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "name": "Lê Thánh Tông chia nước thành 12 đạo thừa tuyên",
+      "year": 1466,
+      "datePrecision": "year",
+      "desc": "Trong quá trình chỉnh đốn bộ máy, triều Lê sơ tổ chức lại các đơn vị hành chính thành 12 đạo thừa tuyên. Chính quyền trung ương tăng cường kiểm soát công việc ở địa phương.",
+      "significance": "Việc phân định địa hạt là một phần của cải cách nhằm tăng hiệu lực quản lí của triều đình.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Đại Việt",
+      "source": "https://baotanglichsu.vn/vi/Articles/3101/73244/xu-quang-nam-xua-o-djau.html",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Đông Kinh",
+        "x": 47.1,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-quang-nam",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "name": "Lập thêm đạo thừa tuyên Quảng Nam",
+      "year": 1471,
+      "datePrecision": "year",
+      "desc": "Sau những biến đổi lãnh thổ ở phía nam, triều Lê lập đạo thừa tuyên Quảng Nam. Tổng số đạo thừa tuyên tăng từ 12 lên 13.",
+      "significance": "Khi đối chiếu bản đồ hoặc sử liệu thời Lê sơ, cần xác định mốc thời gian vì địa giới đã thay đổi.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Quảng Nam thời Lê sơ",
+      "source": "https://baotanglichsu.vn/vi/Articles/3101/73244/xu-quang-nam-xua-o-djau.html",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Vùng Quảng Nam",
+        "x": 53.25,
+        "y": 51.67
+      }
+    },
+    {
+      "id": "vn-event-minh-mang",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "name": "Minh Mạng tổ chức lại đơn vị hành chính cấp tỉnh",
+      "year": 1831,
+      "datePrecision": "year",
+      "desc": "Triều Nguyễn tiến hành cải cách ở phía bắc năm 1831 và tiếp tục ở phía nam năm 1832. Các dinh, trấn được tổ chức lại, cả nước có 30 tỉnh và phủ Thừa Thiên.",
+      "significance": "Hệ thống hành chính địa phương thống nhất hơn, tăng khả năng điều hành của trung ương. Ranh giới khi đó khác hiện nay.",
+      "image": "/assets/photos/history-3.jpg",
+      "imageAlt": "Ngọ Môn, Hoàng thành Huế (ảnh chụp năm 2024)",
+      "location": "Việt Nam dưới triều Nguyễn",
+      "source": "https://luutru.moha.gov.vn/cong-bo-gioi-thieu-tai-lieu/dia-gioi-hanh-chinh-tinh-bien-hoa-duoi-trieu-nguyen-%E2%80%93-dau-an-cua-mot-vung-dat-mo-coi.htm",
+      "status": "published",
+      "dateLabel": "1831 – 1832",
+      "locator": {
+        "region": "vn",
+        "place": "Kinh đô Huế",
+        "x": 51.45,
+        "y": 48.04
+      }
+    },
+    {
+      "id": "vn-event-lam-son",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "name": "Lê Lợi dựng cờ khởi nghĩa Lam Sơn",
+      "year": 1418,
+      "datePrecision": "year",
+      "desc": "Lê Lợi và những người cùng chí hướng tập hợp lực lượng chống ách đô hộ của nhà Minh. Từ căn cứ miền núi, nghĩa quân dần mở rộng địa bàn và thu hút nhân dân tham gia.",
+      "significance": "Lam Sơn trở thành trung tâm của cuộc đấu tranh giải phóng đất nước đầu thế kỉ XV.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Lam Sơn, Thanh Hóa",
+      "source": "https://baotanglichsu.vn/VI/Articles/3096/75073/di-tich-lam-kinh-bieu-tuong-cua-long-tu-hao-ve-mot-giai-djoan-lich-su-oai-hung-chong-quan-xam-luoc.html",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Lam Sơn",
+        "x": 46.05,
+        "y": 33.62
+      }
+    },
+    {
+      "id": "vn-event-chi-lang",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "name": "Chiến thắng Chi Lăng – Xương Giang",
+      "year": 1427,
+      "datePrecision": "year",
+      "desc": "Nghĩa quân Lam Sơn tập trung đánh các đạo viện binh nhà Minh. Đạo quân của Liễu Thăng bị chặn đánh tại Chi Lăng, lực lượng còn lại bị tiêu diệt hoặc bắt tại Xương Giang.",
+      "significance": "Mất hi vọng được cứu viện, quân Minh ở Đông Quan phải chấp nhận đàm phán rút quân.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Lạng Sơn và vùng Xương Giang",
+      "source": "https://baotanglichsu.vn/VI/Articles/3096/70740/nang-tam-gia-tri-di-tich-lich-su-ai-chi-lang.html",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Chi Lăng",
+        "x": 48.9,
+        "y": 26.54
+      }
+    },
+    {
+      "id": "vn-event-le-so",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "name": "Khôi phục độc lập và thành lập nhà Lê sơ",
+      "year": 1428,
+      "datePrecision": "year",
+      "desc": "Sau khi quân Minh rút về nước, Lê Lợi lên ngôi, khôi phục quốc hiệu Đại Việt. Bình Ngô đại cáo do Nguyễn Trãi soạn theo lệnh Lê Lợi tổng kết cuộc kháng chiến.",
+      "significance": "Nhiệm vụ trọng tâm chuyển từ giải phóng đất nước sang khôi phục kinh tế và xây dựng nhà nước.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Đông Kinh, Thăng Long",
+      "source": "https://baotanglichsu.vn/VI/Articles/3096/75073/di-tich-lam-kinh-bieu-tuong-cua-long-tu-hao-ve-mot-giai-djoan-lich-su-oai-hung-chong-quan-xam-luoc.html",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Đông Kinh",
+        "x": 47.1,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-rach-gam",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "name": "Chiến thắng Rạch Gầm – Xoài Mút",
+      "year": 1785,
+      "datePrecision": "year",
+      "desc": "Nguyễn Huệ chọn đoạn sông giữa Rạch Gầm và Xoài Mút để bố trí trận địa mai phục, phối hợp lực lượng trên bờ và dưới sông đánh quân Xiêm.",
+      "significance": "Chiến thắng bảo vệ vùng đất phía nam và thể hiện nghệ thuật tổ chức trận đánh trên sông.",
+      "image": "/assets/photos/thpt-64.jpg",
+      "imageAlt": "Tượng Quang Trung tại bảo tàng ở Bình Định",
+      "location": "Sông Tiền, vùng Mỹ Tho",
+      "source": "https://baotanglichsu.vn/vi/Articles/4050/trieu-tay-son-1778-1802",
+      "status": "published",
+      "locator": {
+        "region": "vn",
+        "place": "Mỹ Tho",
+        "x": 48.12,
+        "y": 73.58
+      }
+    },
+    {
+      "id": "vn-event-ngoc-hoi",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "name": "Đại phá quân Thanh ở Ngọc Hồi – Đống Đa",
+      "year": 1789,
+      "datePrecision": "year",
+      "desc": "Quang Trung tổ chức hành quân nhanh ra Bắc và tiến công vào dịp Tết. Các đồn quân Thanh tại Ngọc Hồi và khu vực Đống Đa bị đánh bại.",
+      "significance": "Quân Tây Sơn giải phóng Thăng Long, bảo vệ nền độc lập và tạo điều kiện khôi phục quan hệ bang giao.",
+      "image": "/assets/photos/thpt-64.jpg",
+      "imageAlt": "Tượng Quang Trung tại bảo tàng ở Bình Định",
+      "location": "Thăng Long và vùng phụ cận",
+      "source": "https://baotanglichsu.vn/vi/Articles/4050/trieu-tay-son-1778-1802",
+      "status": "published",
+      "dateLabel": "Tết Kỷ Dậu 1789",
+      "locator": {
+        "region": "vn",
+        "place": "Ngọc Hồi",
+        "x": 47.1,
+        "y": 29.58
+      }
+    },
+    {
+      "id": "vn-event-toan-quoc",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "name": "Toàn quốc kháng chiến chống thực dân Pháp",
+      "year": 1946,
+      "datePrecision": "day",
+      "desc": "Sau thời gian đàm phán và nhân nhượng để giữ hòa bình, tình hình ngày càng căng thẳng. Tối 19 tháng 12, chiến đấu bùng nổ tại Hà Nội rồi lan rộng.",
+      "significance": "Chiến đấu trong đô thị góp phần giữ chân quân Pháp để các cơ quan và lực lượng chuyển về căn cứ, chuẩn bị kháng chiến lâu dài.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Hà Nội và nhiều đô thị",
+      "source": "https://baotanglichsu.vn/vi/Articles/4055/cuoc-khang-chien-chong-thuc-dan-phap-1946-1954",
+      "status": "published",
+      "date": "1946-12-19",
+      "locator": {
+        "region": "vn",
+        "place": "Hà Nội",
+        "x": 47.12,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-viet-bac",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "name": "Chiến dịch Việt Bắc",
+      "year": 1947,
+      "datePrecision": "year",
+      "desc": "Quân Pháp tiến công lên Việt Bắc nhằm đánh vào cơ quan đầu não kháng chiến. Quân dân Việt Nam đánh trả trên các hướng đường bộ và đường sông, bảo vệ căn cứ.",
+      "significance": "Thất bại của cuộc tiến công làm phá sản kế hoạch đánh nhanh thắng nhanh của Pháp.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Căn cứ địa Việt Bắc",
+      "source": "https://baotanglichsu.vn/vi/Articles/4055/cuoc-khang-chien-chong-thuc-dan-phap-1946-1954",
+      "status": "published",
+      "dateLabel": "Thu – đông 1947",
+      "locator": {
+        "region": "vn",
+        "place": "Việt Bắc",
+        "x": 47.12,
+        "y": 24.17
+      }
+    },
+    {
+      "id": "vn-event-bien-gioi",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "name": "Chiến dịch Biên giới",
+      "year": 1950,
+      "datePrecision": "year",
+      "desc": "Quân đội Việt Nam mở chiến dịch trên tuyến đường số 4, chọn Đông Khê làm điểm mở đầu. Việc đánh quân tiếp viện và rút lui làm đứt hệ thống phòng thủ của Pháp.",
+      "significance": "Vùng biên giới được khai thông, căn cứ Việt Bắc được củng cố và phía Việt Nam giành thế chủ động trên chiến trường chính Bắc Bộ.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Cao Bằng – Lạng Sơn",
+      "source": "https://baotanglichsu.vn/vi/Articles/4055/cuoc-khang-chien-chong-thuc-dan-phap-1946-1954",
+      "status": "published",
+      "dateLabel": "Thu – đông 1950",
+      "locator": {
+        "region": "vn",
+        "place": "Đông Khê",
+        "x": 48.58,
+        "y": 23.21
+      }
+    },
+    {
+      "id": "vn-event-dong-khoi",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "name": "Phong trào Đồng khởi ở Bến Tre",
+      "year": 1960,
+      "datePrecision": "year",
+      "desc": "Từ một số xã ở Mỏ Cày, nhân dân nổi dậy, kết hợp đấu tranh chính trị với lực lượng vũ trang hỗ trợ. Phong trào lan rộng đến nhiều địa phương ở miền Nam.",
+      "significance": "Đồng khởi đánh dấu bước chuyển quan trọng của cách mạng miền Nam từ giữ gìn lực lượng sang thế tiến công.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Mỏ Cày, Bến Tre",
+      "source": "https://baotanglichsu.vn/vi/Articles/4059/mot-so-vu-khi-tu-tao-nhan-dan-ben-tre-dung-trong-phong-trao-djong-khoi-nam-1960",
+      "status": "published",
+      "dateLabel": "Tháng 1/1960",
+      "locator": {
+        "region": "vn",
+        "place": "Mỏ Cày",
+        "x": 48.43,
+        "y": 74.46
+      }
+    },
+    {
+      "id": "vn-event-mau-than",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "name": "Tổng tiến công và nổi dậy Tết Mậu Thân",
+      "year": 1968,
+      "datePrecision": "year",
+      "desc": "Lực lượng cách mạng đồng loạt tiến công nhiều đô thị và căn cứ quân sự. Cuộc tiến công gây chấn động chính trị lớn tại Hoa Kỳ, đồng thời gây tổn thất nặng cho lực lượng tiến công.",
+      "significance": "Sự kiện góp phần khiến Hoa Kỳ điều chỉnh chiến lược và chấp nhận đàm phán tại Paris. Tiến trình thương lượng còn kéo dài nhiều năm.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Nhiều đô thị miền Nam",
+      "source": "https://baotanglichsu.vn/vi/Articles/4058/cuoc-khang-chien-chong-dje-quoc-my-giai-phong-mien-nam-thong-nhat-djat-nuoc-1955-1975",
+      "status": "published",
+      "dateLabel": "Tết Mậu Thân 1968",
+      "locator": {
+        "region": "vn",
+        "place": "Huế, một trong các đô thị",
+        "x": 51.48,
+        "y": 48.08
+      }
+    },
+    {
+      "id": "vn-event-phong-khong",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "name": "Hà Nội, Hải Phòng chống tập kích đường không",
+      "year": 1972,
+      "datePrecision": "year",
+      "desc": "Trong 12 ngày đêm cuối tháng 12, quân dân miền Bắc tổ chức phòng không và sơ tán trước cuộc tập kích đường không quy mô lớn của Hoa Kỳ.",
+      "significance": "Kết quả trên chiến trường là một yếu tố tác động đến giai đoạn cuối của cuộc đàm phán Paris.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Hà Nội và Hải Phòng",
+      "source": "https://hoangthanhthanglong.vn/khu-di-tich-trung-tam-hoang-thanh-thang-long/",
+      "status": "published",
+      "dateLabel": "Tháng 12/1972",
+      "locator": {
+        "region": "vn",
+        "place": "Hà Nội",
+        "x": 47.12,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-paris",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "name": "Kí Hiệp định Paris về Việt Nam",
+      "year": 1973,
+      "datePrecision": "day",
+      "desc": "Các bên kí hiệp định về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam. Hiệp định quy định ngừng bắn và việc rút quân Hoa Kỳ cùng quân đồng minh của Hoa Kỳ.",
+      "significance": "So sánh lực lượng thay đổi sau khi quân Hoa Kỳ rút đi. Giao tranh ở miền Nam vẫn tiếp diễn đến năm 1975.",
+      "image": "/assets/photos/thpt-82.jpg",
+      "imageAlt": "Bản Hiệp định Paris về Việt Nam trưng bày tại bảo tàng",
+      "location": "Paris, Pháp",
+      "source": "https://history.state.gov/milestones/1969-1976/ending-vietnam",
+      "status": "published",
+      "date": "1973-01-27",
+      "locator": {
+        "region": "europe",
+        "place": "Paris",
+        "x": 36.25,
+        "y": 53.17
+      }
+    },
+    {
+      "id": "vn-event-tong-tuyen-cu",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "name": "Tổng tuyển cử bầu Quốc hội chung cả nước",
+      "year": 1976,
+      "datePrecision": "day",
+      "desc": "Cử tri hai miền tham gia bầu Quốc hội khóa VI. Cuộc bầu cử diễn ra sau khi chiến tranh kết thúc, trong bối cảnh đất nước cần một cơ quan quyền lực nhà nước chung.",
+      "significance": "Kết quả bầu cử tạo cơ sở để Quốc hội quyết định những vấn đề chung của quốc gia thống nhất.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Việt Nam",
+      "source": "https://vanban.chinhphu.vn/giai-doan-1976-1985-dat-nuoc-thong-nhat-xay-dung-va-bao-ve-to-quoc-xhcn/i-chinh-phu-nhiem-ky-quoc-hoi-khoa-vi-1976-1981-2892",
+      "status": "published",
+      "date": "1976-04-25",
+      "locator": {
+        "region": "vn",
+        "place": "Việt Nam",
+        "x": 48.25,
+        "y": 46.25
+      }
+    },
+    {
+      "id": "vn-event-thong-nhat",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "name": "Quốc hội khóa VI họp kì đầu tiên",
+      "year": 1976,
+      "datePrecision": "day",
+      "desc": "Quốc hội họp từ ngày 24 tháng 6 đến ngày 3 tháng 7, quyết định tên nước là Cộng hòa xã hội chủ nghĩa Việt Nam, thủ đô là Hà Nội và kiện toàn bộ máy nhà nước.",
+      "significance": "Kì họp đánh dấu việc hoàn thành thống nhất đất nước về mặt nhà nước sau thắng lợi quân sự năm 1975.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Hà Nội",
+      "source": "https://vanban.chinhphu.vn/giai-doan-1976-1985-dat-nuoc-thong-nhat-xay-dung-va-bao-ve-to-quoc-xhcn/i-chinh-phu-nhiem-ky-quoc-hoi-khoa-vi-1976-1981-2892",
+      "status": "published",
+      "dateLabel": "24/06 – 03/07/1976",
+      "date": "1976-06-24",
+      "locator": {
+        "region": "vn",
+        "place": "Hà Nội",
+        "x": 47.12,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-lhq",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "name": "Việt Nam gia nhập Liên hợp quốc",
+      "year": 1977,
+      "datePrecision": "day",
+      "desc": "Đại hội đồng Liên hợp quốc kết nạp Việt Nam làm thành viên. Việt Nam có thêm diễn đàn để tham gia giải quyết các vấn đề quốc tế và hợp tác phát triển.",
+      "significance": "Đây là một dấu mốc của quá trình mở rộng quan hệ đối ngoại sau khi đất nước thống nhất.",
+      "image": "",
+      "imageAlt": "",
+      "location": "New York, Hoa Kỳ",
+      "source": "https://vanban.chinhphu.vn/giai-doan-1976-1985-dat-nuoc-thong-nhat-xay-dung-va-bao-ve-to-quoc-xhcn/i-chinh-phu-nhiem-ky-quoc-hoi-khoa-vi-1976-1981-2892",
+      "status": "published",
+      "date": "1977-09-20",
+      "locator": {
+        "region": "america",
+        "place": "New York",
+        "x": 70.73,
+        "y": 28.58
+      }
+    },
+    {
+      "id": "vn-event-doi-moi",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "name": "Đại hội VI đề ra đường lối Đổi mới",
+      "year": 1986,
+      "datePrecision": "year",
+      "desc": "Trước những khó khăn kinh tế và xã hội, Đại hội VI đề ra đường lối Đổi mới toàn diện, trước hết là đổi mới tư duy kinh tế. Những thay đổi được triển khai từng bước trong các năm sau.",
+      "significance": "Đổi mới tạo điều kiện phát huy các nguồn lực sản xuất, cải thiện đời sống và mở rộng hợp tác kinh tế với bên ngoài.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Hà Nội",
+      "source": "https://www.worldbank.org/en/country/vietnam/overview",
+      "status": "published",
+      "dateLabel": "Tháng 12/1986",
+      "locator": {
+        "region": "vn",
+        "place": "Hà Nội",
+        "x": 47.12,
+        "y": 29.04
+      }
+    },
+    {
+      "id": "vn-event-wto",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "name": "Việt Nam trở thành thành viên WTO",
+      "year": 2007,
+      "datePrecision": "day",
+      "desc": "Sau quá trình đàm phán và hoàn tất thủ tục gia nhập, Việt Nam chính thức trở thành thành viên của Tổ chức Thương mại Thế giới. Ngày có hiệu lực khác với ngày thông qua hồ sơ năm 2006.",
+      "significance": "Doanh nghiệp có thêm cơ hội tiếp cận thị trường đồng thời phải thích ứng với cạnh tranh và các cam kết thương mại.",
+      "image": "",
+      "imageAlt": "",
+      "location": "Tổ chức Thương mại Thế giới",
+      "source": "https://www.wto.org/english/thewto_e/countries_e/vietnam_e.htm",
+      "status": "published",
+      "date": "2007-01-11",
+      "locator": {
+        "region": "europe",
+        "place": "Genève, trụ sở WTO",
+        "x": 40.37,
+        "y": 60.56
+      }
     }
   ],
   "timelines": [
@@ -1651,7 +3343,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 2,
@@ -1672,7 +3367,11 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        11,
+        12
+      ]
     },
     {
       "id": 3,
@@ -1688,7 +3387,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 4,
@@ -1703,7 +3405,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 5,
@@ -1718,7 +3423,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 6,
@@ -1733,7 +3441,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": "world-timeline-civilizations",
@@ -1932,6 +3643,174 @@
       ],
       "status": "published",
       "teacherId": 2
+    },
+    {
+      "id": "vn-timeline-co-dai",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "teacherId": 2,
+      "title": "Văn minh trên đất nước Việt Nam",
+      "description": "Từ trống đồng đến đền tháp, tìm hiểu cư dân từng vùng qua hiện vật họ để lại.",
+      "eventIds": [
+        "vn-event-dong-son",
+        "vn-event-co-loa",
+        "vn-event-oc-eo",
+        "vn-event-champa",
+        "vn-event-my-son"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "vn-timeline-dai-viet",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "teacherId": 2,
+      "title": "Văn minh Đại Việt và truyền thống hiếu học",
+      "description": "Tìm hiểu cách kinh đô, trường học, khoa thi và bia đá phản ánh đời sống văn hóa Đại Việt.",
+      "eventIds": [
+        "vn-event-thang-long",
+        "vn-event-van-mieu",
+        "vn-event-khoa-thi",
+        "vn-event-quoc-tu-giam",
+        "vn-event-bia-tien-si"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "vn-timeline-giu-nuoc",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "teacherId": 2,
+      "title": "Khởi nghĩa và chiến tranh bảo vệ Tổ quốc",
+      "description": "Phân biệt đấu tranh giành quyền tự chủ với kháng chiến bảo vệ một quốc gia độc lập.",
+      "eventIds": [
+        "vn-event-trung",
+        "vn-event-van-xuan",
+        "vn-event-bd938",
+        "vn-event-nhu-nguyet",
+        "vn-event-tran",
+        "vn-event-bd1288"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "vn-timeline-cai-cach",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "teacherId": 2,
+      "title": "Ba cuộc cải cách trong lịch sử Việt Nam",
+      "description": "So sánh bối cảnh, biện pháp và tác dụng của các cải cách thời Hồ, Lê sơ và Nguyễn.",
+      "eventIds": [
+        "vn-event-tay-do",
+        "vn-event-ho",
+        "vn-event-dao",
+        "vn-event-quang-nam",
+        "vn-event-minh-mang"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "vn-timeline-lam-son",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "teacherId": 2,
+      "title": "Từ khởi nghĩa Lam Sơn đến phong trào Tây Sơn",
+      "description": "Đọc diễn biến của hai phong trào, phân biệt nhiệm vụ giành độc lập và bảo vệ đất nước.",
+      "eventIds": [
+        "vn-event-lam-son",
+        "vn-event-chi-lang",
+        "vn-event-le-so",
+        "vn-event-rach-gam",
+        "vn-event-ngoc-hoi"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "vn-timeline-khang-chien",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "title": "Từ độc lập đến hòa bình và thống nhất",
+      "description": "Đối chiếu diễn biến trên chiến trường với hoạt động ngoại giao từ năm 1945 đến năm 1975.",
+      "eventIds": [
+        5,
+        "vn-event-toan-quoc",
+        "vn-event-viet-bac",
+        "vn-event-bien-gioi",
+        6,
+        7,
+        "vn-event-dong-khoi",
+        "vn-event-mau-than",
+        "vn-event-phong-khong",
+        "vn-event-paris",
+        8
+      ],
+      "status": "published"
+    },
+    {
+      "id": "vn-timeline-hoi-nhap",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "teacherId": 2,
+      "title": "Việt Nam sau năm 1975, Đổi mới và hội nhập",
+      "description": "Phân biệt thống nhất về mặt nhà nước, đổi mới kinh tế và mở rộng quan hệ đối ngoại.",
+      "eventIds": [
+        "vn-event-tong-tuyen-cu",
+        "vn-event-thong-nhat",
+        "vn-event-lhq",
+        "vn-event-doi-moi",
+        "vn-event-wto"
+      ],
+      "status": "published"
     }
   ],
   "causalityLinks": [
@@ -1945,7 +3824,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 2,
@@ -1957,7 +3839,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 3,
@@ -1969,7 +3854,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 4,
@@ -1981,7 +3869,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 5,
@@ -1993,7 +3884,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 6,
@@ -2005,7 +3899,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": "world-link-001",
@@ -2144,6 +4041,312 @@
       "description": "Việc kí Hiệp ước Maastricht chưa lập tức làm EU ra đời về pháp lí. Sau quá trình phê chuẩn theo quy định, hiệp ước có hiệu lực ngày 1/11/1993 và chính thức thành lập Liên minh châu Âu.",
       "periodId": "world-period-integration",
       "teacherId": 2
+    },
+    {
+      "id": "vn-link-co-dai-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "teacherId": 2,
+      "fromEventId": "vn-event-dong-son",
+      "toEventId": "vn-event-co-loa",
+      "label": "cung cấp nền tảng kĩ thuật cho",
+      "description": "Các dấu tích luyện kim tại Cổ Loa giúp giải thích việc chế tác công cụ và vũ khí. Vị trí địa lí và tổ chức nhân lực cũng có vai trò quan trọng."
+    },
+    {
+      "id": "vn-link-co-dai-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "teacherId": 2,
+      "fromEventId": "vn-event-champa",
+      "toEventId": "vn-event-my-son",
+      "label": "tạo bối cảnh hình thành",
+      "description": "Các cộng đồng Chăm và vương quyền bảo trợ hoạt động tôn giáo, góp phần duy trì việc xây dựng và tu bổ đền tháp qua nhiều đời."
+    },
+    {
+      "id": "vn-link-dai-viet-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "teacherId": 2,
+      "fromEventId": "vn-event-thang-long",
+      "toEventId": "vn-event-van-mieu",
+      "label": "tạo không gian phát triển",
+      "description": "Kinh đô tập trung triều đình và người có học. Việc xây Văn Miếu còn gắn với chính sách giáo dục của nhà Lý."
+    },
+    {
+      "id": "vn-link-dai-viet-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "teacherId": 2,
+      "fromEventId": "vn-event-khoa-thi",
+      "toEventId": "vn-event-bia-tien-si",
+      "label": "hình thành truyền thống được ghi lại bằng",
+      "description": "Khoa cử diễn ra qua nhiều triều đại. Những tấm bia dựng thời Lê ghi lại các khoa thi từ năm 1442, không ghi khoa năm 1075."
+    },
+    {
+      "id": "vn-link-giu-nuoc-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "teacherId": 2,
+      "fromEventId": "vn-event-bd938",
+      "toEventId": "vn-event-bd1288",
+      "label": "gợi cách so sánh với",
+      "description": "Hai trận đều khai thác thủy triều và bãi cọc. Năm 938 chặn quân tiến vào, năm 1288 đánh đoàn thuyền rút ra. Đây là liên hệ về nghệ thuật quân sự."
+    },
+    {
+      "id": "vn-link-giu-nuoc-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "teacherId": 2,
+      "fromEventId": "vn-event-tran",
+      "toEventId": "vn-event-bd1288",
+      "label": "để lại kinh nghiệm cho",
+      "description": "Bảo toàn lực lượng rồi phản công đúng lúc là kinh nghiệm nổi bật. Năm 1288, quân Trần còn tận dụng việc đối phương gặp khó khăn về tiếp tế."
+    },
+    {
+      "id": "vn-link-cai-cach-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "teacherId": 2,
+      "fromEventId": "vn-event-tay-do",
+      "toEventId": "vn-event-ho",
+      "label": "chuẩn bị trung tâm chính trị cho",
+      "description": "Việc xây thành và dời đô diễn ra cuối thời Trần. Khi nhà Hồ thành lập, Tây Đô đã có cơ sở để đặt triều đình."
+    },
+    {
+      "id": "vn-link-cai-cach-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "teacherId": 2,
+      "fromEventId": "vn-event-dao",
+      "toEventId": "vn-event-quang-nam",
+      "label": "đặt khuôn khổ tổ chức cho",
+      "description": "Đạo mới sử dụng mô hình thừa tuyên đã có. Việc lập đạo còn gắn với biến động lãnh thổ năm 1471."
+    },
+    {
+      "id": "vn-link-lam-son-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "teacherId": 2,
+      "fromEventId": "vn-event-lam-son",
+      "toEventId": "vn-event-chi-lang",
+      "label": "xây dựng lực lượng tiến tới",
+      "description": "Qua nhiều năm mở rộng căn cứ và chuyển sang tiến công, nghĩa quân có khả năng chủ động lựa chọn hướng đánh viện binh."
+    },
+    {
+      "id": "vn-link-lam-son-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "teacherId": 2,
+      "fromEventId": "vn-event-chi-lang",
+      "toEventId": "vn-event-le-so",
+      "label": "tạo điều kiện khôi phục độc lập trước khi",
+      "description": "Thất bại của viện binh góp phần dẫn tới Hội thề Đông Quan và việc quân Minh rút đi. Sau đó Lê Lợi lên ngôi."
+    },
+    {
+      "id": "vn-link-khang-chien-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "fromEventId": "vn-event-toan-quoc",
+      "toEventId": "vn-event-viet-bac",
+      "label": "đặt ra nhiệm vụ bảo vệ căn cứ trong",
+      "description": "Khi cuộc kháng chiến chuyển sang lâu dài, giữ an toàn cho cơ quan lãnh đạo và lực lượng ở Việt Bắc trở nên đặc biệt quan trọng."
+    },
+    {
+      "id": "vn-link-khang-chien-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "fromEventId": "vn-event-viet-bac",
+      "toEventId": "vn-event-bien-gioi",
+      "label": "góp phần tích lũy lực lượng cho",
+      "description": "Bảo vệ được căn cứ là một điều kiện để phát triển lực lượng. Đến năm 1950, nhu cầu mở đường liên lạc quốc tế và tương quan lực lượng mới thúc đẩy chiến dịch chủ động tiến công."
+    },
+    {
+      "id": "vn-link-khang-chien-3",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "fromEventId": "vn-event-bien-gioi",
+      "toEventId": 6,
+      "label": "góp phần tạo thế chủ động trước",
+      "description": "Sau năm 1950, quân đội Việt Nam có thêm điều kiện mở nhiều chiến dịch. Quyết định tác chiến năm 1954 còn gắn với tình hình cụ thể ở Tây Bắc."
+    },
+    {
+      "id": "vn-link-khang-chien-4",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "fromEventId": "vn-event-mau-than",
+      "toEventId": "vn-event-paris",
+      "label": "thúc đẩy quá trình đàm phán dẫn đến",
+      "description": "Đàm phán mở ra năm 1968 nhưng trải qua nhiều vòng thương lượng. Kết quả năm 1973 còn chịu tác động của tình hình quân sự và chính trị quốc tế."
+    },
+    {
+      "id": "vn-link-khang-chien-5",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "fromEventId": "vn-event-phong-khong",
+      "toEventId": "vn-event-paris",
+      "label": "tác động tới giai đoạn cuối trước khi kí",
+      "description": "Đàm phán đã diễn ra từ nhiều năm trước. Những diễn biến cuối năm 1972 có ảnh hưởng đến thời điểm nối lại thương lượng và hoàn tất hiệp định."
+    },
+    {
+      "id": "vn-link-khang-chien-6",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "fromEventId": "vn-event-paris",
+      "toEventId": 8,
+      "label": "làm thay đổi tương quan lực lượng trước",
+      "description": "Việc quân Hoa Kỳ rút đi tạo điều kiện mới. Kết quả năm 1975 còn phụ thuộc vào quá trình chuẩn bị và các quyết định chiến lược sau đó."
+    },
+    {
+      "id": "vn-link-hoi-nhap-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "teacherId": 2,
+      "fromEventId": "vn-event-tong-tuyen-cu",
+      "toEventId": "vn-event-thong-nhat",
+      "label": "bầu ra cơ quan thực hiện",
+      "description": "Tổng tuyển cử tạo lập Quốc hội chung. Tại kì họp đầu tiên, đại biểu cả nước quyết định các vấn đề về tổ chức nhà nước."
+    },
+    {
+      "id": "vn-link-hoi-nhap-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "teacherId": 2,
+      "fromEventId": "vn-event-doi-moi",
+      "toEventId": "vn-event-wto",
+      "label": "tạo điều kiện cho quá trình hội nhập dẫn tới",
+      "description": "Cải cách trong nước tạo cơ sở cho việc mở rộng quan hệ kinh tế. Tư cách thành viên WTO còn đòi hỏi đàm phán và thực hiện những cam kết cụ thể."
     }
   ],
   "quizQuestions": [
@@ -2164,7 +4367,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        11
+      ]
     },
     {
       "id": 2,
@@ -2183,7 +4389,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 3,
@@ -2202,7 +4411,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 4,
@@ -2221,7 +4433,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 5,
@@ -2240,7 +4455,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 6,
@@ -2259,7 +4477,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 7,
@@ -2278,7 +4499,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 8,
@@ -2297,7 +4521,10 @@
       "teacherId": 2,
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": "world-quiz-001",
@@ -2880,6 +5107,558 @@
       "explanation": "Euro dùng cho giao dịch phi tiền mặt từ 1999; tiền giấy và tiền kim loại lưu hành năm 2002, ban đầu tại 12 nước.",
       "difficulty": "easy",
       "teacherId": 2
+    },
+    {
+      "id": "vn-quiz-co-dai-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "teacherId": 2,
+      "eventId": "vn-event-dong-son",
+      "question": "Hiện vật nào tiêu biểu cho kĩ thuật luyện kim Đông Sơn?",
+      "options": [
+        "Bia tiến sĩ",
+        "Trống đồng",
+        "Gạch tháp Chăm",
+        "Gốm men lam"
+      ],
+      "answer": 1,
+      "explanation": "Đúc trống với hoa văn phức tạp đòi hỏi khả năng tạo khuôn, phối hợp kim loại và kiểm soát nhiệt độ.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "vn-quiz-co-dai-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "teacherId": 2,
+      "eventId": "vn-event-oc-eo",
+      "question": "Tìm thấy hiện vật có nguồn gốc xa tại Óc Eo giúp củng cố nhận định nào?",
+      "options": [
+        "Cư dân sống biệt lập",
+        "Cư dân không biết chế tác",
+        "Óc Eo là kinh đô Âu Lạc",
+        "Phù Nam tham gia mạng lưới trao đổi hàng hóa"
+      ],
+      "answer": 3,
+      "explanation": "Đồ vật từ nhiều nơi phản ánh sự lưu chuyển hàng hóa. Muốn xác định tuyến giao thương cụ thể còn phải đối chiếu thêm tư liệu.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "vn-quiz-co-dai-3",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "teacherId": 2,
+      "eventId": "vn-event-my-son",
+      "question": "Để nghiên cứu cách người Chăm tiếp thu văn hóa Ấn Độ, nên làm gì?",
+      "options": [
+        "So sánh hình tượng tôn giáo và kĩ thuật tạo tác tại các di tích",
+        "Đếm số khách tham quan",
+        "Chỉ đo chiều cao tháp",
+        "Chỉ tra tên địa danh hiện nay"
+      ],
+      "answer": 0,
+      "explanation": "So sánh cả biểu tượng lẫn cách chế tác giúp nhận ra yếu tố được tiếp thu và sáng tạo của cư dân địa phương.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "vn-quiz-dai-viet-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "teacherId": 2,
+      "eventId": "vn-event-thang-long",
+      "question": "Đại La được đổi tên thành gì khi nhà Lý dời đô năm 1010?",
+      "options": [
+        "Phú Xuân",
+        "Hoa Lư",
+        "Thăng Long",
+        "Tây Đô"
+      ],
+      "answer": 2,
+      "explanation": "Lý Công Uẩn chuyển kinh đô từ Hoa Lư ra Đại La và đặt tên mới là Thăng Long.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "vn-quiz-dai-viet-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "teacherId": 2,
+      "eventId": "vn-event-quoc-tu-giam",
+      "question": "Hoạt động nào thể hiện chức năng đào tạo của nhà nước thời Lý?",
+      "options": [
+        "Tổ chức đắp đê",
+        "Lập Quốc Tử Giám",
+        "Đúc tiền",
+        "Xây thành phòng thủ"
+      ],
+      "answer": 1,
+      "explanation": "Quốc Tử Giám là nơi tổ chức dạy học. Thi tuyển lại là khâu lựa chọn người có học vấn.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "vn-quiz-dai-viet-3",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "teacherId": 2,
+      "eventId": "vn-event-bia-tien-si",
+      "question": "Bia ghi khoa thi năm 1442 nhưng được dựng năm 1484. Nên giải thích thế nào?",
+      "options": [
+        "Hai năm phải trùng nhau",
+        "Khoa thi kéo dài 42 năm",
+        "Bia luôn có trước khoa thi",
+        "Thời điểm sự kiện và thời điểm ghi lại sự kiện khác nhau"
+      ],
+      "answer": 3,
+      "explanation": "Triều Lê cho dựng bia để ghi cả những khoa thi trước đó. Người đọc tư liệu cần phân biệt hai niên đại.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "vn-quiz-giu-nuoc-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "teacherId": 2,
+      "eventId": "vn-event-van-xuan",
+      "question": "Lý Bí đặt quốc hiệu nào sau khi lên ngôi?",
+      "options": [
+        "Đại Cồ Việt",
+        "Đại Việt",
+        "Vạn Xuân",
+        "Đại Ngu"
+      ],
+      "answer": 2,
+      "explanation": "Năm 544, Lý Bí xưng hoàng đế, đặt quốc hiệu Vạn Xuân để khẳng định quyền tự chủ.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "vn-quiz-giu-nuoc-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "teacherId": 2,
+      "eventId": "vn-event-bd938",
+      "question": "Chiến thắng năm 938 có ý nghĩa bước ngoặt nào?",
+      "options": [
+        "Mở ra thời kì độc lập tự chủ lâu dài",
+        "Mở đầu phong trào Tây Sơn",
+        "Chấm dứt ách đô hộ của nhà Minh",
+        "Kết thúc kháng chiến chống Tống"
+      ],
+      "answer": 0,
+      "explanation": "Ngô Quyền đánh tan quân Nam Hán, tạo điều kiện để dân tộc bước vào thời kì độc lập lâu dài.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "vn-quiz-giu-nuoc-3",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "teacherId": 2,
+      "eventId": "vn-event-bd1288",
+      "question": "Điểm khác nhau về thế trận Bạch Đằng năm 938 và 1288 là gì?",
+      "options": [
+        "Chỉ năm 938 có sử dụng cọc",
+        "Chỉ năm 1288 có thủy quân",
+        "Hai trận đều đánh quân Tống",
+        "Năm 938 chặn quân tiến vào, năm 1288 đánh quân rút lui"
+      ],
+      "answer": 3,
+      "explanation": "Địa hình có nét tương đồng nhưng mục tiêu tác chiến, đối phương và thời cơ của hai trận khác nhau.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "vn-quiz-cai-cach-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "teacherId": 2,
+      "eventId": "vn-event-tay-do",
+      "question": "Thành Tây Đô gắn với nhân vật nào?",
+      "options": [
+        "Ngô Quyền",
+        "Hồ Quý Ly",
+        "Lý Bí",
+        "Nguyễn Huệ"
+      ],
+      "answer": 1,
+      "explanation": "Hồ Quý Ly cho xây thành từ năm 1397, khi nhà Trần vẫn còn tồn tại.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "vn-quiz-cai-cach-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "teacherId": 2,
+      "eventId": "vn-event-quang-nam",
+      "question": "Vì sao có tài liệu ghi 12, tài liệu khác ghi 13 đạo thừa tuyên thời Lê Thánh Tông?",
+      "options": [
+        "Do cách tính tháng âm lịch",
+        "Vì một bên tính cả phủ Thừa Thiên",
+        "Do Quảng Nam được lập thêm năm 1471",
+        "Do đổi quốc hiệu"
+      ],
+      "answer": 2,
+      "explanation": "Năm 1466 có 12 đạo. Việc lập thêm Quảng Nam năm 1471 làm thay đổi tổng số.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "vn-quiz-cai-cach-3",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "teacherId": 2,
+      "eventId": "vn-event-minh-mang",
+      "question": "Điểm chung của cải cách hành chính thời Lê Thánh Tông và Minh Mạng là gì?",
+      "options": [
+        "Tổ chức lại địa phương để tăng hiệu lực quản lí của trung ương",
+        "Cùng chia cả nước thành 30 tỉnh",
+        "Cùng xây dựng Tây Đô",
+        "Cùng ban hành tiền giấy"
+      ],
+      "answer": 0,
+      "explanation": "Hai triều đại dùng đơn vị khác nhau nhưng đều chú trọng kiện toàn bộ máy và quản lí địa phương.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "vn-quiz-lam-son-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "teacherId": 2,
+      "eventId": "vn-event-lam-son",
+      "question": "Khởi nghĩa Lam Sơn bắt đầu ở đâu?",
+      "options": [
+        "Bình Định",
+        "Thanh Hóa",
+        "Thăng Long",
+        "Mỹ Tho"
+      ],
+      "answer": 1,
+      "explanation": "Lê Lợi dựng cờ tại Lam Sơn, Thanh Hóa vào năm 1418.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "vn-quiz-lam-son-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "teacherId": 2,
+      "eventId": "vn-event-chi-lang",
+      "question": "Đánh viện binh tại Chi Lăng – Xương Giang có tác dụng gì?",
+      "options": [
+        "Buộc quân Xiêm rút khỏi sông Tiền",
+        "Mở đầu kháng chiến chống Tống",
+        "Đưa quân Thanh vào thế bị động",
+        "Làm quân Minh ở Đông Quan mất hi vọng được cứu viện"
+      ],
+      "answer": 3,
+      "explanation": "Nghĩa quân đánh lực lượng từ bên ngoài đến giải vây, qua đó gây sức ép để quân Minh đàm phán rút lui.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "vn-quiz-lam-son-3",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "teacherId": 2,
+      "eventId": "vn-event-ngoc-hoi",
+      "question": "Nhận xét nào đúng khi so sánh Rạch Gầm – Xoài Mút và Ngọc Hồi – Đống Đa?",
+      "options": [
+        "Hai trận đều diễn ra ở Bắc Bộ",
+        "Cả hai cùng chống quân Minh",
+        "Nguyễn Huệ chủ động chọn thế trận và thời cơ phù hợp từng địa bàn",
+        "Cả hai chỉ sử dụng thủy quân"
+      ],
+      "answer": 2,
+      "explanation": "Trận năm 1785 tận dụng địa hình sông nước. Năm 1789, Quang Trung dùng tốc độ và yếu tố bất ngờ để đánh quân Thanh.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "vn-quiz-khang-chien-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "eventId": "vn-event-viet-bac",
+      "question": "Mục tiêu trực tiếp của quân dân Việt Nam trong chiến dịch Việt Bắc năm 1947 là gì?",
+      "options": [
+        "Bảo vệ căn cứ và cơ quan đầu não kháng chiến",
+        "Mở mặt trận ngoại giao ở Paris",
+        "Giải phóng Sài Gòn",
+        "Thực hiện tổng tuyển cử cả nước"
+      ],
+      "answer": 0,
+      "explanation": "Quân Pháp tiến công lên căn cứ Việt Bắc nên nhiệm vụ trực tiếp là đánh lui cuộc tiến công, bảo vệ lực lượng kháng chiến.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "vn-quiz-khang-chien-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "eventId": "vn-event-bien-gioi",
+      "question": "Điểm khác về thế chủ động của Việt Nam trong chiến dịch Biên giới 1950 so với Việt Bắc 1947 là gì?",
+      "options": [
+        "Cả hai đều do Pháp chọn địa bàn tiến công",
+        "Đều diễn ra sau khi kí Hiệp định Genève",
+        "Năm 1950 Việt Nam chủ động mở chiến dịch, năm 1947 đối phó cuộc tiến công của Pháp",
+        "Năm 1950 chỉ diễn ra đấu tranh ngoại giao"
+      ],
+      "answer": 2,
+      "explanation": "Năm 1947, quân dân Việt Nam phản công bảo vệ căn cứ. Năm 1950, phía Việt Nam chủ động chọn mục tiêu và mở chiến dịch.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "vn-quiz-khang-chien-3",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "eventId": "vn-event-dong-khoi",
+      "question": "Địa phương nào gắn với phong trào Đồng khởi tháng 1/1960?",
+      "options": [
+        "Thái Nguyên",
+        "Bến Tre",
+        "Cao Bằng",
+        "Hà Nội"
+      ],
+      "answer": 1,
+      "explanation": "Mỏ Cày, Bến Tre là một địa bàn tiêu biểu của phong trào Đồng khởi ở miền Nam.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "vn-quiz-khang-chien-4",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "eventId": "vn-event-mau-than",
+      "question": "Chuyển biến ngoại giao nào gắn với năm 1968?",
+      "options": [
+        "Việt Nam gia nhập WTO",
+        "Kí Hiệp định Genève",
+        "Việt Nam gia nhập Liên hợp quốc",
+        "Bắt đầu đàm phán tại Paris"
+      ],
+      "answer": 3,
+      "explanation": "Cuộc đàm phán tại Paris bắt đầu năm 1968 và kéo dài đến khi hiệp định được kí năm 1973.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "vn-quiz-khang-chien-5",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "eventId": "vn-event-paris",
+      "question": "Vì sao phải phân biệt mốc 1973 và 1975?",
+      "options": [
+        "Năm 1973 kí Hiệp định Paris, năm 1975 kết thúc cuộc kháng chiến chống Mỹ",
+        "Năm 1973 thành lập ASEAN",
+        "Năm 1975 mới bắt đầu đàm phán Paris",
+        "Cả hai cùng chỉ một lễ kí kết"
+      ],
+      "answer": 0,
+      "explanation": "Sau Hiệp định Paris, quân Hoa Kỳ rút nhưng giao tranh vẫn tiếp diễn. Chiến dịch Hồ Chí Minh toàn thắng năm 1975.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "vn-quiz-hoi-nhap-1",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "teacherId": 2,
+      "eventId": "vn-event-thong-nhat",
+      "question": "Vì sao năm 1976 là mốc quan trọng sau thắng lợi năm 1975?",
+      "options": [
+        "Bắt đầu kháng chiến toàn quốc",
+        "Kí Hiệp định Paris",
+        "Hoàn thành thống nhất về mặt nhà nước",
+        "Gia nhập ASEAN"
+      ],
+      "answer": 2,
+      "explanation": "Sau Tổng tuyển cử, Quốc hội chung quyết định tên nước, thủ đô và tổ chức bộ máy nhà nước.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "vn-quiz-hoi-nhap-2",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "teacherId": 2,
+      "eventId": "vn-event-doi-moi",
+      "question": "Đại hội nào đề ra đường lối Đổi mới năm 1986?",
+      "options": [
+        "Đại hội III",
+        "Đại hội IV",
+        "Đại hội V",
+        "Đại hội VI"
+      ],
+      "answer": 3,
+      "explanation": "Đại hội VI diễn ra tháng 12/1986 và đánh dấu bước khởi đầu của công cuộc Đổi mới.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "vn-quiz-hoi-nhap-3",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "teacherId": 2,
+      "eventId": "vn-event-wto",
+      "question": "Tư liệu WTO ghi Việt Nam gia nhập ngày 11/01/2007, trong khi hồ sơ được thông qua năm 2006. Vì sao?",
+      "options": [
+        "Hai tổ chức có cùng tên",
+        "Ngày thông qua hồ sơ và ngày tư cách thành viên có hiệu lực khác nhau",
+        "Việt Nam gia nhập hai lần",
+        "Năm 2006 là năm thành lập Liên hợp quốc"
+      ],
+      "answer": 1,
+      "explanation": "Sau khi hồ sơ được thông qua, Việt Nam còn phải hoàn thành thủ tục để tư cách thành viên chính thức có hiệu lực.",
+      "difficulty": "hard"
     }
   ],
   "quizResults": [
@@ -3532,7 +6311,7 @@
       "periodId": "world-period-civilizations",
       "classIds": [],
       "teacherId": 2,
-      "image": "",
+      "image": "/assets/photos/thpt-2.jpg",
       "sequential": false,
       "status": "published",
       "lessons": [
@@ -3558,7 +6337,8 @@
           ],
           "timelineId": "world-timeline-civilizations"
         }
-      ]
+      ],
+      "imageAlt": "Đại Kim tự tháp Khufu tại Giza"
     },
     {
       "id": "world-course-innovation",
@@ -3576,7 +6356,7 @@
       "periodId": "world-period-innovation",
       "classIds": [],
       "teacherId": 2,
-      "image": "",
+      "image": "/assets/photos/thpt-13.jpg",
       "sequential": false,
       "status": "published",
       "lessons": [
@@ -3603,7 +6383,8 @@
           ],
           "timelineId": "world-timeline-innovation"
         }
-      ]
+      ],
+      "imageAlt": "Bản Kinh Thánh Gutenberg lưu giữ tại Thư viện Công cộng New York"
     },
     {
       "id": "world-course-revolutions",
@@ -3621,7 +6402,7 @@
       "periodId": "world-period-revolutions",
       "classIds": [],
       "teacherId": 2,
-      "image": "",
+      "image": "/assets/photos/thpt-1.jpg",
       "sequential": false,
       "status": "published",
       "lessons": [
@@ -3647,7 +6428,8 @@
           ],
           "timelineId": "world-timeline-revolutions"
         }
-      ]
+      ],
+      "imageAlt": "Tranh khắc tô màu về trận Naseby trong Nội chiến Anh"
     },
     {
       "id": "world-course-wars",
@@ -3666,7 +6448,7 @@
       "periodId": "world-period-wars",
       "classIds": [],
       "teacherId": 2,
-      "image": "",
+      "image": "/assets/photos/thpt-21.jpg",
       "sequential": false,
       "status": "published",
       "lessons": [
@@ -3693,7 +6475,8 @@
           ],
           "timelineId": "world-timeline-wars"
         }
-      ]
+      ],
+      "imageAlt": "Chiến trường Verdun năm 1916 trong Chiến tranh thế giới thứ nhất"
     },
     {
       "id": "world-course-cold-war",
@@ -3711,7 +6494,7 @@
       "periodId": "world-period-cold-war",
       "classIds": [],
       "teacherId": 2,
-      "image": "",
+      "image": "/assets/photos/thpt-29.jpg",
       "sequential": false,
       "status": "published",
       "lessons": [
@@ -3739,7 +6522,8 @@
           ],
           "timelineId": "world-timeline-cold-war"
         }
-      ]
+      ],
+      "imageAlt": "Trang chứng thực bản sao Hiệp ước Bắc Đại Tây Dương"
     },
     {
       "id": "world-course-decolonization",
@@ -3758,7 +6542,7 @@
       "periodId": "world-period-decolonization",
       "classIds": [],
       "teacherId": 2,
-      "image": "",
+      "image": "/assets/photos/thpt-42.jpg",
       "sequential": false,
       "status": "published",
       "lessons": [
@@ -3784,7 +6568,8 @@
           ],
           "timelineId": "world-timeline-decolonization"
         }
-      ]
+      ],
+      "imageAlt": "Sukarno đọc Tuyên ngôn Độc lập Indonesia ngày 17/08/1945"
     },
     {
       "id": "world-course-asean",
@@ -3846,7 +6631,7 @@
       "periodId": "world-period-integration",
       "classIds": [],
       "teacherId": 2,
-      "image": "",
+      "image": "/assets/photos/thpt-53.jpg",
       "sequential": false,
       "status": "published",
       "lessons": [
@@ -3871,6 +6656,322 @@
             "world-event-052"
           ],
           "timelineId": "world-timeline-integration"
+        }
+      ],
+      "imageAlt": "Bản Hiệp ước Maastricht trưng bày tại bảo tàng"
+    },
+    {
+      "id": "vn-course-co-dai",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-co-dai",
+      "teacherId": 2,
+      "title": "Văn minh trên đất nước Việt Nam",
+      "description": "Từ trống đồng đến đền tháp, tìm hiểu cư dân từng vùng qua hiện vật họ để lại.",
+      "grade": 10,
+      "classIds": [],
+      "image": "/assets/photos/thpt-61.jpg",
+      "imageAlt": "Trống đồng Sông Đà thuộc văn hóa Đông Sơn",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "vn-lesson-co-dai-1",
+          "title": "Dấu tích ở lưu vực sông Hồng",
+          "description": "So sánh hoa văn trên trống và dấu tích thành lũy. Mỗi loại tư liệu cho biết điều gì về tổ chức cộng đồng?",
+          "eventIds": [
+            "vn-event-dong-son",
+            "vn-event-co-loa"
+          ],
+          "timelineId": "vn-timeline-co-dai"
+        },
+        {
+          "id": "vn-lesson-co-dai-2",
+          "title": "Từ đồng bằng sông Cửu Long đến miền Trung",
+          "description": "Đối chiếu cảng thị, đền tháp và đồ trang sức để tìm dấu vết giao lưu văn hóa ở Phù Nam và Champa.",
+          "eventIds": [
+            "vn-event-oc-eo",
+            "vn-event-champa",
+            "vn-event-my-son"
+          ],
+          "timelineId": "vn-timeline-co-dai"
+        }
+      ]
+    },
+    {
+      "id": "vn-course-dai-viet",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-dai-viet",
+      "teacherId": 2,
+      "title": "Văn minh Đại Việt và truyền thống hiếu học",
+      "description": "Tìm hiểu cách kinh đô, trường học, khoa thi và bia đá phản ánh đời sống văn hóa Đại Việt.",
+      "grade": 10,
+      "classIds": [],
+      "image": "/assets/photos/thpt-59.jpg",
+      "imageAlt": "Khuê Văn Các trong khu di tích Văn Miếu – Quốc Tử Giám ngày nay",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "vn-lesson-dai-viet-1",
+          "title": "Từ kinh đô đến Văn Miếu",
+          "description": "Vì sao việc lựa chọn kinh đô và xây dựng Văn Miếu cùng phản ánh nhu cầu củng cố quốc gia?",
+          "eventIds": [
+            "vn-event-thang-long",
+            "vn-event-van-mieu"
+          ],
+          "timelineId": "vn-timeline-dai-viet"
+        },
+        {
+          "id": "vn-lesson-dai-viet-2",
+          "title": "Đào tạo và tuyển chọn nhân tài",
+          "description": "Phân biệt nơi học, kì thi và việc ghi danh người đỗ. Đọc niên đại trên bia để nhận ra khoảng cách giữa thi và dựng bia.",
+          "eventIds": [
+            "vn-event-khoa-thi",
+            "vn-event-quoc-tu-giam",
+            "vn-event-bia-tien-si"
+          ],
+          "timelineId": "vn-timeline-dai-viet"
+        }
+      ]
+    },
+    {
+      "id": "vn-course-giu-nuoc",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-giu-nuoc",
+      "teacherId": 2,
+      "title": "Khởi nghĩa và chiến tranh bảo vệ Tổ quốc",
+      "description": "Phân biệt đấu tranh giành quyền tự chủ với kháng chiến bảo vệ một quốc gia độc lập.",
+      "grade": 11,
+      "classIds": [],
+      "image": "/assets/photos/thpt-56.jpg",
+      "imageAlt": "Tranh dân gian Đông Hồ về Hai Bà Trưng",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "vn-lesson-giu-nuoc-1",
+          "title": "Đấu tranh giành quyền tự chủ",
+          "description": "Lập bảng so sánh mục tiêu và kết quả của khởi nghĩa Hai Bà Trưng, khởi nghĩa Lý Bí và chiến thắng Bạch Đằng năm 938.",
+          "eventIds": [
+            "vn-event-trung",
+            "vn-event-van-xuan",
+            "vn-event-bd938"
+          ],
+          "timelineId": "vn-timeline-giu-nuoc"
+        },
+        {
+          "id": "vn-lesson-giu-nuoc-2",
+          "title": "Nghệ thuật giữ nước thời Lý – Trần",
+          "description": "Đối chiếu địa hình sông Như Nguyệt và sông Bạch Đằng. Giải thích vì sao địa hình chỉ phát huy tác dụng khi gắn với cách tổ chức lực lượng.",
+          "eventIds": [
+            "vn-event-nhu-nguyet",
+            "vn-event-tran",
+            "vn-event-bd1288"
+          ],
+          "timelineId": "vn-timeline-giu-nuoc"
+        }
+      ]
+    },
+    {
+      "id": "vn-course-cai-cach",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-cai-cach",
+      "teacherId": 2,
+      "title": "Ba cuộc cải cách trong lịch sử Việt Nam",
+      "description": "So sánh bối cảnh, biện pháp và tác dụng của các cải cách thời Hồ, Lê sơ và Nguyễn.",
+      "grade": 11,
+      "classIds": [],
+      "image": "/assets/photos/thpt-91.jpg",
+      "imageAlt": "Cổng Nam Thành Nhà Hồ ở Thanh Hóa",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "vn-lesson-cai-cach-1",
+          "title": "Củng cố chính quyền thời Hồ và Lê sơ",
+          "description": "Tìm hiểu vai trò kinh đô mới, quốc hiệu và cách tổ chức các đạo thừa tuyên. Phân biệt mục tiêu của từng chính sách.",
+          "eventIds": [
+            "vn-event-tay-do",
+            "vn-event-ho",
+            "vn-event-dao"
+          ],
+          "timelineId": "vn-timeline-cai-cach"
+        },
+        {
+          "id": "vn-lesson-cai-cach-2",
+          "title": "Tổ chức địa phương từ thời Lê đến thời Nguyễn",
+          "description": "Đọc các mốc thay đổi đơn vị hành chính. Giải thích nhu cầu quản lí địa phương thống nhất từ trung ương.",
+          "eventIds": [
+            "vn-event-quang-nam",
+            "vn-event-minh-mang"
+          ],
+          "timelineId": "vn-timeline-cai-cach"
+        }
+      ]
+    },
+    {
+      "id": "vn-course-lam-son",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-lam-son",
+      "teacherId": 2,
+      "title": "Từ khởi nghĩa Lam Sơn đến phong trào Tây Sơn",
+      "description": "Đọc diễn biến của hai phong trào, phân biệt nhiệm vụ giành độc lập và bảo vệ đất nước.",
+      "grade": 11,
+      "classIds": [],
+      "image": "/assets/photos/thpt-64.jpg",
+      "imageAlt": "Tượng Quang Trung tại bảo tàng ở Bình Định",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "vn-lesson-lam-son-1",
+          "title": "Nghĩa quân Lam Sơn và bước ngoặt năm 1427",
+          "description": "Theo dõi quá trình từ căn cứ ban đầu đến chiến thắng trước viện binh và việc khôi phục quốc gia.",
+          "eventIds": [
+            "vn-event-lam-son",
+            "vn-event-chi-lang",
+            "vn-event-le-so"
+          ],
+          "timelineId": "vn-timeline-lam-son"
+        },
+        {
+          "id": "vn-lesson-lam-son-2",
+          "title": "Hai chiến thắng tiêu biểu của Tây Sơn",
+          "description": "So sánh địa bàn, đối phương và cách chọn thời cơ của Nguyễn Huệ năm 1785 và 1789.",
+          "eventIds": [
+            "vn-event-rach-gam",
+            "vn-event-ngoc-hoi"
+          ],
+          "timelineId": "vn-timeline-lam-son"
+        }
+      ]
+    },
+    {
+      "id": "vn-course-khang-chien",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-khang-chien",
+      "teacherId": 2,
+      "title": "Từ độc lập đến hòa bình và thống nhất",
+      "description": "Đối chiếu diễn biến trên chiến trường với hoạt động ngoại giao từ năm 1945 đến năm 1975.",
+      "grade": 12,
+      "classIds": [],
+      "image": "/assets/photos/history-4.jpg",
+      "imageAlt": "Lăng Chủ tịch Hồ Chí Minh, Quảng trường Ba Đình, Hà Nội (2022)",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "vn-lesson-khang-chien-1",
+          "title": "Bảo vệ nền độc lập (1945 – 1954)",
+          "description": "Tìm hiểu vì sao cuộc kháng chiến cần căn cứ địa và đường liên lạc. Liên hệ chuyển biến trên chiến trường với Hội nghị Genève.",
+          "eventIds": [
+            5,
+            "vn-event-toan-quoc",
+            "vn-event-viet-bac",
+            "vn-event-bien-gioi",
+            6
+          ],
+          "timelineId": "vn-timeline-khang-chien"
+        },
+        {
+          "id": "vn-lesson-khang-chien-2",
+          "title": "Đấu tranh thống nhất đất nước (1954 – 1975)",
+          "description": "Xác định những bước chuyển từ Đồng khởi đến Hiệp định Paris và mùa Xuân 1975. Phân biệt kết quả của đàm phán với kết quả cuối cùng của cuộc kháng chiến.",
+          "eventIds": [
+            7,
+            "vn-event-dong-khoi",
+            "vn-event-mau-than",
+            "vn-event-phong-khong",
+            "vn-event-paris",
+            8
+          ],
+          "timelineId": "vn-timeline-khang-chien"
+        }
+      ]
+    },
+    {
+      "id": "vn-course-hoi-nhap",
+      "catalog": "thpt-vn-v1",
+      "scope": "vietnam",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T18:50:00Z",
+      "updatedAt": "2026-12-30T18:50:00Z",
+      "archived": false,
+      "periodId": "vn-period-hoi-nhap",
+      "teacherId": 2,
+      "title": "Việt Nam sau năm 1975, Đổi mới và hội nhập",
+      "description": "Phân biệt thống nhất về mặt nhà nước, đổi mới kinh tế và mở rộng quan hệ đối ngoại.",
+      "grade": 12,
+      "classIds": [],
+      "image": "/assets/photos/history-6.jpg",
+      "imageAlt": "Dinh Độc Lập tại Thành phố Hồ Chí Minh, di tích gắn với ngày 30/04/1975",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "vn-lesson-hoi-nhap-1",
+          "title": "Thống nhất về mặt nhà nước và đối ngoại",
+          "description": "Đối chiếu kết quả Tổng tuyển cử với quyết định của Quốc hội khóa VI. Xác định ý nghĩa của việc gia nhập Liên hợp quốc.",
+          "eventIds": [
+            "vn-event-tong-tuyen-cu",
+            "vn-event-thong-nhat",
+            "vn-event-lhq"
+          ],
+          "timelineId": "vn-timeline-hoi-nhap"
+        },
+        {
+          "id": "vn-lesson-hoi-nhap-2",
+          "title": "Từ Đổi mới đến hội nhập kinh tế",
+          "description": "Đọc thông tin về cải cách trong nước và tư cách thành viên WTO. Phân biệt chủ trương đổi mới với một cam kết thương mại cụ thể.",
+          "eventIds": [
+            "vn-event-doi-moi",
+            "vn-event-wto"
+          ],
+          "timelineId": "vn-timeline-hoi-nhap"
         }
       ]
     }
@@ -4071,7 +7172,10 @@
       "image": "/assets/photos/history-1.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        11
+      ]
     },
     {
       "id": 2,
@@ -4084,7 +7188,10 @@
       "image": "/assets/photos/history-2.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 3,
@@ -4097,7 +7204,10 @@
       "image": "/assets/photos/history-3.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 4,
@@ -4110,7 +7220,10 @@
       "image": "/assets/photos/history-4.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 5,
@@ -4123,7 +7236,10 @@
       "image": "/assets/photos/history-5.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     },
     {
       "id": 6,
@@ -4136,7 +7252,10 @@
       "image": "/assets/photos/history-6.jpg",
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
-      "archived": false
+      "archived": false,
+      "grades": [
+        12
+      ]
     }
   ],
   "notifications": [
@@ -4254,7 +7373,7 @@
   },
   "metadata": {
     "sampleData": true,
-    "note": "Tài khoản, lớp và bài nộp là dữ liệu mô phỏng. Hình SVG là minh họa. Quan hệ lịch sử thể hiện một số tiền đề hoặc bối cảnh, không phải nguyên nhân duy nhất.",
+    "note": "Tài khoản, lớp và bài nộp là dữ liệu mô phỏng. Học liệu chọn lọc cho lớp 10, 11 và 12. Bản đồ chỉ định vị gần đúng. Mỗi liên hệ giải thích một phần bối cảnh.",
     "sources": [
       {
         "key": "danang",
@@ -4290,5 +7409,5 @@
       }
     ]
   },
-  "contentVersion": "world-history-v1"
+  "contentVersion": "thpt-vn-v1.1"
 }

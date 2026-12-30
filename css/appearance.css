@@ -60,3 +60,66 @@ html[data-text-clarity=clear] :is(button,input,select,textarea){font-weight:500}
  .topbar-right{gap:8px}
  .sidebar{background:linear-gradient(100deg,var(--sidebar-light),var(--sidebar-dark))}
 }
+
+/* Keep form controls inside the available grid track, including at 320px. */
+.auth-main,.auth-box,.auth-story,.auth-box .field,.auth-box .split>*{min-width:0}
+.auth-box{width:min(390px,100%);overflow-wrap:anywhere}
+.auth-box .split,.welcome-hero .flex,.workspace .split{flex-wrap:wrap}
+.auth-box .split{gap:8px}
+.auth-main .auth-box .muted,.auth-bottom,.auth-box .field label,.auth-back,.auth-divider,.auth-box .small,.demo-role{font-size:13px}
+.auth-divider,.demo-role,.auth-back,.auth-box .field label{color:var(--muted)}
+.demo-role{background:var(--surface);min-width:0;line-height:1.45}
+.auth-box input,.auth-box select{font-size:16px;min-width:0}
+.auth-box .btn-primary{min-height:46px;font-size:15px}
+:root{--muted:#56637a}
+body.dark{--muted:#bac6d9}
+.workspace .page-subtitle,.welcome-hero p,.workspace .feature-card p,.workspace .history-grade-cards p,.workspace .history-discovery-head p,.st-event-content .st-prose,.st-event-content .st-insight p{font-size:14px;line-height:1.75}
+.workspace .muted,.workspace-footer,.workspace .small,.workspace .st-count-label,.workspace .st-drag-hint,.workspace .st-gallery-card p,.workspace .st-course-body .small,.st-event-modal .small,.workspace .st-timeline-foot,.workspace .st-trace-guide p{font-size:13px;color:var(--muted)}
+.workspace .toolbar select,.workspace .toolbar input,.workspace .btn:not(.btn-icon),.workspace .st-text-link,.workspace .history-grade-cards .pill,.workspace .st-visitor-note{font-size:13px}
+.workspace :is(.card,.toolbar,.page-head,.form-grid,.grid-2,.grid-3,.grid-4,.two-col,.split,.st-causality-layout)>*,.workspace .search-field,.workspace .toolbar select,.workspace .toolbar input,.workspace .field{min-width:0}
+.workspace .toolbar .search-field{min-width:min(220px,100%)}
+.workspace .toolbar select{max-width:min(260px,100%)}
+.workspace .card,.modal,.workspace :is(h1,h2,h3,p){overflow-wrap:anywhere}
+.workspace img{max-width:100%}
+.workspace .st-timeline-toolbar select{min-width:min(150px,100%)}
+@media(max-width:1000px){
+ .auth-layout{grid-template-columns:minmax(0,1fr)}
+ .auth-story{display:none}
+ .auth-main{padding:clamp(20px,5vw,40px);min-height:100svh}
+ .auth-box:before{content:'Sử Ký Ngày Nay';display:block;font-weight:750;font-size:23px;color:var(--primary);letter-spacing:-1px;margin-bottom:28px}
+ .workspace .page-head,.workspace .card-head{flex-wrap:wrap;gap:12px}
+ .workspace .toolbar select{flex:1 1 155px;max-width:100%}
+ .workspace .st-causality-layout{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:720px){
+ .auth-main{padding:24px clamp(16px,5vw,28px)}
+ .auth-box .demo-roles{gap:6px}
+ .demo-role{padding:12px 2px;font-size:12px}
+ .auth-box h2{font-size:clamp(22px,6vw,26px)}
+ .sidebar .sidebar-nav{justify-content:safe space-around;scroll-padding-inline:6px}
+ .sidebar .nav-item{width:auto;min-width:62px;flex:0 0 auto;padding:0 6px;gap:4px}
+ .sidebar .nav-item .nav-label{font-size:10px;max-width:106px;line-height:1.4}
+ .topbar-context,.topbar-context>a,.topbar-right{min-width:0}
+ .topbar-right{gap:5px;flex-shrink:0}
+ .workspace .toolbar select,.workspace .toolbar input,.workspace .search-field{width:100%;max-width:100%;flex:1 1 100%;min-height:44px}
+ .workspace .st-timeline-toolbar #timeline-filter{flex:1 1 150px}
+ .workspace .st-timeline-toolbar #history-grade{flex:1 1 112px;min-width:0}
+ .workspace .st-timeline-toolbar #period-filter{flex:1 1 148px;min-width:0}
+ .workspace .st-canvas-heading,.workspace .st-timeline-foot,.workspace .form-actions,.workspace .card-head{flex-wrap:wrap;gap:10px}
+ .workspace .st-timeline-foot{align-items:flex-start}
+ .workspace .st-timeline-foot>span{white-space:normal}
+ .workspace .st-zoom-controls{flex-wrap:wrap}
+ .workspace .st-zoom-controls button{min-width:36px;min-height:36px}
+ .workspace .welcome-hero .flex{row-gap:10px}
+ .workspace .welcome-hero p br{display:none}
+ .workspace .welcome-hero p br+*{margin-left:.25em}
+ .workspace .history-grade-cards,.workspace .st-gallery{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:400px){
+ .topbar{margin-inline:12px}
+ .topbar-right{gap:3px}
+ .topbar-right .btn-primary{padding-inline:9px}
+ .topbar-right .btn-primary svg{display:none}
+ .workspace{padding-inline:14px}
+ .auth-box .small,.auth-main .auth-box .muted{font-size:12px}
+}

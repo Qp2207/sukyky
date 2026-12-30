@@ -263,10 +263,34 @@ function catalogReferences(row) {
   return refs;
 }
 
+// Enrich only the original, unchanged lessons from before the THPT release.
+// Local edits, archived records and independently supplied media take priority.
+function refreshHistoryMetadata(next, template) {
+  const metadata = new Set(['grades', 'locator', 'image', 'imageAlt', 'source', 'previousSource', 'previousImage']);
+  for (const name of CATALOG_COLLECTIONS) {
+    const originals = new Map(template[name].map(row => [row.id, row]));
+    for (const row of next[name]) {
+      const source = originals.get(row.id);
+      if (!source || row.archived || row.catalog !== source.catalog || source.catalog === 'thpt-vn-v1') continue;
+      if (Object.keys(source).some(field => !metadata.has(field) && JSON.stringify(row[field]) !== JSON.stringify(source[field]))) continue;
+      if (!row.grades && source.grades) row.grades = clone(source.grades);
+      if (!row.locator && source.locator) row.locator = clone(source.locator);
+      if (source.previousSource && row.source === source.previousSource) row.source = source.source;
+      const previous = source.previousImage ? appPath(source.previousImage) : '';
+      if ((source.image || source.previousImage) && (row.image === source.image || row.image === previous)) {
+        row.image = source.image;
+        if (!row.imageAlt && source.imageAlt) row.imageAlt = source.imageAlt;
+      }
+    }
+  }
+}
+
 function upgradeCatalogs(snapshot, template) {
   const pending = catalogVersions(template).filter(version => !(snapshot.seedCatalogs || []).includes(version));
-  if (!pending.length) return null;
+  const preview = snapshot.contentVersion === 'thpt-vn-v1' && template.contentVersion === 'thpt-vn-v1.1';
+  if (!pending.length && !preview) return null;
   const next = clone(snapshot), additions = [], blocked = new Set();
+  if (pending.includes('thpt-vn-v1') || preview) refreshHistoryMetadata(next, template);
   const key = (name, id) => name + ':' + String(id);
   for (const name of CATALOG_COLLECTIONS) for (const source of template[name].filter(row => pending.includes(row.catalog))) {
     const existing = next[name].find(row => same(row.id, source.id));

@@ -37,3 +37,9 @@ Hai PNG dưới đây là bản cắt và tách nền của **ảnh chụp gốc
 | assets/photos/flower-apricot.png | tet-blossoms.jpg; (267, 303, 322, 371) | Bùi Thụy Đào Nguyên; CC BY-SA 3.0 | [Ảnh mai vàng ngày Tết gốc](https://commons.wikimedia.org/wiki/File:Mai_v%C3%A0ng_ng%C3%A0y_T%E1%BA%BFt.jpg) |
 
 credits.json ghi thêm derivedFrom, cropBox, cách chỉnh sửa alpha, kích thước, dung lượng và SHA-256 của từng PNG. Hai ảnh được kiểm tra hiển thị trên nền sáng và nền đỏ son để bảo đảm phần nền cũ đã được bỏ.
+
+## Ảnh minh họa và bản đồ cho lớp 10–12
+
+Danh sách [ghi công](../assets/photos/credits.json) bao gồm 41 ảnh bổ sung mang tên `thpt-*.jpg`. Mỗi mục ghi tác giả, liên kết tệp gốc, giấy phép và thay đổi khi xử lý. Có thể mở mục **Nguồn ảnh** ở chân trang để xem thông tin này.
+
+Bảy nền bản đồ trong [assets/maps](../assets/maps) được dựng từ dữ liệu đất liền [Natural Earth 1:50m](https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/). Các nền này chỉ thể hiện đường bờ biển. Tọa độ tương đối trong trường `locator` giúp đặt dấu trên nền bản đồ, không thể hiện ranh giới các quốc gia qua từng thời kì.
