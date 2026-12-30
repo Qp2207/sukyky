@@ -5,7 +5,7 @@ const MOTION_KEY = 'su-ky-ngay-nay:tet-motion';
 export function tetDecorations() {
  return `<div class="tet-blossoms" aria-hidden="true">${Array.from({ length: 16 }, (_, i) => {
   const flower = i % 2 ? 'peach' : 'apricot';
-  return `<span class="tet-blossom tet-blossom-${flower}" style="--x:${8 + (i * 31) % 84}%;--size:${16 + i * 7 % 11}px;--delay:-${i * 2.3}s;--duration:${12 + i * 3 % 11}s;--drift:${i % 2 ? -24 : 24}px;--turn:${i % 2 ? -230 : 260}deg;--tilt:${i * 27 % 70 - 35}deg"><img src="/assets/photos/flower-${flower}.png" alt="" width="128" height="128" decoding="async"></span>`;
+  return `<span class="tet-blossom tet-blossom-${flower}" style="--x:${8 + (i * 31) % 84}%;--size:${16 + i * 7 % 11}px;--delay:-${i * 2.3}s;--duration:${12 + i * 3 % 11}s;--drift:${i % 2 ? -24 : 24}px;--turn:${i % 2 ? -230 : 260}deg;--tilt:${i * 27 % 70 - 35}deg"><img src="assets/photos/flower-${flower}.png" alt="" width="128" height="128" decoding="async"></span>`;
  }).join('')}</div>`;
 }
 
@@ -42,11 +42,11 @@ export function bindTetEffects() {
 async function showPhotoCredits() {
  const dialog = openModal({ title: 'Nguồn ảnh chụp', wide: true, body: '<p class="muted" role="status">Đang tải thông tin ảnh…</p>' });
  try {
-  const response = await fetch('/assets/photos/credits.json');
+  const response = await fetch(new URL('../assets/photos/credits.json',import.meta.url));
   if (!response.ok) throw new Error('Không thể tải nguồn ảnh. Vui lòng thử lại.');
   const credits = await response.json();
   if (!dialog.isConnected) return;
-  dialog.querySelector('.modal-body').innerHTML = `<p class="muted small">Ảnh chụp có sẵn từ Wikimedia Commons, được thu nhỏ và nén để hiển thị. Hoa rơi được cắt và tách nền từ ảnh hoa thật. Ảnh địa danh chụp di tích hiện nay.</p><div class="photo-credit-list">${credits.filter(item => /^[a-z0-9-]+\.(jpg|png)$/.test(item.file)).map(item => `<article class="photo-credit"><img src="/assets/photos/${esc(item.file)}" alt="${esc(item.alt)}" width="90" height="64" loading="lazy"><div><strong>${esc(item.alt)}</strong><p>${esc(item.author)}</p><a href="${esc(safeUrl(item.page))}" target="_blank" rel="noopener noreferrer">Ảnh gốc</a><span aria-hidden="true"> · </span><a href="${esc(safeUrl(item.licenseUrl || item.page))}" target="_blank" rel="noopener noreferrer">${esc(item.license)}</a></div></article>`).join('')}</div>`;
+  dialog.querySelector('.modal-body').innerHTML = `<p class="muted small">Ảnh chụp có sẵn từ Wikimedia Commons, được thu nhỏ và nén để hiển thị. Hoa rơi được cắt và tách nền từ ảnh hoa thật. Ảnh địa danh chụp di tích hiện nay.</p><div class="photo-credit-list">${credits.filter(item => /^[a-z0-9-]+\.(jpg|png)$/.test(item.file)).map(item => `<article class="photo-credit"><img src="assets/photos/${esc(item.file)}" alt="${esc(item.alt)}" width="90" height="64" loading="lazy"><div><strong>${esc(item.alt)}</strong><p>${esc(item.author)}</p><a href="${esc(safeUrl(item.page))}" target="_blank" rel="noopener noreferrer">Ảnh gốc</a><span aria-hidden="true"> · </span><a href="${esc(safeUrl(item.licenseUrl || item.page))}" target="_blank" rel="noopener noreferrer">${esc(item.license)}</a></div></article>`).join('')}</div>`;
  } catch (error) {
   if (dialog.isConnected) dialog.querySelector('.modal-body').innerHTML = `<p class="muted" role="alert">${esc(error.message)}</p>`;
  }

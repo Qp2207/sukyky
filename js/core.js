@@ -1,3 +1,5 @@
+import { appPath } from './paths.js';
+
 const paths = {
  home:'m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z',
  book:'M4 4h6a3 3 0 0 1 3 3v14a4 4 0 0 0-4-2H4z M20 4h-4a3 3 0 0 0-3 3v14a4 4 0 0 1 4-2h3z',
@@ -44,7 +46,7 @@ const aliases={ dashboard:'home', clipboard:'quiz', globe:'map', arrowRight:'arr
 export function icon(name,size=20){ return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[aliases[name]||name]||paths.book}"/></svg>`; }
 export function esc(value=''){ return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 export function currentPage(){return document.body.dataset.page || location.pathname.split('/').pop().replace('.html','') || 'index';}
-export function safeUrl(value,fallback='#'){try{const url=new URL(String(value||''),location.origin);return ['http:','https:'].includes(url.protocol)?url.href:fallback;}catch{return fallback;}}
+export function safeUrl(value,fallback='#'){try{const url=new URL(appPath(value||''),new URL('../',import.meta.url));return ['http:','https:'].includes(url.protocol)?url.href:fallback;}catch{return fallback;}}
 export function toast(message,type='success'){
  const root=document.getElementById('toast-root'); if(!root)return; const item=document.createElement('div'); item.className=`toast toast-${type}`; item.innerHTML=`${icon(type==='error'?'info':'check')}<span>${esc(message)}</span><button aria-label="Đóng thông báo">${icon('x',16)}</button>`; root.append(item); item.querySelector('button').onclick=()=>item.remove(); setTimeout(()=>item.remove(),5000);
 }

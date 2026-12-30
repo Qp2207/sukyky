@@ -12,7 +12,8 @@
 - Kiểm tra: npm test 12/12; npm run check đạt; npm run build thành công. 32 trang HTML/256 tham chiếu tài nguyên hợp lệ; SHA-256 đủ 12 ảnh; hai PNG có alpha, 160×160 và HTTP 200 image/png.
 - Kiểm tra trình duyệt đợt hiện tại: đường cong ở Trang chủ và Khóa học nối đúng cạnh phải sidebar (x=96); hoa tải đủ, ảnh vòm không còn; tắt hiệu ứng ẩn hoa đúng; mobile 390px không tràn ngang, giữ điều hướng dưới; bảng ghi công có hai ảnh hoa; không có lỗi console.
 - Preview kiểm tra: Node server cổng 4174. Cổng 4173 đã tồn tại trước thay đổi, giữ nguyên tiến trình đó.
-- Xuất bản hiện tại: đưa dự án lên GitHub Qp2207/sukyky và bật GitHub Pages để mở link là thấy website. Repository đã tạo; chưa đẩy mã nguồn hoặc xác minh website.
-- Kiểm tra trước xuất bản: npm test 18/18; npm run check đạt; npm run build thành công (32 trang HTML).
-- Touched xuất bản: README.md, .nojekyll, SLENDER_STATE.md; khởi tạo Git nhánh main và origin.
-- Next: commit/push mã nguồn, bật Pages từ main/root, kiểm tra URL website.
+- Xuất bản hiện tại: mã nguồn đã đẩy lên repository công khai Qp2207/sukyky; GitHub Pages đã lưu nguồn main/root. URL dự kiến: https://qp2207.github.io/sukyky/.
+- Tương thích Pages: HTML/nav/redirect dùng đường dẫn tương đối; js/paths.js lấy base từ module; store chuẩn hóa ảnh/thông báo seed và import theo base; bảng nguồn ảnh tải từ URL module; form giáo viên giữ đúng lựa chọn ảnh. Hoạt động ở cả / và /sukyky/.
+- Kiểm tra trước xuất bản: npm test 18/18; npm run check đạt; npm run build thành công (32 trang HTML); kiểm tra resolver, seed/import và 320 tham chiếu HTML đạt.
+- Touched xuất bản: README.md, .nojekyll, SLENDER_STATE.md, js/paths.js và các module liên quan đường dẫn, scripts/generate-pages.mjs, 32 HTML; Git main và origin đã cấu hình.
+- Next: đẩy bản sửa Pages, đợi triển khai và kiểm tra URL website trực tiếp.

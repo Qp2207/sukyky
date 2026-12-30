@@ -1,3 +1,4 @@
+import { appPath } from './paths.js';
 import { store } from './store.js';
 import { icon, esc, toast, openModal, closeModal, empty, formatDate, pageHeader } from './core.js';
 
@@ -10,7 +11,7 @@ const visible = x => !x.classIds?.length || x.classIds.some(id => eq(id, user()?
 const events = () => rows('events').filter(e => e.status !== 'draft');
 const periodName = id => store.find('periods', id)?.name || 'Lịch sử Việt Nam';
 const className = id => store.find('classes', id)?.name || 'Lớp học';
-const image = (value, i = 0) => ['assets/', '/assets/', 'https://'].some(prefix => String(value || '').startsWith(prefix)) ? esc(value) : `/assets/photos/history-${i % 6 + 1}.jpg`;
+const image = (value, i = 0) => ['assets/', '/', 'https://', 'http://', 'data:image/'].some(prefix => String(value || '').startsWith(prefix)) ? esc(appPath(value)) : appPath(`assets/photos/history-${i % 6 + 1}.jpg`);
 const prose = text => esc(text || '').split(String.fromCharCode(10)).join('<br>');
 const isPast = date => !!date && new Date(date).getTime() < Date.now();
 const options = selected => `<option value=''>Tất cả giai đoạn</option>${rows('periods').map(p => `<option value='${esc(p.id)}' ${eq(p.id, selected) ? 'selected' : ''}>${esc(p.name)}</option>`).join('')}`;
@@ -43,7 +44,7 @@ function courses(root) {
       e.preventDefault(); const form = e.currentTarget; if (!form.reportValidity()) return;
       const periodRecord = store.find('periods', form.elements.periodId.value), selectedEvents = events().filter(ev => eq(ev.periodId, periodRecord.id));
       if (!selectedEvents.length) { toast('Giai đoạn này chưa có sự kiện được công bố.', 'error'); return; }
-      try { const course = store.add('courses', { title: form.elements.title.value.trim(), description: `Bộ tự ôn cá nhân về ${periodRecord.name}.`, grade: store.find('classes', user().classId)?.grade || '12', periodId: periodRecord.id, classIds: [], teacherId: null, ownerId: user().id, image: periodRecord.image || '/assets/photos/history-1.jpg', sequential: false, status: 'published', lessons: selectedEvents.map(ev => ({ id: `event-${ev.id}`, title: ev.name, description: ev.desc, eventIds: [ev.id] })) }); closeModal(); toast('Bộ tự ôn đã sẵn sàng'); tab = 'self'; chosen = course.id; draw(); } catch (error) { toast(error.message, 'error'); }
+      try { const course = store.add('courses', { title: form.elements.title.value.trim(), description: `Bộ tự ôn cá nhân về ${periodRecord.name}.`, grade: store.find('classes', user().classId)?.grade || '12', periodId: periodRecord.id, classIds: [], teacherId: null, ownerId: user().id, image: periodRecord.image || 'assets/photos/history-1.jpg', sequential: false, status: 'published', lessons: selectedEvents.map(ev => ({ id: `event-${ev.id}`, title: ev.name, description: ev.desc, eventIds: [ev.id] })) }); closeModal(); toast('Bộ tự ôn đã sẵn sàng'); tab = 'self'; chosen = course.id; draw(); } catch (error) { toast(error.message, 'error'); }
     }); } });
   }
   function detail(course, lessonId) {

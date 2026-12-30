@@ -1,3 +1,5 @@
+import { appPath } from './paths.js';
+
 // Frontend mock repository. All roles share one dataset on this browser origin.
 export const DATA_KEY = 'timeline:data:v1';
 export const USER_KEY = 'timeline:user:v1';
@@ -71,9 +73,10 @@ function resource(value, allowImage = false) {
     if (!['http:', 'https:'].includes(parsed.protocol) || !parsed.hostname || parsed.username || parsed.password) throw new Error('Đường dẫn web phải dùng HTTP hoặc HTTPS và không chứa thông tin đăng nhập.');
     return normalized;
   }
-  if (normalized.startsWith('/') && !normalized.startsWith('//')) return normalized;
-  // Internal page basenames are normalized to an origin-rooted route.
-  if (/^[a-zA-Z0-9_-]+\.html(?:[?#][^\s]*)?$/.test(normalized)) return '/' + normalized;
+  if (normalized.startsWith('/') && !normalized.startsWith('//')) return appPath(normalized);
+  if (/^assets\/[a-zA-Z0-9_./-]+(?:[?#][^\s]*)?$/.test(normalized)) return appPath(normalized);
+  // Keep imported page basenames within this deployment's base path.
+  if (/^[a-zA-Z0-9_-]+\.html(?:[?#][^\s]*)?$/.test(normalized)) return appPath(normalized);
   throw new Error('Đường dẫn chỉ được dùng HTTP, HTTPS hoặc đường dẫn nội bộ bắt đầu bằng /.');
 }
 
