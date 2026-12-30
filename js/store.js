@@ -8,6 +8,7 @@ export const RECOVERY_KEY = 'timeline:data:recovery';
 const CORE = ['users', 'periods', 'events', 'timelines', 'causalityLinks', 'quizQuestions', 'quizResults', 'assignments', 'submissions'];
 const EXTRA = ['classes', 'courses', 'enrollments', 'exams', 'posts', 'materials', 'notifications', 'progress'];
 const COLLECTIONS = [...CORE, ...EXTRA];
+const CATALOG_COLLECTIONS = ['periods', 'events', 'timelines', 'causalityLinks', 'quizQuestions', 'courses', 'materials'];
 const FORBIDDEN = new Set(['__proto__', 'constructor', 'prototype']);
 const subscribers = new Set();
 let data = null;
@@ -42,6 +43,7 @@ function same(a, b) { return String(a) === String(b); }
 function exists(snapshot, name, id) { return collection(name, snapshot).some(row => same(row.id, id)); }
 function nonempty(value) { return typeof value === 'string' && value.trim().length > 0; }
 function validId(value) { return (typeof value === 'number' && Number.isFinite(value) && value > 0) || (typeof value === 'string' && value.length > 0 && value.length <= 120); }
+function validYear(value) { return (typeof value === 'number' || nonempty(value)) && Number.isInteger(Number(value)) && Number(value) >= -5000 && Number(value) <= 2100; }
 function hasDate(value) { return value !== null && value !== undefined && value !== ''; }
 function dateValid(value) {
   if (!hasDate(value)) return true;
@@ -128,11 +130,12 @@ function validateRow(name, row, snapshot) {
     }
     case 'periods':
       requireText(row, 'name', 'tên giai đoạn');
-      if (!Number.isInteger(Number(row.startYear)) || !Number.isInteger(Number(row.endYear)) || Number(row.startYear) > Number(row.endYear)) throw new Error('Năm bắt đầu phải nhỏ hơn hoặc bằng năm kết thúc.');
+      if (!validYear(row.startYear) || !validYear(row.endYear) || Number(row.startYear) > Number(row.endYear)) throw new Error('Năm bắt đầu phải nhỏ hơn hoặc bằng năm kết thúc và nằm trong khoảng -5000 đến 2100.');
       break;
     case 'events':
       requireText(row, 'name', 'tên sự kiện');
-      if (!Number.isInteger(Number(row.year)) || Number(row.year) < -5000 || Number(row.year) > 2100) throw new Error('Năm sự kiện phải là số nguyên hợp lệ.');
+      if (!validYear(row.year)) throw new Error('Năm sự kiện phải là số nguyên hợp lệ.');
+      if (row.datePrecision !== undefined && !['day', 'year', 'century'].includes(row.datePrecision)) throw new Error('Độ chính xác của mốc thời gian không hợp lệ.');
       break;
     case 'timelines': requireText(row, 'title', 'tên trục thời gian'); break;
     case 'causalityLinks':
@@ -215,6 +218,8 @@ function normalize(raw) {
   if (!next.settings || typeof next.settings !== 'object' || Array.isArray(next.settings)) throw new Error('Cấu hình không hợp lệ.');
   if (!next.settings.appName || next.settings.appName === 'TimeLine') next.settings.appName = 'Sử Ký Ngày Nay';
   next.settings.subject = 'Lịch sử';
+  if (next.seedCatalogs !== undefined && (!Array.isArray(next.seedCatalogs) || next.seedCatalogs.length > 100 || next.seedCatalogs.some(version => typeof version !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9._-]{0,119}$/.test(version)))) throw new Error('Danh sách phiên bản học liệu không hợp lệ.');
+  if (next.seedCatalogs) next.seedCatalogs = [...new Set(next.seedCatalogs)];
   next.schemaVersion = 1;
   for (const name of COLLECTIONS) {
     const rows = collection(name, next);
@@ -234,6 +239,68 @@ function normalize(raw) {
     validateRow(name, row, next);
   });
   return next;
+}
+
+function catalogVersions(snapshot) {
+  return [...new Set(CATALOG_COLLECTIONS.flatMap(name => snapshot[name].map(row => row.catalog).filter(version => typeof version === 'string' && /^[a-zA-Z0-9][a-zA-Z0-9._-]{0,119}$/.test(version))))];
+}
+
+function catalogReferences(row) {
+  const refs = [];
+  const add = (name, id) => { if (id !== undefined && id !== null && id !== '') refs.push([name, id]); };
+  add('periods', row.periodId);
+  add('users', row.teacherId);
+  add('events', row.eventId);
+  add('events', row.fromEventId);
+  add('events', row.toEventId);
+  for (const id of row.classIds || []) add('classes', id);
+  for (const id of row.eventIds || []) add('events', id);
+  for (const id of row.questionIds || []) add('quizQuestions', id);
+  for (const lesson of row.lessons || []) {
+    add('timelines', lesson.timelineId);
+    for (const id of lesson.eventIds || []) add('events', id);
+  }
+  return refs;
+}
+
+function upgradeCatalogs(snapshot, template) {
+  const pending = catalogVersions(template).filter(version => !(snapshot.seedCatalogs || []).includes(version));
+  if (!pending.length) return null;
+  const next = clone(snapshot), additions = [], blocked = new Set();
+  const key = (name, id) => name + ':' + String(id);
+  for (const name of CATALOG_COLLECTIONS) for (const source of template[name].filter(row => pending.includes(row.catalog))) {
+    const existing = next[name].find(row => same(row.id, source.id));
+    if (existing) {
+      // An archived or edited catalog row is still the user's chosen copy.
+      if (existing.catalog !== source.catalog) blocked.add(key(name, source.id));
+      continue;
+    }
+    if (next[name].length >= 20000) { blocked.add(key(name, source.id)); continue; }
+    const row = clone(source);
+    next[name].push(row);
+    additions.push({ name, row });
+  }
+  // Imported datasets can have different teachers or conflicting ids. Skip only
+  // affected new rows and their dependants, without changing existing records.
+  let removed;
+  do {
+    removed = false;
+    for (let index = additions.length - 1; index >= 0; index--) {
+      const { name, row } = additions[index];
+      try {
+        if (catalogReferences(row).some(([target, id]) => blocked.has(key(target, id)))) throw new Error('Catalog reference conflict');
+        validateRow(name, row, next);
+      } catch {
+        next[name] = next[name].filter(item => item !== row);
+        blocked.add(key(name, row.id));
+        additions.splice(index, 1);
+        removed = true;
+      }
+    }
+  } while (removed);
+  next.seedCatalogs = [...new Set([...(snapshot.seedCatalogs || []), ...pending])];
+  if (template.contentVersion) next.contentVersion = template.contentVersion;
+  return { snapshot: normalize(next), skipped: blocked.size };
 }
 
 function publish() {
@@ -257,13 +324,15 @@ export const store = {
     if (data) return clone(data);
     if (initialization) return initialization;
     initialization = (async () => {
-      const response = await fetch(new URL('../db.json', import.meta.url));
+      const response = await fetch(new URL('../db.json', import.meta.url), { cache: 'no-cache' });
       if (!response.ok) throw new Error('Không tải được dữ liệu mẫu. Hãy kiểm tra server và thử lại.');
       initialData = normalize(await response.json());
+      initialData.seedCatalogs = [...new Set([...(initialData.seedCatalogs || []), ...catalogVersions(initialData)])];
       const saved = storage().getItem(DATA_KEY);
       let next = clone(initialData);
+      let validSaved = false;
       if (saved) {
-        try { next = normalize(JSON.parse(saved)); }
+        try { next = normalize(JSON.parse(saved)); validSaved = true; }
         catch {
           this.recoveryMessage = 'Dữ liệu lưu trước đó không hợp lệ. Đã mở dữ liệu mẫu và giữ bản gốc tại khóa khôi phục.';
           try { storage().setItem(RECOVERY_KEY, saved); } catch { /* Keep the original key until the next explicit save. */ }
@@ -271,6 +340,18 @@ export const store = {
       }
       data = next;
       if (!saved) persist(next);
+      else if (validSaved) {
+        const upgrade = upgradeCatalogs(next, initialData);
+        if (upgrade) {
+          try {
+            persist(upgrade.snapshot);
+            next = upgrade.snapshot;
+            if (upgrade.skipped) this.recoveryMessage = 'Một số học liệu mới chưa được thêm do trùng mã hoặc tham chiếu đã thay đổi. Nội dung bạn đã lưu được giữ nguyên.';
+          } catch {
+            this.recoveryMessage = 'Chưa thể lưu phần học liệu mới vì bộ nhớ trình duyệt đã đầy. Dữ liệu và phiên đăng nhập cũ vẫn được giữ nguyên; hãy xuất bản sao lưu hoặc giải phóng dung lượng rồi tải lại.';
+          }
+        }
+      }
       const storedId = storage().getItem(USER_KEY);
       currentUserId = storedId && next.users.some(row => same(row.id, storedId) && !row.archived && row.active !== false) ? storedId : null;
       return clone(data);
@@ -353,6 +434,9 @@ export const store = {
     let raw;
     try { raw = JSON.parse(serialized); } catch { throw new Error('Không đọc được JSON. Hãy kiểm tra định dạng tệp.'); }
     const next = normalize(raw);
+    // Explicit imports choose their own content. Do not silently refill omitted
+    // rows on reload; genuinely newer catalog versions can still be installed.
+    next.seedCatalogs = [...new Set([...(next.seedCatalogs || []), ...catalogVersions(initialData)])];
     persist(next);
     if (!this.user()) currentUserId = null;
     return clone(data);

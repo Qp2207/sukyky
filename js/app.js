@@ -3,6 +3,7 @@ import { initializeAppearance } from './appearance.js';
 import { bindAppearancePanel } from './appearance-panel.js';
 import { tetDecorations,tetControl,bindTetEffects } from './festival.js';
 import { icon,esc,toast,openModal,closeModal,currentPage,empty } from './core.js';
+import { yearLabel,scopeOf,gradesOf } from './history.js';
 const app=document.getElementById('app');
 const page=currentPage();
 const roleText={student:'Học sinh',teacher:'Giáo viên',admin:'Quản trị viên'};
@@ -38,8 +39,8 @@ function searchModal(){
  const render=(d,q)=>{
   const term=q.trim().toLocaleLowerCase('vi');let items=[];
   const eventUrl=user?.role==='teacher'?'teacher-event-manage':user?.role==='student'?'student-timeline':'visitor-preview';
-  if(term){for(const e of store.list('events').filter(e=>(!user||user.role==='student'?e.status==='published':true)&&(e.name+' '+e.year).toLocaleLowerCase('vi').includes(term)).slice(0,6))items.push({title:e.name,meta:'Sự kiện · '+e.year,ico:'flag',url:`${eventUrl}.html?event=${encodeURIComponent(e.id)}`});
-  if(user&&user.role!=='admin')for(const c of store.list('courses').filter(c=>c.title.toLocaleLowerCase('vi').includes(term)&&(user.role!=='student'||(c.status==='published'&&(!c.classIds?.length||c.classIds.map(String).includes(String(user.classId)))))).slice(0,4))items.push({title:c.title,meta:'Khóa học · Lịch sử',ico:'book',url:`${user.role==='teacher'?'teacher':'student'}-courses.html?id=${encodeURIComponent(c.id)}`});}
+  if(term){for(const e of store.list('events').filter(e=>(!user||user.role==='student'?e.status==='published':true)&&(e.name+' '+e.year+' '+(e.location||'')).toLocaleLowerCase('vi').includes(term)).slice(0,6))items.push({title:e.name,meta:`${scopeOf(e)==='world'?'Thế giới':'Việt Nam'} · ${yearLabel(e.year)}`,ico:'flag',url:`${eventUrl}.html?event=${encodeURIComponent(e.id)}&scope=${scopeOf(e)}`});
+  if(user&&user.role!=='admin')for(const c of store.list('courses').filter(c=>c.title.toLocaleLowerCase('vi').includes(term)&&(user.role!=='student'||(c.status==='published'&&(!c.classIds?.length||c.classIds.map(String).includes(String(user.classId)))))).slice(0,4))items.push({title:c.title,meta:`Khóa học · ${scopeOf(c)==='world'?'Thế giới':'Việt Nam'}${gradesOf(c).length?' · Lớp '+gradesOf(c).join(', '):''}`,ico:'book',url:`${user.role==='teacher'?'teacher':'student'}-courses.html?id=${encodeURIComponent(c.id)}&scope=${scopeOf(c)}`});}
   d.querySelector('#search-results').innerHTML=items.length?items.map(i=>`<a class="search-result" href="${i.url}"><span class="row-icon">${icon(i.ico)}</span><span><strong>${esc(i.title)}</strong><br><span class="small muted">${esc(i.meta)}</span></span>${icon('chevron',16)}</a>`).join(''):empty(term?'Chưa tìm thấy kết quả':'Bạn muốn tìm hiểu điều gì?',term?'Thử tên sự kiện hoặc một mốc thời gian khác.':'Nhập tên sự kiện, năm hoặc tên khóa học.');
  };
  openModal({title:'Tìm kiếm trong Sử Ký Ngày Nay',body:`<div class="search-field" style="max-width:none">${icon('search')}<input id="search-everything" placeholder="Ví dụ: 1945, Điện Biên Phủ…" aria-label="Nhập từ khóa tìm kiếm" autofocus></div><div class="search-results" id="search-results"></div>`,onMount:d=>{render(d,'');d.querySelector('input').oninput=e=>render(d,e.target.value);}});

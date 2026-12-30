@@ -54,7 +54,7 @@ Tất cả route dùng HTML wrapper riêng, `js/app.js` làm shell/điều hư�
 | Quiz có giải thích | Student quiz, teacher question/exam, `quizQuestions`/`quizResults` |
 | Gallery/học liệu | Event image/source và teacher library |
 | Giao → nộp → chấm → phản hồi | `assignments`/`submissions`/`notifications`, hai module teacher/student |
-| Dữ liệu 5–8 mỗi entity bắt buộc | `db.json`, kiểm thử store |
+| Bộ mẫu vận hành 5–8 bản ghi; học liệu mở rộng theo yêu cầu mới | `db.json`, kiểm thử store/catalog; gỡ giới hạn 8 đối với nội dung giáo dục |
 | Timestamps, validation, tham chiếu | `store.js`, `tests/store.test.mjs` |
 | Import lỗi/rollback/quota | Store và settings, kiểm thử store |
 | Search/filter/form validation | Shell, teacher/student/admin và HTML form |

@@ -15,18 +15,19 @@ function memoryStorage() {
   };
 }
 
-async function fresh(storage = memoryStorage()) {
+async function fresh(storage = memoryStorage(), template = seed) {
   globalThis.localStorage = storage;
-  globalThis.fetch = async () => ({ ok: true, json: async () => structuredClone(seed) });
+  globalThis.fetch = async () => ({ ok: true, json: async () => structuredClone(template) });
   const module = await import(new URL('../js/store.js?test=' + ++serial, import.meta.url));
   await module.store.init();
   return { ...module, storage };
 }
 
-test('seed has 5–8 records for all nine required collections and valid references', async () => {
+test('seed keeps operational samples and validates the expanded educational catalog', async () => {
   const { store } = await fresh();
   for (const name of ['users', 'periods', 'events', 'timelines', 'causalityLinks', 'quizQuestions', 'quizResults', 'assignments', 'submissions']) {
-    assert.ok(store.list(name).length >= 5 && store.list(name).length <= 8, name);
+    assert.ok(store.list(name).length >= 5, name);
+    if (['users', 'quizResults', 'assignments', 'submissions'].includes(name)) assert.ok(store.list(name).length <= 8, name);
     store.all(name).forEach(row => assert.ok(row.id && row.createdAt && row.updatedAt));
   }
   assert.equal(store.user(), null);
@@ -69,6 +70,8 @@ test('invalid dates, grades, references and self-links fail without altering dat
   assert.throws(() => store.update('assignments', 1, { dueDate: 'not-a-date' }), /Ngày tháng/);
   assert.throws(() => store.update('assignments', 1, { dueDate: '2027-02-30T12:00:00Z' }), /Ngày tháng/);
   assert.throws(() => store.update('quizQuestions', 1, { options: ['only one'] }), /bốn phương án/);
+  for (const year of ['', null, true, Infinity, 2101, -5001]) assert.throws(() => store.update('events', 1, { year }), /Năm/);
+  assert.throws(() => store.update('periods', 1, { startYear: '' }), /Năm/);
   assert.equal(store.exportData(), before);
 });
 
@@ -100,7 +103,7 @@ test('safe import validates duplicate ids, foreign keys and dangerous keys atomi
   assert.throws(() => store.importData('not JSON'), /JSON/);
   assert.equal(store.exportData(), before);
   store.importData(before);
-  assert.equal(store.all('events').length, 8);
+  assert.equal(store.all('events').length, seed.events.length);
 });
 
 test('login rejects disabled accounts; register cannot elevate to admin', async () => {
@@ -159,6 +162,7 @@ test('attachment MIME allowlist blocks HTML/SVG and permits safe document data U
 test('legacy browser data migrates stock illustrations while preserving content and session', async () => {
   const storage = memoryStorage();
   const saved = structuredClone(seed);
+  saved.seedCatalogs = [...new Set(Object.values(seed).filter(Array.isArray).flatMap(rows => rows.map(row => row.catalog).filter(Boolean)))];
   saved.settings = { ...saved.settings, appName: 'TimeLine', dark: true };
   saved.events.slice(0, 6).forEach((event, i) => { event.image = `${i % 2 ? '' : '/'}assets/history-${i + 1}.svg`; });
   saved.events[0].desc = 'Nội dung giáo viên đã chỉnh sửa và lưu trước khi đổi giao diện.';
@@ -211,4 +215,116 @@ test('legacy imports fill missing branding and preserve custom app names and ima
   imported.settings.appName = 'Không gian của lớp 12A1';
   store.importData(JSON.stringify(imported));
   assert.equal(store.settings().appName, 'Không gian của lớp 12A1');
+});
+
+function catalogFixture() {
+  const legacy = structuredClone(seed);
+  for (const value of Object.values(legacy)) if (Array.isArray(value)) {
+    for (let index = value.length - 1; index >= 0; index--) if (value[index]?.catalog) value.splice(index, 1);
+  }
+  delete legacy.seedCatalogs;
+  delete legacy.contentVersion;
+  const template = structuredClone(legacy);
+  const meta = { catalog: 'world-history-v1', scope: 'world', grades: [12], createdAt: '2026-12-30T00:00:00Z', updatedAt: '2026-12-30T00:00:00Z', archived: false };
+  template.periods.push({ ...meta, id: 'world-test-period', name: 'Giai đoạn kiểm thử', startYear: 1945, endYear: 1946 });
+  template.events.push(
+    { ...meta, id: 'world-test-event-a', periodId: 'world-test-period', name: 'Mốc kiểm thử A', year: 1945, datePrecision: 'year', desc: 'Nội dung kiểm thử cơ chế nâng cấp thư viện.' },
+    { ...meta, id: 'world-test-event-b', periodId: 'world-test-period', name: 'Mốc kiểm thử B', year: 1946, datePrecision: 'year', desc: 'Nội dung kiểm thử tham chiếu giữa các học liệu.' }
+  );
+  template.timelines.push({ ...meta, id: 'world-test-timeline', periodId: 'world-test-period', title: 'Trục kiểm thử', eventIds: ['world-test-event-a', 'world-test-event-b'], teacherId: 2, status: 'published' });
+  template.causalityLinks.push({ ...meta, id: 'world-test-link', periodId: 'world-test-period', fromEventId: 'world-test-event-a', toEventId: 'world-test-event-b', label: 'Quan hệ kiểm thử', teacherId: 2 });
+  template.quizQuestions.push({ ...meta, id: 'world-test-question', periodId: 'world-test-period', eventId: 'world-test-event-a', question: 'Câu hỏi kiểm thử?', options: ['A', 'B', 'C', 'D'], answer: 0, explanation: 'Giải thích kiểm thử.', teacherId: 2 });
+  template.courses.push({ ...meta, id: 'world-test-course', periodId: 'world-test-period', title: 'Khóa kiểm thử', grade: 12, classIds: [], teacherId: 2, status: 'published', lessons: [{ id: 'world-test-lesson', title: 'Bài học kiểm thử', timelineId: 'world-test-timeline', eventIds: ['world-test-event-a'] }] });
+  template.contentVersion = 'world-history-v1';
+  return { legacy, template };
+}
+
+test('catalog upgrade adds referenced content once while preserving saved work, archives and session', async () => {
+  const { legacy, template } = catalogFixture();
+  legacy.periods.push(structuredClone(template.periods.at(-1)));
+  legacy.events.push({ ...template.events.at(-1), name: 'Mốc thế giới đã được chỉnh sửa và lưu trữ', archived: true });
+  legacy.events[0].desc = 'Phần giáo viên tự biên soạn cần giữ lại.';
+  legacy.events[1].archived = true;
+  legacy.timelines[0].title = 'Trục thời gian do lớp chỉnh sửa';
+  legacy.submissions[0].content = 'Bài làm riêng của học sinh.';
+  legacy.settings.appName = 'Lớp học của tôi';
+  const storage = memoryStorage();
+  storage.setItem('timeline:data:v1', JSON.stringify(legacy));
+  storage.setItem('timeline:user:v1', '2');
+  const { store } = await fresh(storage, template);
+  assert.deepEqual(store.find('events', legacy.events[0].id), legacy.events[0]);
+  assert.equal(store.find('events', legacy.events[1].id).archived, true);
+  assert.deepEqual(store.find('submissions', legacy.submissions[0].id), legacy.submissions[0]);
+  assert.deepEqual(store.all('progress'), legacy.progress);
+  assert.equal(store.find('timelines', legacy.timelines[0].id).title, legacy.timelines[0].title);
+  assert.equal(store.settings().appName, 'Lớp học của tôi');
+  assert.equal(store.user().id, 2);
+  assert.ok(store.find('events', 'world-test-event-a'));
+  assert.equal(store.find('events', 'world-test-event-b').name, 'Mốc thế giới đã được chỉnh sửa và lưu trữ');
+  assert.equal(store.find('events', 'world-test-event-b').archived, true);
+  assert.equal(store.find('courses', 'world-test-course').lessons[0].timelineId, 'world-test-timeline');
+  assert.deepEqual(JSON.parse(storage.getItem('timeline:data:v1')).seedCatalogs, ['world-history-v1']);
+  store.update('events', 'world-test-event-a', { name: 'Học liệu mới đã được sửa' });
+  store.archive('events', 'world-test-event-b');
+  const saved = JSON.parse(storage.getItem('timeline:data:v1'));
+  saved.quizQuestions = saved.quizQuestions.filter(row => row.id !== 'world-test-question');
+  storage.setItem('timeline:data:v1', JSON.stringify(saved));
+  const reloaded = await fresh(storage, template);
+  assert.equal(reloaded.store.find('events', 'world-test-event-a').name, 'Học liệu mới đã được sửa');
+  assert.equal(reloaded.store.find('events', 'world-test-event-b').archived, true);
+  assert.equal(reloaded.store.find('quizQuestions', 'world-test-question'), undefined, 'an intentionally omitted catalog row is not resurrected');
+  assert.equal(reloaded.store.all('events').length, legacy.events.length + 1);
+  assert.equal(reloaded.store.user().id, 2);
+});
+
+test('catalog collisions preserve user rows and skip dependent new lessons without dangling references', async () => {
+  const { legacy, template } = catalogFixture();
+  const custom = { ...legacy.events[0], id: 'world-test-event-a', name: 'Sự kiện riêng trùng mã' };
+  legacy.events.push(custom);
+  const storage = memoryStorage();
+  storage.setItem('timeline:data:v1', JSON.stringify(legacy));
+  const { store } = await fresh(storage, template);
+  assert.deepEqual(store.find('events', custom.id), custom);
+  assert.ok(store.find('events', 'world-test-event-b'), 'unaffected content is added');
+  assert.equal(store.find('timelines', 'world-test-timeline'), undefined);
+  assert.equal(store.find('courses', 'world-test-course'), undefined);
+  assert.equal(store.find('quizQuestions', 'world-test-question'), undefined);
+  assert.ok(store.recoveryMessage.includes('trùng mã'));
+  const second = await fresh(storage, template);
+  assert.equal(second.store.all('events').length, store.all('events').length);
+});
+
+test('failed catalog persistence keeps the exact saved copy and usable session, then retries safely', async () => {
+  const { legacy, template } = catalogFixture();
+  const storage = memoryStorage();
+  const original = JSON.stringify(legacy);
+  storage.setItem('timeline:data:v1', original);
+  storage.setItem('timeline:user:v1', '1');
+  storage.fail = true;
+  const { store } = await fresh(storage, template);
+  assert.equal(storage.getItem('timeline:data:v1'), original);
+  assert.equal(storage.getItem('timeline:user:v1'), '1');
+  assert.equal(store.find('events', 'world-test-event-a'), undefined);
+  assert.equal(store.user().id, 1);
+  assert.ok(store.recoveryMessage.includes('Chưa thể lưu'));
+  storage.fail = false;
+  const retried = await fresh(storage, template);
+  assert.ok(retried.store.find('events', 'world-test-event-a'));
+  assert.equal(retried.store.user().id, 1);
+});
+
+test('explicit imports retain their chosen catalog and receive only genuinely newer releases', async () => {
+  const { legacy, template } = catalogFixture();
+  const { store, storage } = await fresh(memoryStorage(), template);
+  store.importData(JSON.stringify(legacy));
+  assert.equal(store.find('events', 'world-test-event-a'), undefined);
+  const second = await fresh(storage, template);
+  assert.equal(second.store.find('events', 'world-test-event-a'), undefined);
+  const updated = structuredClone(template);
+  updated.events.push({ ...template.events.at(-1), id: 'world-release-two', catalog: 'world-history-v2', periodId: 1 });
+  updated.contentVersion = 'world-history-v2';
+  const third = await fresh(storage, updated);
+  assert.ok(third.store.find('events', 'world-release-two'));
+  assert.equal(third.store.find('events', 'world-test-event-a'), undefined);
+  assert.deepEqual(JSON.parse(third.store.exportData()).seedCatalogs, ['world-history-v1', 'world-history-v2']);
 });

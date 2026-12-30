@@ -1,6 +1,6 @@
 # Trạng thái Sử Ký Ngày Nay
 
-- Mục tiêu hiện tại: mục điều hướng đang chọn có đường cong lõm trên/dưới nối vùng nội dung theo ảnh tham chiếu; hoa đào và hoa mai thật rơi; bỏ ảnh vòm Mừng xuân. Giữ thương hiệu Sử Ký Ngày Nay và ảnh chụp có nguồn.
+- Mục tiêu hiện tại: bổ sung nội dung lịch sử thế giới THPT, làm dày các trục thời gian và đẩy lên GitHub/Pages đang dùng. Giữ nội dung Việt Nam và dữ liệu người dùng đã lưu.
 - Build identity: frontend ES modules nhiều tệp HTML, Node static server, LocalStorage/mock JSON.
 - Nguồn yêu cầu nền: DE_TAI_TIMELINE.md, AZOTA_GIAO_VIEN.md và ảnh trang chủ học sinh do người dùng cung cấp. Yêu cầu hiện tại: thanh điều hướng Tết, ảnh thật và tên Sử Ký Ngày Nay.
 - Bảng kiểm kê: docs/screen-list.md (32 màn hình), lập trước code.
@@ -17,4 +17,7 @@
 - Kiểm tra trước xuất bản: npm test 18/18; npm run check đạt; npm run build thành công (32 trang HTML); kiểm tra resolver, seed/import và 320 tham chiếu HTML đạt.
 - Touched xuất bản: README.md, .nojekyll, SLENDER_STATE.md, js/paths.js và các module liên quan đường dẫn, scripts/generate-pages.mjs, 32 HTML; Git main và origin đã cấu hình.
 - Kiểm tra live: workflow Pages số 2 thành công (run 52744523728), mã ứng dụng 6b89554; trang chủ tải đủ giao diện và 20 ảnh, không có ảnh lỗi hoặc tràn ngang; mở được dashboard và trang dựng trục thời gian theo vai trò tại /sukyky/.
-- Next: yêu cầu xuất bản đã hoàn tất; các lần git push main tiếp theo tự triển khai Pages.
+- Đợt nội dung thế giới: bổ sung timeline/chủ đề/quiz/khóa học, bộ lọc Việt Nam–Thế giới và khối 10–12; nâng cấp catalog theo cách cộng thêm để trình duyệt đã truy cập vẫn nhận bài mới.
+- Touched đợt nội dung: README.md, SLENDER_STATE.md, css/student.css, css/teacher.css, db.json, docs/ai-usage-report.md, docs/architecture.md, docs/requirements-matrix.md, js/admin.js, js/app.js, js/common.js, js/history.js, js/store.js, js/student.js, js/teacher.js, scripts/check.mjs, tests/catalog.test.mjs, tests/store.test.mjs.
+- Kiểm tra trước khi đẩy bản mới: npm test đạt 24/24; npm run check đạt; npm run build thành công, tạo 32 trang HTML; 320 tham chiếu tài nguyên HTML hợp lệ; git diff --check đạt. Kiểm thử có nâng cấp catalog, giữ dữ liệu/phiên cũ, trùng ID, rollback khi hết bộ nhớ và import chủ động.
+- Next: commit bản nội dung mới, đẩy origin/main và xác minh workflow GitHub Pages cho commit đã đẩy.

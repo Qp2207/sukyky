@@ -25,7 +25,8 @@ Dùng công cụ trình duyệt để quan sát giao diện; tìm nguồn bảo 
 
 ## Chỉnh sửa và kiểm chứng trong phiên
 
-- Đối chiếu đủ 5–8 bản ghi cho chín entity bắt buộc, bổ sung các entity lớp/khóa học/đề thi.
+- Bộ mẫu ban đầu có 5–8 bản ghi cho chín entity bắt buộc. Theo yêu cầu bổ sung lịch sử thế giới, các collection học liệu được mở rộng; bộ mẫu tài khoản/bài nộp/điểm giữ nguyên.
+- Bổ sung chủ đề thế giới có nguồn, bộ lọc phạm vi/khối lớp và cơ chế cộng thêm catalog để giữ dữ liệu người dùng trên website đã xuất bản.
 - Rà soát tham chiếu, ngày, điểm, tài khoản vô hiệu hóa, clone/persistence và import lỗi.
 - Sửa sai lệch escape regex ở một số hàm initials/kiểm tra tên trang khi rà soát mã.
 - Bổ sung allowlist protocol URL và MIME tệp; chặn `javascript:`, HTML/SVG nhúng và dữ liệu prototype không an toàn.

@@ -4,6 +4,7 @@
 - `js/app.js` khởi động; `js/core.js` chứa UI helpers; `js/store.js` cung cấp dữ liệu local từ `db.json`.
 - `js/student.js`, `js/teacher.js`, `js/admin.js`, `js/common.js` phụ trách từng nhóm giao diện.
 - `css/style.css` chứa design tokens, shell và component chung; CSS student/teacher chứa canvas và layout đặc thù.
+- `js/history.js` dùng chung bộ lọc Việt Nam/thế giới, khối lớp và nhãn năm trước Công nguyên; thẻ kiến thức thế giới không dùng ảnh địa danh Việt Nam làm ảnh sự kiện.
 - `node server.mjs` chạy server local. `npm run build` tạo bản static trong `dist`.
 - Dữ liệu được lưu một khóa LocalStorage, session một khóa session/local storage. Mọi vai trò đọc cùng bộ dữ liệu trên cùng origin. Đây là mô phỏng frontend, không phải cơ chế phân quyền máy chủ.
 
@@ -37,6 +38,14 @@ Tất cả entity: `id`, `createdAt`, `updatedAt`, `archived` tùy chọn.
 - notifications: userId, title, message, href, read.
 - progress: userId, eventId.
 - settings: object, không phải collection; mặc định appName/timeLine, dark false.
+
+## Học liệu mở rộng và dữ liệu đã lưu
+
+- Nội dung mở rộng có `catalog`, `scope` và `grades`; `scope: world` đánh dấu lịch sử thế giới. Dữ liệu Việt Nam ban đầu giữ nguyên ID số; học liệu thế giới dùng ID chuỗi `world-*`.
+- Mốc chỉ xác định theo năm/thế kỷ không có ngày giả: `year` dùng để xếp trục, `datePrecision` và `dateLabel` mô tả độ chính xác; năm âm hiển thị TCN.
+- Khi khởi động, store bổ sung những catalog chưa có trong `seedCatalogs` của dữ liệu lưu. Các bản ghi đã tồn tại, bản lưu trữ, phiên đăng nhập và tiến độ không bị ghi đè.
+- Import JSON là lựa chọn dữ liệu chủ động: store không tự lấp lại học liệu bị bỏ khỏi tệp import bằng phiên bản catalog hiện tại. Các phiên bản catalog mới hơn vẫn có thể được bổ sung sau này.
+- Nếu lưu bản nâng cấp thất bại, store giữ dữ liệu gốc và báo trạng thái để có thể thử lại, không reset dữ liệu người dùng.
 
 ## CSS chung
 

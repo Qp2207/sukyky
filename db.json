@@ -174,6 +174,144 @@
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
       "archived": false
+    },
+    {
+      "id": "world-period-civilizations",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "name": "Văn minh thế giới cổ – trung đại",
+      "startYear": -3200,
+      "endYear": 1200,
+      "description": "Nhận diện một số thành tựu chữ viết, kiến trúc, chính trị và giáo dục của các nền văn minh; so sánh trong bối cảnh riêng.",
+      "color": "#a88045",
+      "image": ""
+    },
+    {
+      "id": "world-period-innovation",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "name": "Phục hưng và các cuộc cách mạng công nghiệp",
+      "startYear": 1455,
+      "endYear": 1900,
+      "description": "Từ phổ biến tri thức đến cơ giới hóa, giao thông và điện; phân tích cả cơ hội lẫn biến đổi xã hội do tiến bộ kĩ thuật.",
+      "color": "#568b8d",
+      "image": ""
+    },
+    {
+      "id": "world-period-revolutions",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "name": "Cách mạng tư sản và chuyển biến ở châu Á",
+      "startYear": 1642,
+      "endYear": 1889,
+      "description": "So sánh những con đường thay đổi nhà nước, quyền công dân và cải cách; tránh xem mọi quốc gia phát triển theo một khuôn mẫu.",
+      "color": "#a76962",
+      "image": ""
+    },
+    {
+      "id": "world-period-wars",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "name": "Chiến tranh, cách mạng và khủng hoảng 1914–1945",
+      "startYear": 1914,
+      "endYear": 1945,
+      "description": "Tuyến bối cảnh bổ trợ: chiến tranh thế giới, cách mạng Nga, nỗ lực hòa bình và khủng hoảng kinh tế trước năm 1945.",
+      "color": "#777f9f",
+      "image": ""
+    },
+    {
+      "id": "world-period-cold-war",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "name": "Trật tự thế giới và Chiến tranh lạnh",
+      "startYear": 1945,
+      "endYear": 1991,
+      "description": "Theo dõi sự hình thành các thiết chế quốc tế, đối đầu hai cực và những bước chuyển dẫn tới kết thúc Chiến tranh lạnh.",
+      "color": "#648b9b",
+      "image": ""
+    },
+    {
+      "id": "world-period-decolonization",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "name": "Độc lập dân tộc ở châu Á và châu Phi",
+      "startYear": 1945,
+      "endYear": 1994,
+      "description": "Nhận diện sự đa dạng của con đường giành độc lập, quyền tự quyết và đấu tranh chống phân biệt chủng tộc.",
+      "color": "#9c8758",
+      "image": ""
+    },
+    {
+      "id": "world-period-asean",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "name": "ASEAN: hình thành và phát triển",
+      "startYear": 1967,
+      "endYear": 2015,
+      "description": "Học các cột mốc hợp tác khu vực, mở rộng thành viên và xây dựng Cộng đồng ASEAN; gắn Việt Nam với lịch sử Đông Nam Á.",
+      "color": "#548f80",
+      "image": ""
+    },
+    {
+      "id": "world-period-integration",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "name": "Liên kết châu Âu và xu thế hợp tác quốc tế",
+      "startYear": 1951,
+      "endYear": 2002,
+      "description": "Theo dõi quá trình liên kết từ ngành kinh tế đến các thiết chế chung; phân biệt các cộng đồng châu Âu, EU và khu vực đồng euro.",
+      "color": "#6d87ab",
+      "image": ""
     }
   ],
   "events": [
@@ -304,6 +442,1197 @@
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
       "archived": false
+    },
+    {
+      "id": "world-event-001",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-civilizations",
+      "name": "Chữ viết hình nêm xuất hiện ở Lưỡng Hà",
+      "year": -3200,
+      "dateLabel": "Khoảng 3200 TCN",
+      "datePrecision": "year",
+      "desc": "Những bảng đất sét ở miền nam Lưỡng Hà ghi lại hoạt động quản lí, trao đổi và đời sống. Hệ thống kí hiệu dần phát triển thành chữ viết hình nêm, không phải một phát minh hoàn tất trong một ngày.",
+      "significance": "Chữ viết giúp lưu giữ thông tin và mở rộng khả năng tổ chức xã hội.",
+      "image": "",
+      "location": "Lưỡng Hà",
+      "source": "https://www.metmuseum.org/essays/cuneiform",
+      "status": "published"
+    },
+    {
+      "id": "world-event-002",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-civilizations",
+      "name": "Đại Kim tự tháp được xây dựng dưới thời Khufu",
+      "year": -2580,
+      "dateLabel": "Thế kỉ XXVI TCN",
+      "datePrecision": "century",
+      "desc": "Đại Kim tự tháp tại Giza là lăng mộ của pharaon Khufu thuộc Vương triều IV. Công trình phản ánh năng lực tổ chức lao động, đo đạc và xây dựng của Ai Cập cổ đại.",
+      "significance": "Kiến trúc là một nguồn tư liệu để tìm hiểu nhà nước và tín ngưỡng Ai Cập.",
+      "image": "",
+      "location": "Giza, Ai Cập",
+      "source": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+      "status": "published"
+    },
+    {
+      "id": "world-event-003",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-civilizations",
+      "name": "Quần thể Acropolis được kiến thiết ở Athens",
+      "year": -450,
+      "dateLabel": "Thế kỉ V TCN",
+      "datePrecision": "century",
+      "desc": "Athens xây dựng nhiều công trình quan trọng trên Acropolis trong thế kỉ V TCN, nổi bật là đền Parthenon. Cần phân biệt dấu tích kiến trúc với toàn bộ lịch sử của nền dân chủ Athens.",
+      "significance": "Di sản cho thấy thành tựu nghệ thuật, kiến trúc và đời sống tôn giáo Hy Lạp.",
+      "image": "",
+      "location": "Athens, Hy Lạp",
+      "source": "https://whc.unesco.org/en/list/404/",
+      "status": "published"
+    },
+    {
+      "id": "world-event-004",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-civilizations",
+      "name": "Nhà Tần thống nhất Trung Hoa",
+      "year": -221,
+      "dateLabel": "221 TCN",
+      "datePrecision": "year",
+      "desc": "Tần Thủy Hoàng thống nhất các nước thời Chiến Quốc, thiết lập đế chế Tần. Quá trình củng cố quyền lực đi kèm các biện pháp thống nhất quản lí trên lãnh thổ rộng lớn.",
+      "significance": "Đánh dấu bước hình thành nhà nước quân chủ thống nhất ở Trung Hoa.",
+      "image": "",
+      "location": "Trung Hoa",
+      "source": "https://whc.unesco.org/en/list/441/",
+      "status": "published"
+    },
+    {
+      "id": "world-event-005",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-civilizations",
+      "name": "Trung tâm Phật học Nalanda phát triển",
+      "year": 450,
+      "dateLabel": "Thế kỉ V",
+      "datePrecision": "century",
+      "desc": "Nalanda hình thành ở vùng Bihar và trở thành trung tâm học thuật Phật giáo có ảnh hưởng rộng. Khu di tích phản ánh truyền thống giảng dạy, nghiên cứu và giao lưu tri thức lâu dài tại Nam Á.",
+      "significance": "Làm rõ vai trò của giáo dục và giao lưu văn hóa trong văn minh Ấn Độ.",
+      "image": "",
+      "location": "Bihar, Ấn Độ",
+      "source": "https://whc.unesco.org/en/list/1502/",
+      "status": "published"
+    },
+    {
+      "id": "world-event-006",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-civilizations",
+      "name": "Angkor Wat được xây dựng",
+      "year": 1150,
+      "dateLabel": "Nửa đầu thế kỉ XII",
+      "datePrecision": "century",
+      "desc": "Angkor Wat được xây dựng dưới triều Suryavarman II. Công trình kết hợp kiến trúc, điêu khắc và biểu tượng tôn giáo, thể hiện thành tựu của văn minh Khmer trong không gian Đông Nam Á.",
+      "significance": "Cho thấy Đông Nam Á chủ động tiếp nhận và sáng tạo các ảnh hưởng văn hóa.",
+      "image": "",
+      "location": "Angkor, Campuchia",
+      "source": "https://apsaraauthority.gov.kh/temples/angkor-wat/",
+      "status": "published"
+    },
+    {
+      "id": "world-event-007",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "name": "Kinh Thánh Gutenberg được in bằng chữ rời",
+      "year": 1455,
+      "dateLabel": "Khoảng 1455",
+      "datePrecision": "year",
+      "desc": "Xưởng in của Gutenberg ở Mainz tạo ra Kinh Thánh bằng công nghệ chữ rời kim loại tại châu Âu. Không nên đồng nhất dấu mốc này với sự khởi đầu của mọi kĩ thuật in trên thế giới.",
+      "significance": "Việc nhân bản sách góp phần mở rộng lưu thông tri thức ở châu Âu.",
+      "image": "",
+      "location": "Mainz, Đức",
+      "source": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+      "status": "published"
+    },
+    {
+      "id": "world-event-008",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "name": "Chuyến hải hành của Columbus tới vùng Caribe",
+      "year": 1492,
+      "dateLabel": "1492-10-12",
+      "datePrecision": "day",
+      "desc": "Đoàn thuyền do Columbus chỉ huy đến vùng Caribe sau hành trình vượt Đại Tây Dương. Châu Mỹ đã có các cộng đồng bản địa sinh sống; các cuộc tiếp xúc sau đó gắn với trao đổi, xâm chiếm và nhiều tổn thất.",
+      "significance": "Mở ra giai đoạn kết nối liên lục địa có hệ quả sâu sắc và không đồng đều.",
+      "image": "",
+      "location": "Caribe",
+      "source": "https://www.loc.gov/item/today-in-history/october-12/",
+      "status": "published",
+      "date": "1492-10-12"
+    },
+    {
+      "id": "world-event-009",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "name": "Copernicus công bố mô hình nhật tâm",
+      "year": 1543,
+      "dateLabel": "1543",
+      "datePrecision": "year",
+      "desc": "Tác phẩm De revolutionibus trình bày hệ thống thiên văn đặt Mặt Trời gần trung tâm các quỹ đạo hành tinh. Những tranh luận, quan sát và điều chỉnh về sau tiếp tục làm thay đổi nhận thức khoa học.",
+      "significance": "Là dấu mốc của sự đổi mới phương pháp và tư duy khoa học châu Âu.",
+      "image": "",
+      "location": "Châu Âu",
+      "source": "https://science.nasa.gov/solar-system/our-solar-system/what-is-a-planet/",
+      "status": "published"
+    },
+    {
+      "id": "world-event-010",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "name": "Watt nhận bằng sáng chế cho cải tiến máy hơi nước",
+      "year": 1769,
+      "dateLabel": "1769",
+      "datePrecision": "year",
+      "desc": "Bằng sáng chế của James Watt liên quan tới bộ ngưng tụ tách biệt, giúp cải thiện hiệu suất máy hơi nước. Máy hơi nước có lịch sử phát triển trước Watt và tiếp tục được nhiều người hoàn thiện.",
+      "significance": "Nguồn động lực hiệu quả hơn góp phần thúc đẩy cơ giới hóa sản xuất.",
+      "image": "",
+      "location": "Anh",
+      "source": "https://www.sciencemuseum.org.uk/objects-and-stories/james-watt-and-industrial-revolution",
+      "status": "published"
+    },
+    {
+      "id": "world-event-011",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "name": "Máy kéo sợi Jenny được cấp bằng sáng chế",
+      "year": 1770,
+      "dateLabel": "1770",
+      "datePrecision": "year",
+      "desc": "James Hargreaves nhận bằng sáng chế cho máy kéo sợi Jenny. Thiết bị cho phép vận hành nhiều cọc sợi, thể hiện quá trình cơ giới hóa ngành dệt trong cuộc cách mạng công nghiệp đầu tiên.",
+      "significance": "Sản xuất hàng dệt tăng lên đồng thời làm biến đổi việc làm và tổ chức lao động.",
+      "image": "",
+      "location": "Anh",
+      "source": "https://collection.sciencemuseumgroup.org.uk/objects/co50980/model-of-a-spinning-jenny",
+      "status": "published"
+    },
+    {
+      "id": "world-event-012",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "name": "Đường sắt Stockton – Darlington khai trương",
+      "year": 1825,
+      "dateLabel": "1825-09-27",
+      "datePrecision": "day",
+      "desc": "Tuyến Stockton – Darlington khai trương tại Anh, sử dụng đầu máy hơi nước trên tuyến đường sắt công cộng. Đây là một dấu mốc trong quá trình thương mại hóa vận tải đường sắt.",
+      "significance": "Giao thông mới góp phần gắn kết thị trường, nguồn nguyên liệu và đô thị.",
+      "image": "",
+      "location": "Anh",
+      "source": "https://www.railwaymuseum.org.uk/objects-and-stories/stockton-darlington-railway",
+      "status": "published",
+      "date": "1825-09-27"
+    },
+    {
+      "id": "world-event-013",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "name": "Edison thử nghiệm đèn sợi đốt có khả năng sử dụng thực tiễn",
+      "year": 1879,
+      "dateLabel": "1879",
+      "datePrecision": "year",
+      "desc": "Nhóm nghiên cứu của Edison tại Menlo Park phát triển đèn sợi đốt cùng các thành phần của hệ thống chiếu sáng điện. Đây là kết quả tích lũy và cải tiến, không phải phát minh điện của một cá nhân.",
+      "significance": "Điện khí hóa trở thành một hướng biến đổi quan trọng của sản xuất và đời sống.",
+      "image": "",
+      "location": "Menlo Park, Hoa Kỳ",
+      "source": "https://www.nps.gov/edis/learn/historyculture/edison-biography.htm",
+      "status": "published"
+    },
+    {
+      "id": "world-event-014",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-revolutions",
+      "name": "Nội chiến Anh bùng nổ",
+      "year": 1642,
+      "dateLabel": "1642",
+      "datePrecision": "year",
+      "desc": "Xung đột giữa nhà vua và Nghị viện dẫn tới nội chiến. Tranh chấp về quyền lực, tài chính và tôn giáo đan xen; tiến trình cách mạng Anh kéo dài qua nhiều giai đoạn.",
+      "significance": "Đặt vấn đề về giới hạn quyền lực quân chủ và vai trò của Nghị viện.",
+      "image": "",
+      "location": "Anh",
+      "source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/",
+      "status": "published"
+    },
+    {
+      "id": "world-event-015",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-revolutions",
+      "name": "Luật về các quyền được thông qua ở Anh",
+      "year": 1689,
+      "dateLabel": "1689",
+      "datePrecision": "year",
+      "desc": "Bill of Rights xác lập những giới hạn quan trọng đối với quyền lực của nhà vua và khẳng định các quyền của Nghị viện. Văn kiện chưa đồng nghĩa với chế độ phổ thông đầu phiếu hiện đại.",
+      "significance": "Góp phần củng cố nền quân chủ lập hiến tại Anh.",
+      "image": "",
+      "location": "Anh",
+      "source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/collections1/collections-glorious-revolution/billofrights/",
+      "status": "published"
+    },
+    {
+      "id": "world-event-016",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-revolutions",
+      "name": "Tuyên ngôn Độc lập Hoa Kỳ được thông qua",
+      "year": 1776,
+      "dateLabel": "1776-07-04",
+      "datePrecision": "day",
+      "desc": "Đại hội Lục địa thông qua Tuyên ngôn Độc lập, tuyên bố các thuộc địa tách khỏi Anh. Các nguyên tắc quyền con người trong văn kiện tồn tại cùng những giới hạn lịch sử về nô lệ và quyền công dân.",
+      "significance": "Đánh dấu bước ngoặt của cuộc đấu tranh giành độc lập ở Bắc Mỹ.",
+      "image": "",
+      "location": "Philadelphia, Hoa Kỳ",
+      "source": "https://www.archives.gov/founding-docs/declaration",
+      "status": "published",
+      "date": "1776-07-04"
+    },
+    {
+      "id": "world-event-017",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-revolutions",
+      "name": "Nhân dân Paris đánh chiếm pháo đài Bastille",
+      "year": 1789,
+      "dateLabel": "1789-07-14",
+      "datePrecision": "day",
+      "desc": "Cuộc tiến công Bastille diễn ra trong bối cảnh khủng hoảng của chế độ cũ và sự vận động của các lực lượng xã hội Pháp. Dấu mốc này trở thành biểu tượng của Cách mạng Pháp.",
+      "significance": "Thể hiện vai trò của quần chúng trong bước ngoặt cách mạng năm 1789.",
+      "image": "",
+      "location": "Paris, Pháp",
+      "source": "https://www.elysee.fr/la-presidence/la-fete-nationale-du-14-juillet",
+      "status": "published",
+      "date": "1789-07-14"
+    },
+    {
+      "id": "world-event-018",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-revolutions",
+      "name": "Duy tân Minh Trị mở đầu ở Nhật Bản",
+      "year": 1868,
+      "dateLabel": "1868",
+      "datePrecision": "year",
+      "desc": "Sự chuyển giao quyền lực năm 1868 mở đầu thời Minh Trị. Nhật Bản triển khai nhiều cải cách về nhà nước, giáo dục, quân sự và kinh tế trong bối cảnh sức ép từ các cường quốc.",
+      "significance": "Cho thấy một con đường cải cách ở châu Á nhằm tăng cường sức mạnh quốc gia.",
+      "image": "",
+      "location": "Nhật Bản",
+      "source": "https://www.ndl.go.jp/modern/e/cha1/description01.html",
+      "status": "published"
+    },
+    {
+      "id": "world-event-019",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-revolutions",
+      "name": "Hiến pháp Đế quốc Nhật Bản được ban hành",
+      "year": 1889,
+      "dateLabel": "1889-02-11",
+      "datePrecision": "day",
+      "desc": "Hiến pháp Minh Trị được ban hành, thiết lập khuôn khổ nhà nước của Nhật Bản thời cận đại. Văn kiện duy trì vị trí trung tâm của Thiên hoàng và quy định các thiết chế nghị viện.",
+      "significance": "Minh họa kết quả và giới hạn của tiến trình cải cách thể chế ở Nhật Bản.",
+      "image": "",
+      "location": "Nhật Bản",
+      "source": "https://www.ndl.go.jp/constitution/e/etc/history.html",
+      "status": "published",
+      "date": "1889-02-11"
+    },
+    {
+      "id": "world-event-020",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "name": "Chiến tranh thế giới thứ nhất bùng nổ",
+      "year": 1914,
+      "dateLabel": "1914-07-28",
+      "datePrecision": "day",
+      "desc": "Áo-Hung tuyên chiến với Serbia; hệ thống liên minh và các quyết định leo thang nhanh chóng mở rộng chiến tranh. Vụ ám sát Sarajevo là ngòi nổ, không phải nguyên nhân duy nhất.",
+      "significance": "Chiến tranh làm biến đổi trật tự quốc tế và gây tổn thất lớn cho nhiều xã hội.",
+      "image": "",
+      "location": "Châu Âu và nhiều chiến trường",
+      "source": "https://www.iwm.org.uk/history/how-the-world-went-to-war-in-1914",
+      "status": "published",
+      "date": "1914-07-28"
+    },
+    {
+      "id": "world-event-021",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "name": "Cách mạng tháng Mười Nga giành chính quyền ở Petrograd",
+      "year": 1917,
+      "dateLabel": "1917-11-07",
+      "datePrecision": "day",
+      "desc": "Lực lượng Bolshevik lãnh đạo khởi nghĩa giành chính quyền tại Petrograd. Ngày 7/11 theo lịch Gregory tương ứng ngày 25/10 theo lịch Julius được sử dụng ở Nga lúc bấy giờ.",
+      "significance": "Mở ra một bước ngoặt trong lịch sử nước Nga và phong trào xã hội chủ nghĩa.",
+      "image": "",
+      "location": "Petrograd, Nga",
+      "source": "https://www.nam.ac.uk/explore/russian-revolution",
+      "status": "published",
+      "date": "1917-11-07"
+    },
+    {
+      "id": "world-event-022",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "name": "Hiệp định đình chiến chấm dứt giao tranh ở Mặt trận phía Tây",
+      "year": 1918,
+      "dateLabel": "1918-11-11",
+      "datePrecision": "day",
+      "desc": "Hiệp định đình chiến với Đức có hiệu lực lúc 11 giờ ngày 11/11. Đây là chấm dứt giao tranh trên Mặt trận phía Tây; các hiệp ước hòa bình và xung đột khác còn tiếp diễn sau đó.",
+      "significance": "Tạo điều kiện cho việc đàm phán lại trật tự quốc tế sau chiến tranh.",
+      "image": "",
+      "location": "Compiègne, Pháp",
+      "source": "https://www.iwm.org.uk/history/what-was-the-armistice",
+      "status": "published",
+      "date": "1918-11-11"
+    },
+    {
+      "id": "world-event-023",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "name": "Hội Quốc Liên chính thức ra đời",
+      "year": 1920,
+      "dateLabel": "1920-01-10",
+      "datePrecision": "day",
+      "desc": "Công ước Hội Quốc Liên có hiệu lực cùng Hiệp ước Versailles. Tổ chức được xây dựng nhằm thúc đẩy hợp tác và ngăn ngừa chiến tranh nhưng thiếu nhiều điều kiện để bảo đảm an ninh tập thể.",
+      "significance": "Là một thử nghiệm quan trọng của tổ chức quốc tế vì hòa bình trước Liên hợp quốc.",
+      "image": "",
+      "location": "Geneva, Thụy Sĩ",
+      "source": "https://www.ungeneva.org/en/about/league-of-nations/overview",
+      "status": "published",
+      "date": "1920-01-10"
+    },
+    {
+      "id": "world-event-024",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "name": "Thị trường chứng khoán Hoa Kỳ sụp đổ",
+      "year": 1929,
+      "dateLabel": "1929-10-29",
+      "datePrecision": "day",
+      "desc": "Đợt bán tháo cuối tháng 10, trong đó có ngày Thứ Ba Đen tối 29/10, là dấu mốc của khủng hoảng tài chính. Đại khủng hoảng có nhiều nguyên nhân cơ cấu, tiền tệ và quốc tế.",
+      "significance": "Khủng hoảng tác động sâu đến việc làm, thương mại và lựa chọn chính sách.",
+      "image": "",
+      "location": "Hoa Kỳ",
+      "source": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+      "status": "published",
+      "date": "1929-10-29"
+    },
+    {
+      "id": "world-event-025",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "name": "Chiến tranh thế giới thứ hai bùng nổ ở châu Âu",
+      "year": 1939,
+      "dateLabel": "1939-09-01",
+      "datePrecision": "day",
+      "desc": "Đức xâm lược Ba Lan ngày 1/9; Anh và Pháp tuyên chiến với Đức ngày 3/9. Khi học cần đặt mốc châu Âu này trong bối cảnh các cuộc chiến ở châu Á đã diễn ra trước đó.",
+      "significance": "Mở đầu giai đoạn chiến tranh lan rộng và sau đó trở thành cuộc chiến toàn cầu.",
+      "image": "",
+      "location": "Ba Lan, châu Âu",
+      "source": "https://www.iwm.org.uk/history/how-europe-went-to-war-in-1939",
+      "status": "published",
+      "date": "1939-09-01"
+    },
+    {
+      "id": "world-event-026",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "name": "Nhật Bản kí văn kiện đầu hàng",
+      "year": 1945,
+      "dateLabel": "1945-09-02",
+      "datePrecision": "day",
+      "desc": "Văn kiện đầu hàng được kí trên thiết giáp hạm USS Missouri sau tuyên bố chấp nhận đầu hàng tháng 8. Ngày kí đánh dấu việc kết thúc chính thức Chiến tranh thế giới thứ hai.",
+      "significance": "Thế giới bước sang thời kì tổ chức lại trật tự và tái thiết sau chiến tranh.",
+      "image": "",
+      "location": "Vịnh Tokyo, Nhật Bản",
+      "source": "https://www.archives.gov/milestone-documents/surrender-of-japan",
+      "status": "published",
+      "date": "1945-09-02"
+    },
+    {
+      "id": "world-event-027",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "name": "Liên hợp quốc chính thức thành lập",
+      "year": 1945,
+      "dateLabel": "1945-10-24",
+      "datePrecision": "day",
+      "desc": "Hiến chương Liên hợp quốc có hiệu lực sau khi được phê chuẩn theo quy định. Cần phân biệt ngày thành lập 24/10 với ngày đại biểu các nước kí Hiến chương 26/6/1945.",
+      "significance": "Hình thành khuôn khổ hợp tác quốc tế để duy trì hòa bình và giải quyết vấn đề chung.",
+      "image": "",
+      "location": "Quốc tế",
+      "source": "https://www.un.org/en/about-us/history-of-the-un",
+      "status": "published",
+      "date": "1945-10-24"
+    },
+    {
+      "id": "world-event-028",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "name": "Học thuyết Truman được công bố",
+      "year": 1947,
+      "dateLabel": "1947-03-12",
+      "datePrecision": "day",
+      "desc": "Tổng thống Truman trình bày trước Quốc hội Hoa Kỳ đề nghị viện trợ cho Hy Lạp và Thổ Nhĩ Kỳ. Diễn văn thể hiện cách tiếp cận ngăn chặn trong chính sách đối ngoại Hoa Kỳ.",
+      "significance": "Là dấu mốc quan trọng của sự chuyển sang đối đầu trong Chiến tranh lạnh.",
+      "image": "",
+      "location": "Washington, D.C., Hoa Kỳ",
+      "source": "https://www.trumanlibrary.gov/education/presidential-inquiries/truman-doctrine",
+      "status": "published",
+      "date": "1947-03-12"
+    },
+    {
+      "id": "world-event-029",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "name": "Hiệp ước Bắc Đại Tây Dương được kí",
+      "year": 1949,
+      "dateLabel": "1949-04-04",
+      "datePrecision": "day",
+      "desc": "Mười hai nước kí Hiệp ước Bắc Đại Tây Dương tại Washington, thành lập NATO. Nguyên tắc phòng thủ tập thể trở thành nền tảng của liên minh.",
+      "significance": "Cho thấy sự định hình một liên minh quân sự trong bối cảnh đối đầu sau chiến tranh.",
+      "image": "",
+      "location": "Washington, D.C., Hoa Kỳ",
+      "source": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm",
+      "status": "published",
+      "date": "1949-04-04"
+    },
+    {
+      "id": "world-event-030",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "name": "Tổ chức Hiệp ước Warszawa ra đời",
+      "year": 1955,
+      "dateLabel": "1955",
+      "datePrecision": "year",
+      "desc": "Liên Xô và các nước Đông Âu thành lập Tổ chức Hiệp ước Warszawa. Dấu mốc gắn với việc Tây Đức gia nhập NATO và quá trình phân chia an ninh ở châu Âu.",
+      "significance": "Sự tồn tại của hai liên minh quân sự thể hiện rõ đối đầu giữa hai khối.",
+      "image": "",
+      "location": "Warszawa, Ba Lan",
+      "source": "https://history.state.gov/milestones/1953-1960/warsaw-treaty",
+      "status": "published"
+    },
+    {
+      "id": "world-event-031",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "name": "Liên Xô phóng vệ tinh Sputnik 1",
+      "year": 1957,
+      "dateLabel": "1957-10-04",
+      "datePrecision": "day",
+      "desc": "Sputnik 1 trở thành vệ tinh nhân tạo đầu tiên được đưa vào quỹ đạo Trái Đất. Thành tựu khoa học này đồng thời diễn ra trong cạnh tranh chiến lược và công nghệ giữa các cường quốc.",
+      "significance": "Mở đầu kỉ nguyên vệ tinh và thúc đẩy cuộc chạy đua không gian.",
+      "image": "",
+      "location": "Liên Xô",
+      "source": "https://www.nasa.gov/history/sputnik-and-the-dawn-of-the-space-age/",
+      "status": "published",
+      "date": "1957-10-04"
+    },
+    {
+      "id": "world-event-032",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "name": "Khủng hoảng tên lửa Cuba",
+      "year": 1962,
+      "dateLabel": "Tháng 10/1962",
+      "datePrecision": "year",
+      "desc": "Việc triển khai tên lửa hạt nhân Liên Xô tại Cuba dẫn đến đối đầu căng thẳng với Hoa Kỳ. Khủng hoảng được tháo gỡ qua liên lạc, đàm phán và các thỏa thuận giữa các bên.",
+      "significance": "Cho thấy nguy cơ chiến tranh hạt nhân và vai trò của kiềm chế, đối thoại.",
+      "image": "",
+      "location": "Cuba và quan hệ Hoa Kỳ – Liên Xô",
+      "source": "https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/cuban-missile-crisis",
+      "status": "published"
+    },
+    {
+      "id": "world-event-033",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "name": "Biên giới qua Bức tường Berlin được mở",
+      "year": 1989,
+      "dateLabel": "1989-11-09",
+      "datePrecision": "day",
+      "desc": "Quy định đi lại mới và sức ép của người dân dẫn tới mở các cửa khẩu Berlin. Việc mở biên giới khác với thời điểm thống nhất nước Đức vào tháng 10/1990.",
+      "significance": "Trở thành biểu tượng của sự suy yếu trật tự chia cắt ở châu Âu.",
+      "image": "",
+      "location": "Berlin, Đức",
+      "source": "https://www.bundesregierung.de/breg-en/service/archive/fall-of-the-wall-1989-1685898",
+      "status": "published",
+      "date": "1989-11-09"
+    },
+    {
+      "id": "world-event-034",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "name": "Liên Xô chấm dứt tồn tại",
+      "year": 1991,
+      "dateLabel": "1991",
+      "datePrecision": "year",
+      "desc": "Trong tháng 12, nhiều nước cộng hòa tuyên bố độc lập hoặc xác lập quan hệ mới; Gorbachev từ chức ngày 25/12 và các thiết chế Liên Xô kết thúc hoạt động.",
+      "significance": "Đánh dấu biến đổi căn bản của trật tự hai cực; không đồng nghĩa mọi xung đột đã chấm dứt.",
+      "image": "",
+      "location": "Không gian Liên Xô",
+      "source": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
+      "status": "published"
+    },
+    {
+      "id": "world-event-035",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-decolonization",
+      "name": "Indonesia tuyên bố độc lập",
+      "year": 1945,
+      "dateLabel": "1945-08-17",
+      "datePrecision": "day",
+      "desc": "Sukarno và Mohammad Hatta tuyên đọc Tuyên ngôn Độc lập Indonesia. Đấu tranh để bảo vệ nền độc lập và được thừa nhận tiếp tục trong những năm sau đó.",
+      "significance": "Là dấu mốc tiêu biểu của phong trào giải phóng dân tộc ở Đông Nam Á.",
+      "image": "",
+      "location": "Jakarta, Indonesia",
+      "source": "https://kemlu.go.id/portal/en/read/1442/berita/indonesian-independence-day",
+      "status": "published",
+      "date": "1945-08-17"
+    },
+    {
+      "id": "world-event-036",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-decolonization",
+      "name": "Ấn Độ giành độc lập",
+      "year": 1947,
+      "dateLabel": "1947-08-15",
+      "datePrecision": "day",
+      "desc": "Ấn Độ chấm dứt sự cai trị của Anh và giành độc lập. Sự ra đời của Ấn Độ và Pakistan đi kèm phân chia lãnh thổ, di cư và bạo lực nghiêm trọng.",
+      "significance": "Thể hiện bước lùi lớn của hệ thống thuộc địa, đồng thời đặt ra thách thức xây dựng quốc gia.",
+      "image": "",
+      "location": "Nam Á",
+      "source": "https://www.nam.ac.uk/explore/indian-independence",
+      "status": "published",
+      "date": "1947-08-15"
+    },
+    {
+      "id": "world-event-037",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-decolonization",
+      "name": "Nước Cộng hòa Nhân dân Trung Hoa được thành lập",
+      "year": 1949,
+      "dateLabel": "1949-10-01",
+      "datePrecision": "day",
+      "desc": "Nước Cộng hòa Nhân dân Trung Hoa được tuyên bố thành lập tại Bắc Kinh sau tiến trình cách mạng và nội chiến kéo dài. Dấu mốc làm thay đổi tương quan chính trị ở châu Á.",
+      "significance": "Là một biến đổi lớn của châu Á sau Chiến tranh thế giới thứ hai.",
+      "image": "",
+      "location": "Bắc Kinh, Trung Quốc",
+      "source": "https://mkaa.go.id/en/history/",
+      "status": "published",
+      "date": "1949-10-01"
+    },
+    {
+      "id": "world-event-038",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-decolonization",
+      "name": "Hội nghị Á – Phi khai mạc tại Bandung",
+      "year": 1955,
+      "dateLabel": "1955-04-18",
+      "datePrecision": "day",
+      "desc": "Đại diện 29 nước châu Á và châu Phi dự hội nghị tại Bandung từ 18 đến 24/4. Hội nghị thảo luận hợp tác, chủ quyền, chống chủ nghĩa thực dân và cùng tồn tại hòa bình.",
+      "significance": "Góp phần tăng tiếng nói và sự hợp tác của các nước Á – Phi.",
+      "image": "",
+      "location": "Bandung, Indonesia",
+      "source": "https://mkaa.go.id/en/history/",
+      "status": "published",
+      "date": "1955-04-18"
+    },
+    {
+      "id": "world-event-039",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-decolonization",
+      "name": "Liên hợp quốc thông qua Tuyên bố về trao trả độc lập",
+      "year": 1960,
+      "dateLabel": "1960-12-14",
+      "datePrecision": "day",
+      "desc": "Đại hội đồng thông qua Nghị quyết 1514 (XV) về trao trả độc lập cho các nước và dân tộc thuộc địa. Văn kiện khẳng định quyền tự quyết trong bối cảnh làn sóng phi thực dân hóa.",
+      "significance": "Củng cố cơ sở chính trị và pháp lí quốc tế của đấu tranh chống chủ nghĩa thực dân.",
+      "image": "",
+      "location": "Liên hợp quốc",
+      "source": "https://www.un.org/dppa/decolonization/en/general-assembly",
+      "status": "published",
+      "date": "1960-12-14"
+    },
+    {
+      "id": "world-event-040",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-decolonization",
+      "name": "Nam Phi tổ chức tổng tuyển cử dân chủ đầu tiên",
+      "year": 1994,
+      "dateLabel": "1994-04-27",
+      "datePrecision": "day",
+      "desc": "Cuộc tổng tuyển cử mở rộng quyền bỏ phiếu cho người trưởng thành thuộc mọi nhóm chủng tộc. Sự chuyển đổi là kết quả của đấu tranh lâu dài và thương lượng chính trị.",
+      "significance": "Đánh dấu bước ngoặt chấm dứt chế độ apartheid về chính trị và xây dựng nền dân chủ mới.",
+      "image": "",
+      "location": "Nam Phi",
+      "source": "https://www.gov.za/27-april-freedom-day",
+      "status": "published",
+      "date": "1994-04-27"
+    },
+    {
+      "id": "world-event-041",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-asean",
+      "name": "ASEAN được thành lập",
+      "year": 1967,
+      "dateLabel": "1967-08-08",
+      "datePrecision": "day",
+      "desc": "Indonesia, Malaysia, Philippines, Singapore và Thái Lan kí Tuyên bố Bangkok thành lập ASEAN. Tổ chức hướng tới hợp tác, phát triển và ổn định khu vực.",
+      "significance": "Mở đầu một khuôn khổ hợp tác khu vực quan trọng ở Đông Nam Á.",
+      "image": "",
+      "location": "Bangkok, Thái Lan",
+      "source": "https://asean.org/the-founding-of-asean/",
+      "status": "published",
+      "date": "1967-08-08"
+    },
+    {
+      "id": "world-event-042",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-asean",
+      "name": "Hiệp ước Thân thiện và Hợp tác được kí tại Bali",
+      "year": 1976,
+      "dateLabel": "1976-02-24",
+      "datePrecision": "day",
+      "desc": "Các nước ASEAN kí Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á tại hội nghị cấp cao đầu tiên. Văn kiện đề cao chủ quyền, không can thiệp và giải quyết tranh chấp bằng biện pháp hòa bình.",
+      "significance": "Góp phần xác lập các nguyên tắc nền tảng cho quan hệ giữa các nước trong khu vực.",
+      "image": "",
+      "location": "Bali, Indonesia",
+      "source": "https://asean.org/treaty-amity-cooperation-southeast-asia-indonesia-24-february-1976/",
+      "status": "published",
+      "date": "1976-02-24"
+    },
+    {
+      "id": "world-event-043",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-asean",
+      "name": "Brunei Darussalam gia nhập ASEAN",
+      "year": 1984,
+      "dateLabel": "1984-01-07",
+      "datePrecision": "day",
+      "desc": "Brunei Darussalam trở thành thành viên thứ sáu của ASEAN, ít ngày sau khi giành độc lập hoàn toàn. Việc mở rộng diễn ra từng bước trong các thập niên tiếp theo.",
+      "significance": "Cho thấy tiến trình mở rộng tổ chức từ nhóm năm nước sáng lập.",
+      "image": "",
+      "location": "Đông Nam Á",
+      "source": "https://asean.org/member-states/",
+      "status": "published",
+      "date": "1984-01-07"
+    },
+    {
+      "id": "world-event-044",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-asean",
+      "name": "Việt Nam gia nhập ASEAN",
+      "year": 1995,
+      "dateLabel": "1995-07-28",
+      "datePrecision": "day",
+      "desc": "Việt Nam chính thức trở thành thành viên thứ bảy của ASEAN. Sự kiện gắn tiến trình hội nhập khu vực của Việt Nam với quá trình mở rộng hợp tác ở Đông Nam Á.",
+      "significance": "Tạo thêm điều kiện tăng cường quan hệ và hợp tác giữa Việt Nam với các nước trong khu vực.",
+      "image": "",
+      "location": "Bandar Seri Begawan, Brunei",
+      "source": "https://asean.org/member-states/",
+      "status": "published",
+      "date": "1995-07-28"
+    },
+    {
+      "id": "world-event-045",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-asean",
+      "name": "Hiến chương ASEAN được kí",
+      "year": 2007,
+      "dateLabel": "2007-11-20",
+      "datePrecision": "day",
+      "desc": "Lãnh đạo các nước thành viên kí Hiến chương ASEAN tại Singapore. Hiến chương có hiệu lực ngày 15/12/2008; ngày kí và ngày có hiệu lực là hai mốc khác nhau.",
+      "significance": "Đặt khuôn khổ pháp lí và thể chế rõ hơn cho hợp tác ASEAN.",
+      "image": "",
+      "location": "Singapore",
+      "source": "https://asean.org/asean-charter/",
+      "status": "published",
+      "date": "2007-11-20"
+    },
+    {
+      "id": "world-event-046",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-asean",
+      "name": "Cộng đồng ASEAN chính thức hình thành",
+      "year": 2015,
+      "dateLabel": "2015-12-31",
+      "datePrecision": "day",
+      "desc": "Cộng đồng ASEAN hình thành với ba trụ cột: chính trị – an ninh, kinh tế và văn hóa – xã hội. Quá trình hội nhập tiếp tục từng bước, không xóa bỏ sự khác biệt giữa các nước.",
+      "significance": "Đánh dấu mức độ hợp tác sâu rộng hơn của ASEAN trong nhiều lĩnh vực.",
+      "image": "",
+      "location": "Đông Nam Á",
+      "source": "https://asean.org/asean-community/",
+      "status": "published",
+      "date": "2015-12-31"
+    },
+    {
+      "id": "world-event-047",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-integration",
+      "name": "Hiệp ước thành lập Cộng đồng Than và Thép châu Âu được kí",
+      "year": 1951,
+      "dateLabel": "1951-04-18",
+      "datePrecision": "day",
+      "desc": "Sáu nước kí Hiệp ước Paris, đặt ngành than và thép dưới cơ chế quản lí chung. Hiệp ước có hiệu lực năm 1952 và là một nền tảng của tiến trình liên kết châu Âu.",
+      "significance": "Hợp tác kinh tế được sử dụng để tạo dựng lòng tin và giảm nguy cơ xung đột.",
+      "image": "",
+      "location": "Paris, Pháp",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
+      "status": "published",
+      "date": "1951-04-18"
+    },
+    {
+      "id": "world-event-048",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-integration",
+      "name": "Các Hiệp ước Rome được kí",
+      "year": 1957,
+      "dateLabel": "1957-03-25",
+      "datePrecision": "day",
+      "desc": "Sáu nước kí các Hiệp ước Rome, tạo cơ sở thành lập Cộng đồng Kinh tế châu Âu và Euratom. Các hiệp ước có hiệu lực từ đầu năm 1958.",
+      "significance": "Mở rộng liên kết từ một số ngành sang thị trường và các lĩnh vực kinh tế khác.",
+      "image": "",
+      "location": "Rome, Italy",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
+      "status": "published",
+      "date": "1957-03-25"
+    },
+    {
+      "id": "world-event-049",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-integration",
+      "name": "Nghị viện châu Âu lần đầu được bầu trực tiếp",
+      "year": 1979,
+      "dateLabel": "1979",
+      "datePrecision": "year",
+      "desc": "Công dân các nước thành viên trực tiếp bầu đại diện vào Nghị viện châu Âu. Trước đó, đại biểu của cơ quan này do các nghị viện quốc gia cử ra.",
+      "significance": "Tăng vai trò tham gia của công dân trong các thiết chế liên kết châu Âu.",
+      "image": "",
+      "location": "Các nước thành viên Cộng đồng châu Âu",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_en",
+      "status": "published"
+    },
+    {
+      "id": "world-event-050",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-integration",
+      "name": "Hiệp ước Maastricht được kí",
+      "year": 1992,
+      "dateLabel": "1992-02-07",
+      "datePrecision": "day",
+      "desc": "Các nước thành viên kí Hiệp ước về Liên minh châu Âu tại Maastricht. Văn kiện đặt nền tảng cho EU, quyền công dân châu Âu và tiến trình liên minh kinh tế – tiền tệ.",
+      "significance": "Đánh dấu bước mở rộng về phạm vi và mức độ liên kết châu Âu.",
+      "image": "",
+      "location": "Maastricht, Hà Lan",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
+      "status": "published",
+      "date": "1992-02-07"
+    },
+    {
+      "id": "world-event-051",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-integration",
+      "name": "Liên minh châu Âu chính thức ra đời",
+      "year": 1993,
+      "dateLabel": "1993-11-01",
+      "datePrecision": "day",
+      "desc": "Hiệp ước Maastricht có hiệu lực, chính thức thành lập Liên minh châu Âu. Đây là kết quả của quá trình liên kết kéo dài nhiều thập niên, không phải một sự kiện tách biệt.",
+      "significance": "Hình thành khuôn khổ hợp tác sâu rộng hơn các cộng đồng kinh tế trước đó.",
+      "image": "",
+      "location": "Châu Âu",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
+      "status": "published",
+      "date": "1993-11-01"
+    },
+    {
+      "id": "world-event-052",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-integration",
+      "name": "Tiền giấy và tiền kim loại euro được đưa vào lưu thông",
+      "year": 2002,
+      "dateLabel": "2002-01-01",
+      "datePrecision": "day",
+      "desc": "Euro tiền mặt bắt đầu lưu hành tại 12 nước. Đồng euro đã được sử dụng cho giao dịch phi tiền mặt từ năm 1999; thành viên EU không tự động đồng nghĩa với sử dụng euro.",
+      "significance": "Là dấu mốc quan trọng của liên kết tiền tệ và đời sống kinh tế châu Âu.",
+      "image": "",
+      "location": "Khu vực đồng euro",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_en",
+      "status": "published",
+      "date": "2002-01-01"
     }
   ],
   "timelines": [
@@ -405,6 +1734,204 @@
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
       "archived": false
+    },
+    {
+      "id": "world-timeline-civilizations",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-civilizations",
+      "title": "Từ chữ viết Lưỡng Hà đến Angkor",
+      "description": "Nhận diện một số thành tựu chữ viết, kiến trúc, chính trị và giáo dục của các nền văn minh; so sánh trong bối cảnh riêng.",
+      "eventIds": [
+        "world-event-001",
+        "world-event-002",
+        "world-event-003",
+        "world-event-004",
+        "world-event-005",
+        "world-event-006"
+      ],
+      "status": "published",
+      "teacherId": 2
+    },
+    {
+      "id": "world-timeline-innovation",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "title": "Tri thức, máy móc và thế giới công nghiệp",
+      "description": "Từ phổ biến tri thức đến cơ giới hóa, giao thông và điện; phân tích cả cơ hội lẫn biến đổi xã hội do tiến bộ kĩ thuật.",
+      "eventIds": [
+        "world-event-007",
+        "world-event-008",
+        "world-event-009",
+        "world-event-010",
+        "world-event-011",
+        "world-event-012",
+        "world-event-013"
+      ],
+      "status": "published",
+      "teacherId": 2
+    },
+    {
+      "id": "world-timeline-revolutions",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-revolutions",
+      "title": "Những con đường chuyển đổi sang thời cận đại",
+      "description": "So sánh những con đường thay đổi nhà nước, quyền công dân và cải cách; tránh xem mọi quốc gia phát triển theo một khuôn mẫu.",
+      "eventIds": [
+        "world-event-014",
+        "world-event-015",
+        "world-event-016",
+        "world-event-017",
+        "world-event-018",
+        "world-event-019"
+      ],
+      "status": "published",
+      "teacherId": 2
+    },
+    {
+      "id": "world-timeline-wars",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "title": "Thế giới biến động nửa đầu thế kỉ XX",
+      "description": "Tuyến bối cảnh bổ trợ: chiến tranh thế giới, cách mạng Nga, nỗ lực hòa bình và khủng hoảng kinh tế trước năm 1945.",
+      "eventIds": [
+        "world-event-020",
+        "world-event-021",
+        "world-event-022",
+        "world-event-023",
+        "world-event-024",
+        "world-event-025",
+        "world-event-026"
+      ],
+      "status": "published",
+      "teacherId": 2
+    },
+    {
+      "id": "world-timeline-cold-war",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "title": "Từ Liên hợp quốc đến kết thúc Chiến tranh lạnh",
+      "description": "Theo dõi sự hình thành các thiết chế quốc tế, đối đầu hai cực và những bước chuyển dẫn tới kết thúc Chiến tranh lạnh.",
+      "eventIds": [
+        "world-event-027",
+        "world-event-028",
+        "world-event-029",
+        "world-event-030",
+        "world-event-031",
+        "world-event-032",
+        "world-event-033",
+        "world-event-034"
+      ],
+      "status": "published",
+      "teacherId": 2
+    },
+    {
+      "id": "world-timeline-decolonization",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-decolonization",
+      "title": "Từ giành độc lập đến quyền tự quyết",
+      "description": "Nhận diện sự đa dạng của con đường giành độc lập, quyền tự quyết và đấu tranh chống phân biệt chủng tộc.",
+      "eventIds": [
+        "world-event-035",
+        "world-event-036",
+        "world-event-037",
+        "world-event-038",
+        "world-event-039",
+        "world-event-040"
+      ],
+      "status": "published",
+      "teacherId": 2
+    },
+    {
+      "id": "world-timeline-asean",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-asean",
+      "title": "Hành trình hợp tác của ASEAN",
+      "description": "Học các cột mốc hợp tác khu vực, mở rộng thành viên và xây dựng Cộng đồng ASEAN; gắn Việt Nam với lịch sử Đông Nam Á.",
+      "eventIds": [
+        "world-event-041",
+        "world-event-042",
+        "world-event-043",
+        "world-event-044",
+        "world-event-045",
+        "world-event-046"
+      ],
+      "status": "published",
+      "teacherId": 2
+    },
+    {
+      "id": "world-timeline-integration",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-integration",
+      "title": "Từ hợp tác than – thép đến Liên minh châu Âu",
+      "description": "Theo dõi quá trình liên kết từ ngành kinh tế đến các thiết chế chung; phân biệt các cộng đồng châu Âu, EU và khu vực đồng euro.",
+      "eventIds": [
+        "world-event-047",
+        "world-event-048",
+        "world-event-049",
+        "world-event-050",
+        "world-event-051",
+        "world-event-052"
+      ],
+      "status": "published",
+      "teacherId": 2
     }
   ],
   "causalityLinks": [
@@ -479,6 +2006,144 @@
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
       "archived": false
+    },
+    {
+      "id": "world-link-001",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "fromEventId": "world-event-010",
+      "toEventId": "world-event-012",
+      "label": "cải tiến động lực cho giao thông",
+      "description": "Máy hơi nước được cải tiến là một tiền đề kĩ thuật của đầu máy đường sắt. Tuyến đường sắt còn phụ thuộc luyện kim, hạ tầng, vốn và tổ chức vận hành; không do một sáng chế duy nhất tạo ra.",
+      "periodId": "world-period-innovation",
+      "teacherId": 2
+    },
+    {
+      "id": "world-link-002",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "fromEventId": "world-event-014",
+      "toEventId": "world-event-015",
+      "label": "bối cảnh của tiến trình giới hạn vương quyền",
+      "description": "Nội chiến là một chặng trong tiến trình tranh chấp nhà vua – Nghị viện. Bill of Rights ra đời sau nhiều biến động khác, nhất là các sự kiện 1688–1689; mũi tên biểu thị tiến trình chứ không bỏ qua các khâu trung gian.",
+      "periodId": "world-period-revolutions",
+      "teacherId": 2
+    },
+    {
+      "id": "world-link-003",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "fromEventId": "world-event-020",
+      "toEventId": "world-event-022",
+      "label": "từ chiến tranh đến đình chiến",
+      "description": "Tổn thất chiến tranh, tình hình quân sự và khủng hoảng trong các nước tham chiến góp phần dẫn tới đình chiến. Không thể chỉ dựa vào thứ tự thời gian để giải thích toàn bộ kết cục.",
+      "periodId": "world-period-wars",
+      "teacherId": 2
+    },
+    {
+      "id": "world-link-004",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "fromEventId": "world-event-020",
+      "toEventId": "world-event-023",
+      "label": "thúc đẩy tìm kiếm an ninh tập thể",
+      "description": "Trải nghiệm tổn thất trong chiến tranh thúc đẩy các đề xuất về cơ chế ngăn ngừa chiến tranh. Hội Quốc Liên là một kết quả của dàn xếp sau chiến tranh, đồng thời chịu giới hạn bởi lợi ích và cam kết của các nước.",
+      "periodId": "world-period-wars",
+      "teacherId": 2
+    },
+    {
+      "id": "world-link-005",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "fromEventId": "world-event-029",
+      "toEventId": "world-event-030",
+      "label": "bối cảnh hình thành hai khối quân sự",
+      "description": "NATO, việc Tây Đức gia nhập liên minh và các tính toán an ninh Đông – Tây là bối cảnh hình thành Hiệp ước Warszawa. Quan hệ này không có nghĩa một phía là nguyên nhân duy nhất của toàn bộ Chiến tranh lạnh.",
+      "periodId": "world-period-cold-war",
+      "teacherId": 2
+    },
+    {
+      "id": "world-link-006",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "fromEventId": "world-event-041",
+      "toEventId": "world-event-042",
+      "label": "củng cố nguyên tắc hợp tác",
+      "description": "Sau giai đoạn sáng lập, các nước ASEAN thông qua Hiệp ước Thân thiện và Hợp tác để tăng nền tảng quan hệ. Đây là bước phát triển thể chế của tổ chức, không phải kết quả tự động chỉ vì thời gian trôi qua.",
+      "periodId": "world-period-asean",
+      "teacherId": 2
+    },
+    {
+      "id": "world-link-007",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "fromEventId": "world-event-047",
+      "toEventId": "world-event-048",
+      "label": "mở rộng phạm vi liên kết",
+      "description": "Kinh nghiệm hợp tác than – thép là một nền tảng để tiếp tục đàm phán liên kết kinh tế rộng hơn. Các Hiệp ước Rome còn gắn với lựa chọn chính trị, nhu cầu phát triển và hoàn cảnh quốc tế của sáu nước.",
+      "periodId": "world-period-integration",
+      "teacherId": 2
+    },
+    {
+      "id": "world-link-008",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "fromEventId": "world-event-050",
+      "toEventId": "world-event-051",
+      "label": "hiệp ước được phê chuẩn và có hiệu lực",
+      "description": "Việc kí Hiệp ước Maastricht chưa lập tức làm EU ra đời về pháp lí. Sau quá trình phê chuẩn theo quy định, hiệp ước có hiệu lực ngày 1/11/1993 và chính thức thành lập Liên minh châu Âu.",
+      "periodId": "world-period-integration",
+      "teacherId": 2
     }
   ],
   "quizQuestions": [
@@ -633,6 +2298,588 @@
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
       "archived": false
+    },
+    {
+      "id": "world-quiz-001",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-civilizations",
+      "eventId": "world-event-001",
+      "question": "Vì sao cần nói chữ viết Lưỡng Hà hình thành qua một quá trình?",
+      "options": [
+        "Hệ thống kí hiệu dần phát triển để đáp ứng các nhu cầu ghi chép",
+        "Một người hoàn tất mọi chữ viết trong đúng một ngày",
+        "Chữ viết chỉ xuất hiện sau máy in Gutenberg",
+        "Mọi bảng đất sét đều có cùng nội dung"
+      ],
+      "answer": 0,
+      "explanation": "Những dạng ghi chép sớm phục vụ quản lí và trao đổi; hệ thống kí hiệu phát triển dần, không phải một phát minh tức thời.",
+      "difficulty": "medium",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-002",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-civilizations",
+      "eventId": "world-event-004",
+      "question": "Mốc 221 TCN gắn với sự kiện nào?",
+      "options": [
+        "Nalanda hình thành",
+        "Nhà Tần thống nhất Trung Hoa",
+        "Angkor Wat được xây dựng",
+        "Acropolis được kiến thiết"
+      ],
+      "answer": 1,
+      "explanation": "Năm 221 TCN, Tần Thủy Hoàng hoàn tất thống nhất các nước thời Chiến Quốc.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-003",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-civilizations",
+      "eventId": "world-event-006",
+      "question": "Angkor Wat tiêu biểu cho thành tựu của nền văn minh nào?",
+      "options": [
+        "Ai Cập cổ đại",
+        "La Mã cổ đại",
+        "Khmer ở Đông Nam Á",
+        "Lưỡng Hà"
+      ],
+      "answer": 2,
+      "explanation": "Angkor Wat được xây dựng dưới triều Suryavarman II ở Campuchia, thể hiện thành tựu kiến trúc và điêu khắc Khmer.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-004",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "eventId": "world-event-007",
+      "question": "Nhận định nào chính xác về Kinh Thánh Gutenberg?",
+      "options": [
+        "Là sự khởi đầu của mọi kĩ thuật in trên thế giới",
+        "Thể hiện việc ứng dụng chữ rời kim loại tại châu Âu",
+        "Được tạo ra bằng máy hơi nước của Watt",
+        "Chấm dứt hoàn toàn sách chép tay trong một ngày"
+      ],
+      "answer": 1,
+      "explanation": "Kĩ thuật in có lịch sử ở nhiều khu vực; dấu mốc Gutenberg cần được đặt đúng bối cảnh châu Âu thế kỉ XV.",
+      "difficulty": "medium",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-005",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "eventId": "world-event-010",
+      "question": "Cải tiến gắn với bằng sáng chế của James Watt năm 1769 là gì?",
+      "options": [
+        "Bộ ngưng tụ tách biệt của máy hơi nước",
+        "Máy điện thoại",
+        "Vệ tinh nhân tạo",
+        "Tiền giấy euro"
+      ],
+      "answer": 0,
+      "explanation": "Bộ ngưng tụ tách biệt giúp nâng hiệu suất máy hơi nước; Watt không phải người đầu tiên tạo ra mọi dạng máy hơi nước.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-006",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-innovation",
+      "eventId": "world-event-013",
+      "question": "Đèn sợi đốt và hệ thống điện gợi nhắc hướng chuyển biến nào?",
+      "options": [
+        "Khôi phục sản xuất hoàn toàn thủ công",
+        "Chấm dứt giao thông đường sắt",
+        "Điện khí hóa sản xuất và đời sống",
+        "Sự ra đời của chữ hình nêm"
+      ],
+      "answer": 2,
+      "explanation": "Điện là một trong những động lực nổi bật của giai đoạn công nghiệp hóa sau, tác động đến cả sản xuất lẫn đời sống.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-007",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-revolutions",
+      "eventId": "world-event-015",
+      "question": "Bill of Rights năm 1689 có ý nghĩa chủ yếu nào?",
+      "options": [
+        "Trao quyền tuyệt đối không giới hạn cho nhà vua",
+        "Giới hạn quyền lực quân chủ và khẳng định quyền của Nghị viện",
+        "Thiết lập ngay phổ thông đầu phiếu cho mọi người",
+        "Thành lập Liên hợp quốc"
+      ],
+      "answer": 1,
+      "explanation": "Văn kiện góp phần củng cố quân chủ lập hiến; không nên đồng nhất nó với nền dân chủ phổ thông đầu phiếu hiện đại.",
+      "difficulty": "medium",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-008",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-revolutions",
+      "eventId": "world-event-016",
+      "question": "Ngày 4/7/1776 gắn với mốc nào của Hoa Kỳ?",
+      "options": [
+        "Thông qua Tuyên ngôn Độc lập",
+        "Kí Hiến chương Liên hợp quốc",
+        "Kết thúc Chiến tranh thế giới thứ hai",
+        "Thành lập NATO"
+      ],
+      "answer": 0,
+      "explanation": "Đại hội Lục địa thông qua Tuyên ngôn Độc lập ngày 4/7/1776; chiến tranh giành độc lập chưa kết thúc ngay trong ngày đó.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-009",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-revolutions",
+      "eventId": "world-event-018",
+      "question": "Duy tân Minh Trị mở đầu vào năm nào?",
+      "options": [
+        "1689",
+        "1789",
+        "1868",
+        "1949"
+      ],
+      "answer": 2,
+      "explanation": "Năm 1868 mở đầu thời Minh Trị và chuỗi cải cách nhà nước, kinh tế, giáo dục, quân sự tại Nhật Bản.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-010",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "eventId": "world-event-021",
+      "question": "Vì sao Cách mạng tháng Mười Nga được ghi ngày 7/11/1917?",
+      "options": [
+        "Đó là cách quy đổi sang lịch Gregory",
+        "Tên gọi tháng Mười là lỗi đánh máy",
+        "Cách mạng diễn ra năm 1918",
+        "Nga sử dụng cùng một lịch không thay đổi"
+      ],
+      "answer": 0,
+      "explanation": "Ngày 25/10 theo lịch Julius tương ứng 7/11 theo lịch Gregory; cần nhận biết hệ lịch khi đọc tư liệu.",
+      "difficulty": "medium",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-011",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "eventId": "world-event-022",
+      "question": "Hiệp định đình chiến ngày 11/11/1918 trực tiếp gắn với điều gì?",
+      "options": [
+        "Kết thúc mọi chiến tranh trên thế giới",
+        "Thành lập EU",
+        "Chấm dứt giao tranh tại Mặt trận phía Tây với Đức",
+        "Nhật Bản kí đầu hàng"
+      ],
+      "answer": 2,
+      "explanation": "Đình chiến làm dừng giao tranh; hòa ước và các xung đột khác còn tiếp diễn, nên không đồng nhất đình chiến với mọi bước dàn xếp hậu chiến.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-012",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-wars",
+      "eventId": "world-event-024",
+      "question": "Cách giải thích nào thận trọng về Đại khủng hoảng?",
+      "options": [
+        "Chỉ do một giao dịch chứng khoán duy nhất",
+        "Có nhiều nguyên nhân cơ cấu, tài chính và chính sách",
+        "Chưa từng tác động đến việc làm",
+        "Bắt đầu cùng ngày thành lập ASEAN"
+      ],
+      "answer": 1,
+      "explanation": "Sụp đổ chứng khoán năm 1929 là dấu mốc quan trọng, nhưng không thay thế việc phân tích nhiều nguyên nhân của Đại khủng hoảng.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-013",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "eventId": "world-event-027",
+      "question": "Liên hợp quốc chính thức ra đời ngày nào?",
+      "options": [
+        "26/6/1945",
+        "24/10/1945",
+        "4/4/1949",
+        "8/8/1967"
+      ],
+      "answer": 1,
+      "explanation": "Ngày 24/10/1945 Hiến chương có hiệu lực; ngày 26/6 là mốc kí Hiến chương.",
+      "difficulty": "medium",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-014",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "eventId": "world-event-031",
+      "question": "Thành tựu nào mở đầu kỉ nguyên vệ tinh nhân tạo?",
+      "options": [
+        "Phóng Sputnik 1 năm 1957",
+        "Kí Hiệp ước Rome năm 1957",
+        "Thông qua Bill of Rights",
+        "Khai trương đường sắt Stockton – Darlington"
+      ],
+      "answer": 0,
+      "explanation": "Sputnik 1 được Liên Xô phóng ngày 4/10/1957, là vệ tinh nhân tạo đầu tiên trên quỹ đạo Trái Đất.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-015",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-cold-war",
+      "eventId": "world-event-033",
+      "question": "Mở cửa Bức tường Berlin ngày 9/11/1989 cần phân biệt với mốc nào?",
+      "options": [
+        "Nhà Tần thống nhất Trung Hoa",
+        "Thống nhất nước Đức tháng 10/1990",
+        "Columbus đến Caribe năm 1492",
+        "Thành lập Hội Quốc Liên năm 1920"
+      ],
+      "answer": 1,
+      "explanation": "Mở cửa biên giới Berlin là bước ngoặt biểu tượng; thống nhất nước Đức về nhà nước diễn ra ngày 3/10/1990.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-016",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-decolonization",
+      "eventId": "world-event-035",
+      "question": "Tuyên ngôn Độc lập Indonesia được công bố ngày nào?",
+      "options": [
+        "17/8/1945",
+        "15/8/1947",
+        "1/10/1949",
+        "27/4/1994"
+      ],
+      "answer": 0,
+      "explanation": "Ngày 17/8/1945 là mốc tuyên bố độc lập; đấu tranh bảo vệ và được thừa nhận còn tiếp tục sau đó.",
+      "difficulty": "medium",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-017",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-decolonization",
+      "eventId": "world-event-038",
+      "question": "Hội nghị Bandung năm 1955 có ý nghĩa nào?",
+      "options": [
+        "Thành lập NATO",
+        "Thành lập Liên minh châu Âu",
+        "Tăng cường tiếng nói và hợp tác của các nước Á – Phi",
+        "Thành lập ASEAN với 10 nước"
+      ],
+      "answer": 2,
+      "explanation": "Hội nghị có đại diện 29 nước Á – Phi, nhấn mạnh chủ quyền, hợp tác, chống thực dân và cùng tồn tại hòa bình.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-018",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-decolonization",
+      "eventId": "world-event-040",
+      "question": "Cuộc tổng tuyển cử Nam Phi năm 1994 đánh dấu bước ngoặt nào?",
+      "options": [
+        "Mở rộng quyền bỏ phiếu không phân biệt chủng tộc",
+        "Khôi phục chế độ apartheid",
+        "Thành lập Hội Quốc Liên",
+        "Bắt đầu chủ nghĩa thực dân"
+      ],
+      "answer": 0,
+      "explanation": "Bầu cử năm 1994 mở rộng quyền tham gia cho mọi nhóm chủng tộc, gắn với chuyển đổi sang nền dân chủ sau apartheid.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-019",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-asean",
+      "eventId": "world-event-041",
+      "question": "ASEAN được thành lập ngày nào?",
+      "options": [
+        "24/10/1945",
+        "8/8/1967",
+        "28/7/1995",
+        "31/12/2015"
+      ],
+      "answer": 1,
+      "explanation": "Năm nước sáng lập kí Tuyên bố Bangkok ngày 8/8/1967; không nhầm với mốc Việt Nam gia nhập hoặc hình thành Cộng đồng.",
+      "difficulty": "medium",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-020",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-asean",
+      "eventId": "world-event-044",
+      "question": "Việt Nam trở thành thành viên ASEAN vào thời điểm nào?",
+      "options": [
+        "7/1/1984",
+        "20/11/2007",
+        "28/7/1995",
+        "1/1/2002"
+      ],
+      "answer": 2,
+      "explanation": "Ngày 28/7/1995, Việt Nam trở thành thành viên thứ bảy của ASEAN.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-021",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-asean",
+      "eventId": "world-event-046",
+      "question": "Ba trụ cột của Cộng đồng ASEAN gồm những gì?",
+      "options": [
+        "Chính trị – an ninh, kinh tế, văn hóa – xã hội",
+        "Quân chủ, thuộc địa, đế chế",
+        "Than, thép, tiền euro",
+        "Một quân đội, một đồng tiền, một chính phủ chung"
+      ],
+      "answer": 0,
+      "explanation": "Cộng đồng hình thành cuối năm 2015 trên ba trụ cột hợp tác; không phải một nhà nước thống nhất.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-022",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-integration",
+      "eventId": "world-event-048",
+      "question": "Các Hiệp ước Rome được kí vào năm nào?",
+      "options": [
+        "1951",
+        "1957",
+        "1979",
+        "1993"
+      ],
+      "answer": 1,
+      "explanation": "Các Hiệp ước Rome được kí ngày 25/3/1957, làm cơ sở thành lập Cộng đồng Kinh tế châu Âu và Euratom.",
+      "difficulty": "medium",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-023",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-integration",
+      "eventId": "world-event-051",
+      "question": "Liên minh châu Âu chính thức ra đời khi nào?",
+      "options": [
+        "Khi Hiệp ước Maastricht có hiệu lực ngày 1/11/1993",
+        "Khi thế chiến thứ nhất bùng nổ",
+        "Khi ASEAN được thành lập",
+        "Khi Bill of Rights được thông qua"
+      ],
+      "answer": 0,
+      "explanation": "Cần phân biệt Hiệp ước Maastricht được kí năm 1992 và có hiệu lực năm 1993.",
+      "difficulty": "easy",
+      "teacherId": 2
+    },
+    {
+      "id": "world-quiz-024",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "periodId": "world-period-integration",
+      "eventId": "world-event-052",
+      "question": "Nhận định nào đúng về đồng euro?",
+      "options": [
+        "Mọi thành viên EU luôn bắt buộc sử dụng euro ngay khi gia nhập",
+        "Tiền mặt euro lưu hành từ năm 1951",
+        "Euro tiền mặt lưu hành từ 2002; phạm vi sử dụng khác với phạm vi EU",
+        "Euro do ASEAN phát hành"
+      ],
+      "answer": 2,
+      "explanation": "Euro dùng cho giao dịch phi tiền mặt từ 1999; tiền giấy và tiền kim loại lưu hành năm 2002, ban đầu tại 12 nước.",
+      "difficulty": "easy",
+      "teacherId": 2
     }
   ],
   "quizResults": [
@@ -1268,6 +3515,364 @@
       "createdAt": "2026-12-20T08:00:00.000Z",
       "updatedAt": "2026-12-20T08:00:00.000Z",
       "archived": false
+    },
+    {
+      "id": "world-course-civilizations",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "title": "Văn minh thế giới cổ – trung đại",
+      "description": "Nhận diện một số thành tựu chữ viết, kiến trúc, chính trị và giáo dục của các nền văn minh; so sánh trong bối cảnh riêng.",
+      "grade": 10,
+      "periodId": "world-period-civilizations",
+      "classIds": [],
+      "teacherId": 2,
+      "image": "",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "world-lesson-civilizations-1",
+          "title": "Thành tựu và nguồn tư liệu",
+          "description": "Chữ viết ở Lưỡng Hà và kiến trúc Ai Cập, Hy Lạp cho thấy những cách lưu giữ tri thức và tổ chức cộng đồng khác nhau. So sánh công năng của bảng đất sét, kim tự tháp và đền thờ; không xếp các nền văn minh thành một thang cao thấp.",
+          "eventIds": [
+            "world-event-001",
+            "world-event-002",
+            "world-event-003"
+          ],
+          "timelineId": "world-timeline-civilizations"
+        },
+        {
+          "id": "world-lesson-civilizations-2",
+          "title": "Giao lưu và sáng tạo ở châu Á",
+          "description": "Đặt nhà Tần, Nalanda và Angkor trên bản đồ châu Á. Phân biệt thống nhất chính trị, trung tâm giáo dục và công trình tôn giáo; giải thích vì sao giao lưu văn hóa luôn đi kèm sự tiếp nhận và sáng tạo của cộng đồng bản địa.",
+          "eventIds": [
+            "world-event-004",
+            "world-event-005",
+            "world-event-006"
+          ],
+          "timelineId": "world-timeline-civilizations"
+        }
+      ]
+    },
+    {
+      "id": "world-course-innovation",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        10
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "title": "Phục hưng và các cuộc cách mạng công nghiệp",
+      "description": "Từ phổ biến tri thức đến cơ giới hóa, giao thông và điện; phân tích cả cơ hội lẫn biến đổi xã hội do tiến bộ kĩ thuật.",
+      "grade": 10,
+      "periodId": "world-period-innovation",
+      "classIds": [],
+      "teacherId": 2,
+      "image": "",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "world-lesson-innovation-1",
+          "title": "Tri thức và những kết nối mới",
+          "description": "Theo dõi việc in sách, các chuyến hải hành và thay đổi trong thiên văn học. Phân biệt phát kiến, sự tiếp xúc giữa các cộng đồng và hệ quả thuộc địa; tìm hiểu vì sao một mô hình khoa học cần được kiểm chứng, tranh luận và điều chỉnh.",
+          "eventIds": [
+            "world-event-007",
+            "world-event-008",
+            "world-event-009",
+            "world-event-010"
+          ],
+          "timelineId": "world-timeline-innovation"
+        },
+        {
+          "id": "world-lesson-innovation-2",
+          "title": "Máy móc, giao thông và điện",
+          "description": "Kết nối máy hơi nước, cơ giới hóa dệt, đường sắt và điện. Với mỗi tiến bộ, xác định lĩnh vực ứng dụng, thay đổi trong năng suất và ảnh hưởng đối với người lao động; tránh quy mọi chuyển biến cho một phát minh đơn lẻ.",
+          "eventIds": [
+            "world-event-011",
+            "world-event-012",
+            "world-event-013"
+          ],
+          "timelineId": "world-timeline-innovation"
+        }
+      ]
+    },
+    {
+      "id": "world-course-revolutions",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "title": "Cách mạng tư sản và chuyển biến ở châu Á",
+      "description": "So sánh những con đường thay đổi nhà nước, quyền công dân và cải cách; tránh xem mọi quốc gia phát triển theo một khuôn mẫu.",
+      "grade": 11,
+      "periodId": "world-period-revolutions",
+      "classIds": [],
+      "teacherId": 2,
+      "image": "",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "world-lesson-revolutions-1",
+          "title": "Cách mạng và quyền công dân",
+          "description": "Đặt nội chiến Anh, Bill of Rights, độc lập Hoa Kỳ và Cách mạng Pháp vào bối cảnh tranh chấp quyền lực và quyền công dân. So sánh mục tiêu, lực lượng và giới hạn của mỗi tiến trình thay vì chỉ học thuộc năm tháng.",
+          "eventIds": [
+            "world-event-014",
+            "world-event-015",
+            "world-event-016",
+            "world-event-017"
+          ],
+          "timelineId": "world-timeline-revolutions"
+        },
+        {
+          "id": "world-lesson-revolutions-2",
+          "title": "Cải cách Nhật Bản thời Minh Trị",
+          "description": "Đọc hai mốc 1868 và 1889 để phân biệt cải cách với cách mạng thay đổi hoàn toàn trật tự xã hội. Xác định sức ép quốc tế, vai trò nhà nước và giới hạn quyền tham gia trong mô hình Minh Trị.",
+          "eventIds": [
+            "world-event-018",
+            "world-event-019"
+          ],
+          "timelineId": "world-timeline-revolutions"
+        }
+      ]
+    },
+    {
+      "id": "world-course-wars",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "title": "Chiến tranh, cách mạng và khủng hoảng 1914–1945",
+      "description": "Tuyến bối cảnh bổ trợ: chiến tranh thế giới, cách mạng Nga, nỗ lực hòa bình và khủng hoảng kinh tế trước năm 1945.",
+      "grade": 11,
+      "periodId": "world-period-wars",
+      "classIds": [],
+      "teacherId": 2,
+      "image": "",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "world-lesson-wars-1",
+          "title": "Chiến tranh, cách mạng, hòa bình",
+          "description": "Dùng bản đồ liên minh và các mốc 1914, 1917, 1918, 1920 để giải thích chiến tranh, cách mạng và nhu cầu an ninh tập thể. Chú ý sự khác nhau giữa ngòi nổ, nguyên nhân dài hạn, đình chiến và hòa ước.",
+          "eventIds": [
+            "world-event-020",
+            "world-event-021",
+            "world-event-022",
+            "world-event-023"
+          ],
+          "timelineId": "world-timeline-wars"
+        },
+        {
+          "id": "world-lesson-wars-2",
+          "title": "Khủng hoảng và chiến tranh toàn cầu",
+          "description": "Liên hệ khủng hoảng kinh tế năm 1929 với những lựa chọn chính sách khác nhau; không suy ra một quan hệ nhân quả duy nhất dẫn tới chiến tranh. Phân biệt mốc chiến tranh ở châu Âu với xung đột tại châu Á và hai mốc đầu hàng tháng 8, tháng 9/1945.",
+          "eventIds": [
+            "world-event-024",
+            "world-event-025",
+            "world-event-026"
+          ],
+          "timelineId": "world-timeline-wars"
+        }
+      ]
+    },
+    {
+      "id": "world-course-cold-war",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "title": "Trật tự thế giới và Chiến tranh lạnh",
+      "description": "Theo dõi sự hình thành các thiết chế quốc tế, đối đầu hai cực và những bước chuyển dẫn tới kết thúc Chiến tranh lạnh.",
+      "grade": 12,
+      "periodId": "world-period-cold-war",
+      "classIds": [],
+      "teacherId": 2,
+      "image": "",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "world-lesson-cold-war-1",
+          "title": "Hợp tác và đối đầu sau năm 1945",
+          "description": "Đối chiếu mục tiêu hợp tác của Liên hợp quốc với sự hình thành các khối đối đầu. Xác định các mốc thành lập, văn kiện nền tảng và lợi ích an ninh để hiểu vì sao hợp tác quốc tế và xung đột có thể cùng tồn tại.",
+          "eventIds": [
+            "world-event-027",
+            "world-event-028",
+            "world-event-029",
+            "world-event-030"
+          ],
+          "timelineId": "world-timeline-cold-war"
+        },
+        {
+          "id": "world-lesson-cold-war-2",
+          "title": "Khủng hoảng và bước chuyển cuối thế kỉ",
+          "description": "Đặt Sputnik, Cuba, Berlin và sự tan rã của Liên Xô trên trục 1957–1991. So sánh cạnh tranh công nghệ, khủng hoảng hạt nhân và biến đổi chính trị; phân tích vai trò của đối thoại mà không coi kết thúc Chiến tranh lạnh là kết thúc mọi xung đột.",
+          "eventIds": [
+            "world-event-031",
+            "world-event-032",
+            "world-event-033",
+            "world-event-034"
+          ],
+          "timelineId": "world-timeline-cold-war"
+        }
+      ]
+    },
+    {
+      "id": "world-course-decolonization",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        11,
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "title": "Độc lập dân tộc ở châu Á và châu Phi",
+      "description": "Nhận diện sự đa dạng của con đường giành độc lập, quyền tự quyết và đấu tranh chống phân biệt chủng tộc.",
+      "grade": 11,
+      "periodId": "world-period-decolonization",
+      "classIds": [],
+      "teacherId": 2,
+      "image": "",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "world-lesson-decolonization-1",
+          "title": "Những con đường giành độc lập",
+          "description": "So sánh Indonesia, Ấn Độ và Trung Quốc sau năm 1945. Phân biệt tuyên bố độc lập, bảo vệ độc lập, chấm dứt cai trị thuộc địa và thay đổi chế độ; nhận diện những vấn đề xây dựng quốc gia sau bước ngoặt chính trị.",
+          "eventIds": [
+            "world-event-035",
+            "world-event-036",
+            "world-event-037"
+          ],
+          "timelineId": "world-timeline-decolonization"
+        },
+        {
+          "id": "world-lesson-decolonization-2",
+          "title": "Quyền tự quyết và bình đẳng",
+          "description": "Kết nối Hội nghị Bandung, Tuyên bố năm 1960 và chuyển đổi dân chủ ở Nam Phi. Làm rõ quyền tự quyết, đoàn kết quốc tế và đấu tranh chống phân biệt chủng tộc; phân biệt tính chất pháp lí của văn kiện với quá trình thực thi trên thực tế.",
+          "eventIds": [
+            "world-event-038",
+            "world-event-039",
+            "world-event-040"
+          ],
+          "timelineId": "world-timeline-decolonization"
+        }
+      ]
+    },
+    {
+      "id": "world-course-asean",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "title": "ASEAN: hình thành và phát triển",
+      "description": "Học các cột mốc hợp tác khu vực, mở rộng thành viên và xây dựng Cộng đồng ASEAN; gắn Việt Nam với lịch sử Đông Nam Á.",
+      "grade": 12,
+      "periodId": "world-period-asean",
+      "classIds": [],
+      "teacherId": 2,
+      "image": "",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "world-lesson-asean-1",
+          "title": "Từ sáng lập đến nguyên tắc hợp tác",
+          "description": "Đọc Tuyên bố Bangkok và các nguyên tắc của Hiệp ước Thân thiện và Hợp tác. Xác định mục tiêu tổ chức, nguyên tắc tôn trọng chủ quyền và giải quyết tranh chấp hòa bình; ghi nhận việc mở rộng thành viên diễn ra từng bước.",
+          "eventIds": [
+            "world-event-041",
+            "world-event-042",
+            "world-event-043"
+          ],
+          "timelineId": "world-timeline-asean"
+        },
+        {
+          "id": "world-lesson-asean-2",
+          "title": "Mở rộng và xây dựng Cộng đồng",
+          "description": "Theo dõi Việt Nam gia nhập, Hiến chương ASEAN và sự hình thành Cộng đồng. Phân biệt ngày kí với ngày có hiệu lực; nêu ba trụ cột hợp tác và giải thích vì sao hội nhập không đồng nghĩa xóa bỏ bản sắc hay chủ quyền quốc gia.",
+          "eventIds": [
+            "world-event-044",
+            "world-event-045",
+            "world-event-046"
+          ],
+          "timelineId": "world-timeline-asean"
+        }
+      ]
+    },
+    {
+      "id": "world-course-integration",
+      "catalog": "world-history-v1",
+      "scope": "world",
+      "grades": [
+        12
+      ],
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z",
+      "archived": false,
+      "title": "Liên kết châu Âu và xu thế hợp tác quốc tế",
+      "description": "Theo dõi quá trình liên kết từ ngành kinh tế đến các thiết chế chung; phân biệt các cộng đồng châu Âu, EU và khu vực đồng euro.",
+      "grade": 12,
+      "periodId": "world-period-integration",
+      "classIds": [],
+      "teacherId": 2,
+      "image": "",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": "world-lesson-integration-1",
+          "title": "Những bước đầu liên kết",
+          "description": "Từ hợp tác than – thép đến các Hiệp ước Rome và bầu cử Nghị viện châu Âu, xác định cách liên kết được mở rộng từng bước. Giải thích mối liên hệ giữa hợp tác kinh tế, thiết chế chung và sự tham gia của công dân.",
+          "eventIds": [
+            "world-event-047",
+            "world-event-048",
+            "world-event-049"
+          ],
+          "timelineId": "world-timeline-integration"
+        },
+        {
+          "id": "world-lesson-integration-2",
+          "title": "EU và đồng euro",
+          "description": "Đối chiếu hai mốc Maastricht năm 1992 và 1993, sau đó phân biệt euro năm 1999 với tiền mặt năm 2002. Lập bảng ba khái niệm: thành viên EU, thị trường chung và khu vực đồng euro; tránh đồng nhất các phạm vi này.",
+          "eventIds": [
+            "world-event-050",
+            "world-event-051",
+            "world-event-052"
+          ],
+          "timelineId": "world-timeline-integration"
+        }
+      ]
     }
   ],
   "enrollments": [
@@ -1684,5 +4289,6 @@
         "url": "https://baotanglichsuquocgia.vn/vi/Articles/3097/14153/chien-dich-ho-chi-minh-lich-su-26-4-30-4-1975.html"
       }
     ]
-  }
+  },
+  "contentVersion": "world-history-v1"
 }
