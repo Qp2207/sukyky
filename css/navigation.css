@@ -1,0 +1,20 @@
+/* The selected desktop item curves into the workspace, using its live theme color. */
+@media(min-width:721px){
+ .sidebar-nav{align-items:stretch;gap:8px;margin-top:-24px;padding:24px 0;scroll-padding-block:24px}
+ .sidebar-nav>.nav-item,.sidebar-bottom>.nav-item{width:72px;height:48px;min-height:48px;margin-left:12px;flex-shrink:0;border-radius:15px;transition:background .18s,color .18s}
+ .sidebar-bottom{align-items:stretch}
+ .sidebar-nav>.nav-item.active,.sidebar-bottom>.nav-item.active{width:calc(100% - 6px);height:56px;min-height:56px;margin-left:6px;padding-left:30px;justify-content:flex-start;background:var(--bg);color:var(--primary);border-radius:30px 0 0 30px;box-shadow:none;isolation:isolate;animation:nav-tab-reveal .22s ease-out}
+ .sidebar-nav>.nav-item.active:hover,.sidebar-bottom>.nav-item.active:hover{background:var(--bg);color:var(--primary)}
+ .sidebar-nav>.nav-item.active:before,.sidebar-nav>.nav-item.active:after,.sidebar-bottom>.nav-item.active:before,.sidebar-bottom>.nav-item.active:after{content:'';position:absolute;left:auto;right:0;width:24px;height:24px;pointer-events:none;border-radius:0;box-shadow:none;z-index:-1}
+ .sidebar-nav>.nav-item.active:before,.sidebar-bottom>.nav-item.active:before{top:-24px;bottom:auto;background:radial-gradient(circle at left top,transparent 23.5px,var(--bg) 24px)}
+ .sidebar-nav>.nav-item.active:after,.sidebar-bottom>.nav-item.active:after{top:auto;bottom:-24px;background:radial-gradient(circle at left bottom,transparent 23.5px,var(--bg) 24px)}
+ .sidebar-nav>.nav-item.active:focus-visible,.sidebar-bottom>.nav-item.active:focus-visible{outline-offset:-5px}
+ .sidebar-nav>.nav-item svg,.sidebar-bottom>.nav-item svg{transition:transform .18s ease}
+ .sidebar-nav>.nav-item:hover svg,.sidebar-bottom>.nav-item:hover svg{transform:translateY(-1px)}
+ @keyframes nav-tab-reveal{from{opacity:.5;transform:translateX(8px)}to{opacity:1;transform:translateX(0)}}
+}
+@media(max-width:720px){
+ .sidebar-nav>.nav-item.active:before,.sidebar-nav>.nav-item.active:after{display:none}
+ .sidebar-nav>.nav-item.active{background:var(--bg);box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){.sidebar-nav>.nav-item.active,.sidebar-bottom>.nav-item.active{animation:none}}

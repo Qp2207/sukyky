@@ -1,0 +1,12 @@
+import { mkdir, cp, rm, readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import './generate-pages.mjs';
+const root = fileURLToPath(new URL('../',import.meta.url));
+const target = path.join(root,'dist');
+if(path.dirname(target)!==path.resolve(root)) throw new Error('Invalid build path');
+await rm(target,{recursive:true,force:true});
+await mkdir(target,{recursive:true});
+const { readdir } = await import('node:fs/promises');
+for(const name of await readdir(root)) if(name.endsWith('.html') || ['css','js','assets','db.json'].includes(name)) await cp(path.join(root,name),path.join(target,name),{recursive:true});
+console.log('Build thành công → dist/ (static HTML/CSS/JS/JSON)');

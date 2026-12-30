@@ -1,0 +1,21 @@
+flowchart TD
+    G[Khách] --> P[Giới thiệu / Timeline mẫu]
+    P --> L[Đăng nhập / Đăng ký]
+    L --> S[Học sinh]
+    L --> T[Giáo viên]
+    L --> A[Quản trị viên]
+    S --> C[Khóa học / Chọn bài]
+    C --> TL[Timeline kéo / zoom / chi tiết]
+    TL --> CA[Sơ đồ nhân quả / truy vết]
+    CA --> Q[Quiz / giải thích / lưu kết quả]
+    S --> AS[Bài được giao]
+    AS --> SU[Nộp bài / nhận phản hồi]
+    T --> E[Quản lý sự kiện / thời kỳ]
+    E --> TB[Dựng timeline / sơ đồ]
+    T --> TA[Soạn bài / chọn lớp / hạn nộp / xuất bản]
+    TA --> AS
+    SU --> GR[Giáo viên chấm / phản hồi / yêu cầu làm lại]
+    GR --> SU
+    T --> CL[Quản lý lớp / học sinh / bảng điểm]
+    A --> U[Tài khoản / vai trò / trạng thái]
+    A --> CF[Giai đoạn / cấu hình / sao lưu]

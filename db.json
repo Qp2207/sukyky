@@ -1,0 +1,1688 @@
+{
+  "schemaVersion": 1,
+  "users": [
+    {
+      "id": 1,
+      "name": "An Nhiên",
+      "email": "student@timeline.vn",
+      "password": "Timeline@123",
+      "role": "student",
+      "classId": 1,
+      "active": true,
+      "color": "#7770d8",
+      "avatar": "AN",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "name": "Minh Anh",
+      "email": "teacher@timeline.vn",
+      "password": "Timeline@123",
+      "role": "teacher",
+      "classId": null,
+      "active": true,
+      "color": "#3448ad",
+      "avatar": "MA",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "name": "Quản trị Sử Ký Ngày Nay",
+      "email": "admin@timeline.vn",
+      "password": "Timeline@123",
+      "role": "admin",
+      "classId": null,
+      "active": true,
+      "color": "#118477",
+      "avatar": "Qt",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "name": "Khánh Linh",
+      "email": "khanhlinh@example.test",
+      "password": "Timeline@123",
+      "role": "student",
+      "classId": 1,
+      "active": true,
+      "color": "#d19363",
+      "avatar": "KL",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "name": "Đức Minh",
+      "email": "ducminh@example.test",
+      "password": "Timeline@123",
+      "role": "student",
+      "classId": 1,
+      "active": true,
+      "color": "#6c96b4",
+      "avatar": "ĐM",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "name": "Ngọc Mai",
+      "email": "ngocmai@example.test",
+      "password": "Timeline@123",
+      "role": "student",
+      "classId": 2,
+      "active": true,
+      "color": "#d586a1",
+      "avatar": "NM",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 7,
+      "name": "Gia Huy",
+      "email": "giahuy@example.test",
+      "password": "Timeline@123",
+      "role": "student",
+      "classId": 3,
+      "active": true,
+      "color": "#7c9f77",
+      "avatar": "GH",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 8,
+      "name": "Hà Phương",
+      "email": "haphuong@example.test",
+      "password": "Timeline@123",
+      "role": "student",
+      "classId": 2,
+      "active": false,
+      "color": "#8b8e9a",
+      "avatar": "HP",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "periods": [
+    {
+      "id": 1,
+      "name": "Bước đầu chống thực dân Pháp",
+      "startYear": 1858,
+      "endYear": 1918,
+      "description": "Bối cảnh cuộc xâm lược và đấu tranh cuối thế kỷ XIX, đầu thế kỷ XX.",
+      "color": "#b17e54",
+      "image": "/assets/photos/history-1.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "name": "Tìm đường giải phóng dân tộc",
+      "startYear": 1919,
+      "endYear": 1930,
+      "description": "Chuyển biến chính trị và sự ra đời của Đảng Cộng sản Việt Nam.",
+      "color": "#698b74",
+      "image": "/assets/photos/history-2.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "name": "Đấu tranh giành chính quyền",
+      "startYear": 1930,
+      "endYear": 1945,
+      "description": "Tập hợp lực lượng, xây dựng mặt trận và Tổng khởi nghĩa tháng Tám.",
+      "color": "#bc735a",
+      "image": "/assets/photos/history-4.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "name": "Bảo vệ nền độc lập",
+      "startYear": 1945,
+      "endYear": 1954,
+      "description": "Từ sự ra đời của nhà nước mới đến chiến thắng Điện Biên Phủ.",
+      "color": "#68879c",
+      "image": "/assets/photos/history-5.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "name": "Hướng tới thống nhất đất nước",
+      "startYear": 1954,
+      "endYear": 1975,
+      "description": "Bối cảnh sau Hiệp định Genève và chặng đường đến mùa Xuân 1975.",
+      "color": "#8e769e",
+      "image": "/assets/photos/history-6.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "periodId": 1,
+      "name": "Pháp nổ súng xâm lược Đà Nẵng",
+      "year": 1858,
+      "date": "1858-09-01",
+      "desc": "Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha tấn công Đà Nẵng, mở đầu cuộc xâm lược Việt Nam.",
+      "significance": "Mở đầu quá trình chống cuộc xâm lược của thực dân Pháp ở Việt Nam.",
+      "image": "/assets/photos/history-1.jpg",
+      "location": "Đà Nẵng",
+      "source": "https://baotanglichsu.vn/VI/Articles/3097/12567/ngay-1-9-1858-lien-quan-phap-tay-ban-nha-no-sung-vao-thanh-dja-nang.html",
+      "status": "published",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "periodId": 2,
+      "name": "Đảng Cộng sản Việt Nam ra đời",
+      "year": 1930,
+      "date": "1930-02-03",
+      "desc": "Hội nghị hợp nhất các tổ chức cộng sản do Nguyễn Ái Quốc chủ trì diễn ra đầu năm 1930 tại Hương Cảng. Ngày 3/2 được lấy làm ngày thành lập Đảng.",
+      "significance": "Thống nhất tổ chức lãnh đạo và đường lối của cách mạng Việt Nam.",
+      "image": "/assets/photos/history-2.jpg",
+      "location": "Hương Cảng",
+      "source": "https://baotanglichsu.vn/VI/Articles/3097/15722/ky-niem-84-nam-thanh-lap-djang-cong-san-viet-nam-3-2-1930-3-2-2014-con-dau-cua-djang-cong-san-djong-duong.html",
+      "status": "published",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "periodId": 3,
+      "name": "Mặt trận Việt Minh thành lập",
+      "year": 1941,
+      "date": "1941-05-19",
+      "desc": "Ngày 19/5/1941, Việt Nam Độc lập Đồng minh, gọi tắt là Việt Minh, được thành lập để tập hợp lực lượng đấu tranh giành độc lập.",
+      "significance": "Mở rộng khối đoàn kết dân tộc và chuẩn bị lực lượng giành chính quyền.",
+      "image": "/assets/photos/history-3.jpg",
+      "location": "Cao Bằng",
+      "source": "https://luutru.gov.vn/tin-tong-hop/chuong-trinh-viet-minh-van-kien-lich-su-quan-trong-gop-phan-lam-nen-thang-loi-cua-cach-mang-thang-tam-nam-1945.htm",
+      "status": "published",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "periodId": 3,
+      "name": "Khởi nghĩa giành chính quyền tại Hà Nội",
+      "year": 1945,
+      "date": "1945-08-19",
+      "desc": "Ngày 19/8/1945, khởi nghĩa giành chính quyền tại Hà Nội thắng lợi, một dấu mốc tiêu biểu của Cách mạng tháng Tám.",
+      "significance": "Góp phần thúc đẩy làn sóng giành chính quyền trong cả nước.",
+      "image": "/assets/photos/history-4.jpg",
+      "location": "Hà Nội",
+      "source": "https://baotanglichsu.vn/VI/Articles/3096/71018/ky-niem-74-nam-cach-mang-thang-tam-thanh-cong-19-8-1945-19-8-2019-tu-ve-ha-noi-trong-nhung-ngay-thang-tam-lich-su.html",
+      "status": "published",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "periodId": 4,
+      "name": "Tuyên ngôn Độc lập",
+      "year": 1945,
+      "date": "1945-09-02",
+      "desc": "Ngày 2/9/1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+      "significance": "Khẳng định nền độc lập và sự ra đời của nhà nước Việt Nam Dân chủ Cộng hòa.",
+      "image": "/assets/photos/history-4.jpg",
+      "location": "Quảng trường Ba Đình, Hà Nội",
+      "source": "https://baotanglichsuquocgia.vn/vi/Articles/3097/18462/nguoi-thiet-ke-le-djai-djoc-lap-ngay-2-9-1945.html",
+      "status": "published",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "periodId": 4,
+      "name": "Chiến thắng Điện Biên Phủ",
+      "year": 1954,
+      "date": "1954-05-07",
+      "desc": "Ngày 7/5/1954, chiến dịch Điện Biên Phủ kết thúc thắng lợi sau 56 ngày đêm chiến đấu.",
+      "significance": "Thắng lợi quân sự quan trọng, tạo thế thuận lợi cho đàm phán tại Hội nghị Genève.",
+      "image": "/assets/photos/history-5.jpg",
+      "location": "Điện Biên Phủ",
+      "source": "https://baotanglichsu.vn/DataFiles/2024/08/News/Tieng%20Viet/1.8.2024/Thong%20bao%20Khoa%20hoc%20so%201%20nam%202024/004.pdf",
+      "status": "published",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 7,
+      "periodId": 5,
+      "name": "Hiệp định Genève về Đông Dương",
+      "year": 1954,
+      "date": "1954-07-21",
+      "desc": "Các văn kiện Genève năm 1954 đặt cơ sở đình chỉ chiến sự tại Việt Nam và Đông Dương; Tuyên bố cuối cùng được công bố ngày 21/7/1954.",
+      "significance": "Bước ngoặt ngoại giao, tạo bối cảnh mới sau cuộc kháng chiến chống Pháp.",
+      "image": "/assets/photos/history-5.jpg",
+      "location": "Genève, Thụy Sĩ",
+      "source": "https://luutru.gov.vn/hiep-dinh-gionevo-va-loi-keu-goi-ngay-22-7-1954-cua-chu-tich-ho-chi-minh-sau-khi-hiep-dinh-gionevo-duoc-ky-ket.htm",
+      "status": "published",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 8,
+      "periodId": 5,
+      "name": "Giải phóng miền Nam, thống nhất đất nước",
+      "year": 1975,
+      "date": "1975-04-30",
+      "desc": "Ngày 30/4/1975, Chiến dịch Hồ Chí Minh toàn thắng, kết thúc cuộc kháng chiến chống Mỹ, cứu nước.",
+      "significance": "Kết thúc chiến tranh, mở ra thời kỳ hòa bình và tiến tới thống nhất về mặt nhà nước năm 1976.",
+      "image": "/assets/photos/history-6.jpg",
+      "location": "Sài Gòn",
+      "source": "https://baotanglichsuquocgia.vn/vi/Articles/3097/14153/chien-dich-ho-chi-minh-lich-su-26-4-30-4-1975.html",
+      "status": "published",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "timelines": [
+    {
+      "id": 1,
+      "periodId": 3,
+      "title": "Hành trình giành độc lập",
+      "description": "Kết nối những dấu mốc từ năm 1930 đến ngày độc lập 2/9/1945.",
+      "eventIds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "published",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "periodId": 1,
+      "title": "Việt Nam qua những dấu mốc",
+      "description": "Toàn cảnh 1858–1975: thứ tự, bối cảnh và ý nghĩa của tám dấu mốc.",
+      "eventIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "status": "published",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "periodId": 4,
+      "title": "Từ độc lập đến Điện Biên Phủ",
+      "description": "Các dấu mốc 1945–1954; đọc bối cảnh để tránh giản lược quan hệ lịch sử.",
+      "eventIds": [
+        5,
+        6,
+        7
+      ],
+      "status": "published",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "periodId": 5,
+      "title": "Dấu mốc hòa bình và thống nhất",
+      "description": "Đặt hai dấu mốc 1954 và 1975 trong bối cảnh lịch sử khác nhau.",
+      "eventIds": [
+        7,
+        8
+      ],
+      "status": "published",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "periodId": 3,
+      "title": "Mùa thu năm 1945",
+      "description": "Từ khởi nghĩa tại Hà Nội đến sự ra đời của nước Việt Nam Dân chủ Cộng hòa.",
+      "eventIds": [
+        4,
+        5
+      ],
+      "status": "published",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "periodId": 2,
+      "title": "Chuẩn bị lực lượng cách mạng",
+      "description": "Bản nháp kết nối tổ chức lãnh đạo và mặt trận đoàn kết dân tộc.",
+      "eventIds": [
+        2,
+        3
+      ],
+      "status": "draft",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "causalityLinks": [
+    {
+      "id": 1,
+      "fromEventId": 2,
+      "toEventId": 3,
+      "label": "định hướng tổ chức lực lượng",
+      "description": "Sự lãnh đạo và chuyển hướng chiến lược góp phần hình thành mặt trận đoàn kết dân tộc. Đây là một tiền đề, không phải nguyên nhân duy nhất.",
+      "periodId": 3,
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "fromEventId": 3,
+      "toEventId": 4,
+      "label": "chuẩn bị lực lượng",
+      "description": "Việt Minh tập hợp lực lượng cho Tổng khởi nghĩa; thắng lợi còn gắn với thời cơ và nhiều điều kiện khác.",
+      "periodId": 3,
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "fromEventId": 4,
+      "toEventId": 5,
+      "label": "góp phần tạo cơ sở chính quyền",
+      "description": "Thắng lợi ở Hà Nội là một phần của quá trình giành chính quyền cả nước, tạo cơ sở cho tuyên bố độc lập.",
+      "periodId": 3,
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "fromEventId": 2,
+      "toEventId": 4,
+      "label": "lãnh đạo và chuẩn bị",
+      "description": "Sự lãnh đạo và quá trình chuẩn bị lâu dài là một trong những nhân tố của Cách mạng tháng Tám.",
+      "periodId": 3,
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "fromEventId": 6,
+      "toEventId": 7,
+      "label": "tạo thế cho đàm phán",
+      "description": "Thắng lợi Điện Biên Phủ tác động quan trọng tới đàm phán tại Hội nghị Genève.",
+      "periodId": 4,
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "fromEventId": 7,
+      "toEventId": 8,
+      "label": "bối cảnh lịch sử tiếp nối",
+      "description": "Mũi tên biểu thị chuỗi thời gian và bối cảnh hai giai đoạn; không coi Hiệp định Genève là nguyên nhân trực tiếp hay duy nhất của thắng lợi năm 1975.",
+      "periodId": 5,
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": 1,
+      "periodId": 1,
+      "eventId": 1,
+      "question": "Liên quân Pháp – Tây Ban Nha mở đầu cuộc xâm lược Việt Nam tại đâu năm 1858?",
+      "options": [
+        "Đà Nẵng",
+        "Hà Nội",
+        "Huế",
+        "Gia Định"
+      ],
+      "answer": 0,
+      "explanation": "Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha tấn công Đà Nẵng. Phân biệt với cuộc đánh vào Gia Định năm 1859.",
+      "difficulty": "easy",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "periodId": 2,
+      "eventId": 2,
+      "question": "Ngày nào được lấy làm ngày thành lập Đảng Cộng sản Việt Nam?",
+      "options": [
+        "3/2/1930",
+        "19/5/1941",
+        "19/8/1945",
+        "2/9/1945"
+      ],
+      "answer": 0,
+      "explanation": "Ngày 3/2/1930 được lấy làm ngày thành lập Đảng, gắn với Hội nghị hợp nhất do Nguyễn Ái Quốc chủ trì.",
+      "difficulty": "easy",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "periodId": 3,
+      "eventId": 3,
+      "question": "Mặt trận Việt Minh tập hợp lực lượng gắn với nhiệm vụ nào?",
+      "options": [
+        "Mở rộng giao thương",
+        "Giành độc lập dân tộc",
+        "Thống nhất tiền tệ",
+        "Thành lập Liên hợp quốc"
+      ],
+      "answer": 1,
+      "explanation": "Việt Minh ra đời ngày 19/5/1941, tập hợp các lực lượng yêu nước đấu tranh giành độc lập.",
+      "difficulty": "medium",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "periodId": 3,
+      "eventId": 4,
+      "question": "Khởi nghĩa giành chính quyền tại Hà Nội thắng lợi vào ngày nào?",
+      "options": [
+        "7/5/1954",
+        "2/9/1945",
+        "19/8/1945",
+        "30/4/1975"
+      ],
+      "answer": 2,
+      "explanation": "Ngày 19/8/1945 gắn với thắng lợi tại Hà Nội, góp phần thúc đẩy Cách mạng tháng Tám cả nước.",
+      "difficulty": "easy",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "periodId": 4,
+      "eventId": 5,
+      "question": "Tuyên ngôn Độc lập ngày 2/9/1945 được đọc tại đâu?",
+      "options": [
+        "Nhà hát Lớn Hà Nội",
+        "Dinh Độc Lập",
+        "Bến Nhà Rồng",
+        "Quảng trường Ba Đình"
+      ],
+      "answer": 3,
+      "explanation": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình, Hà Nội.",
+      "difficulty": "easy",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "periodId": 4,
+      "eventId": 6,
+      "question": "Chiến thắng Điện Biên Phủ tác động thế nào tới Hội nghị Genève?",
+      "options": [
+        "Tạo thế thuận lợi trong đàm phán",
+        "Trực tiếp thành lập Liên hợp quốc",
+        "Kết thúc mọi xung đột thế giới",
+        "Mở đầu cuộc xâm lược của Pháp"
+      ],
+      "answer": 0,
+      "explanation": "Thắng lợi ngày 7/5/1954 tạo thế thuận lợi cho đàm phán. Cần xem xét thêm bối cảnh ngoại giao, tránh coi một yếu tố là nguyên nhân duy nhất.",
+      "difficulty": "hard",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 7,
+      "periodId": 5,
+      "eventId": 7,
+      "question": "Tuyên bố cuối cùng của Hội nghị Genève năm 1954 được công bố ngày nào?",
+      "options": [
+        "1/9/1858",
+        "21/7/1954",
+        "2/9/1945",
+        "30/4/1975"
+      ],
+      "answer": 1,
+      "explanation": "Ngày 21/7/1954 gắn với Tuyên bố cuối cùng của Hội nghị Genève về Đông Dương.",
+      "difficulty": "medium",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 8,
+      "periodId": 5,
+      "eventId": 8,
+      "question": "Chiến dịch nào toàn thắng vào ngày 30/4/1975?",
+      "options": [
+        "Việt Bắc",
+        "Biên giới",
+        "Hồ Chí Minh",
+        "Điện Biên Phủ"
+      ],
+      "answer": 2,
+      "explanation": "Chiến dịch Hồ Chí Minh toàn thắng ngày 30/4/1975. Phân biệt mốc kết thúc chiến tranh với thống nhất về mặt nhà nước năm 1976.",
+      "difficulty": "easy",
+      "teacherId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "quizResults": [
+    {
+      "id": 1,
+      "userId": 1,
+      "quizId": "practice",
+      "score": 8,
+      "correct": 4,
+      "total": 5,
+      "answers": [
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "questionIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "quizId": 1,
+      "score": 8,
+      "correct": 4,
+      "total": 5,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        1
+      ],
+      "questionIds": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "userId": 4,
+      "quizId": 1,
+      "score": 10,
+      "correct": 5,
+      "total": 5,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "questionIds": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "userId": 5,
+      "quizId": 1,
+      "score": 6,
+      "correct": 3,
+      "total": 5,
+      "answers": [
+        0,
+        1,
+        0,
+        3,
+        2
+      ],
+      "questionIds": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "userId": 6,
+      "quizId": "practice",
+      "score": 7.5,
+      "correct": 6,
+      "total": 8,
+      "answers": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "questionIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "userId": 1,
+      "quizId": "practice",
+      "score": 6,
+      "correct": 3,
+      "total": 5,
+      "answers": [
+        1,
+        0,
+        1,
+        0,
+        3
+      ],
+      "questionIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "assignments": [
+    {
+      "id": 1,
+      "title": "Vì sao Cách mạng tháng Tám thành công?",
+      "description": "Dựa trên timeline 1930–1945 và sơ đồ nhân quả, phân tích hai điều kiện chủ quan và một điều kiện khách quan. Trình bày khoảng 200–300 từ, có dẫn mốc sự kiện.",
+      "periodId": 3,
+      "teacherId": 2,
+      "classIds": [
+        1,
+        2
+      ],
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "dueDate": "2027-01-02T16:59:00.000Z",
+      "status": "published",
+      "allowLate": true,
+      "showResult": true,
+      "attachments": [],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "title": "Ý nghĩa chiến thắng Điện Biên Phủ",
+      "description": "Nêu thời gian kết thúc chiến dịch, ý nghĩa quân sự và tác động tới đàm phán Genève. Phân biệt sự kiện với nhận định.",
+      "periodId": 4,
+      "teacherId": 2,
+      "classIds": [
+        1,
+        2
+      ],
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "dueDate": "2026-12-27T16:59:00.000Z",
+      "status": "published",
+      "allowLate": true,
+      "showResult": true,
+      "attachments": [],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "title": "Kết nối mùa thu độc lập",
+      "description": "Viết 150–200 từ kết nối ngày 19/8 và 2/9/1945. Vì sao cần đặt hai sự kiện trong tiến trình chung của cả nước?",
+      "periodId": 3,
+      "teacherId": 2,
+      "classIds": [
+        1,
+        2
+      ],
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "dueDate": "2027-01-01T16:59:00.000Z",
+      "status": "published",
+      "allowLate": true,
+      "showResult": true,
+      "attachments": [],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "title": "Từ Genève đến mùa Xuân 1975",
+      "description": "Chọn hai mốc 1954 và 1975, trình bày sự khác nhau về bối cảnh. Không diễn giải quan hệ thời gian thành nguyên nhân trực tiếp.",
+      "periodId": 5,
+      "teacherId": 2,
+      "classIds": [
+        1,
+        2
+      ],
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "dueDate": "2027-01-05T16:59:00.000Z",
+      "status": "published",
+      "allowLate": true,
+      "showResult": true,
+      "attachments": [],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "title": "Dấu mốc mở đầu chống Pháp",
+      "description": "Thiết kế một thẻ sự kiện cho 1/9/1858: thời gian, địa điểm, nội dung, ý nghĩa và nguồn.",
+      "periodId": 1,
+      "teacherId": 2,
+      "classIds": [
+        2
+      ],
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "dueDate": "2027-01-08T16:59:00.000Z",
+      "status": "draft",
+      "allowLate": true,
+      "showResult": true,
+      "attachments": [],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "title": "Đọc và kiểm chứng tư liệu lịch sử",
+      "description": "Chọn một sự kiện, tìm nguồn bảo tàng, nêu thông tin đã kiểm chứng và một câu hỏi còn cần tìm hiểu.",
+      "periodId": 4,
+      "teacherId": 2,
+      "classIds": [
+        1,
+        2
+      ],
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "dueDate": "2027-01-02T16:59:00.000Z",
+      "status": "published",
+      "allowLate": true,
+      "showResult": true,
+      "attachments": [],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "submissions": [
+    {
+      "id": 1,
+      "assignmentId": 2,
+      "userId": 1,
+      "content": "Chiến dịch Điện Biên Phủ kết thúc thắng lợi ngày 7/5/1954. Thắng lợi này tạo thế thuận lợi cho đàm phán tại Genève. Cần xem thêm bối cảnh quốc tế và đấu tranh ngoại giao.",
+      "attachments": [],
+      "status": "graded",
+      "score": 8.5,
+      "feedback": "Em xác định đúng mốc và liên hệ quân sự – ngoại giao. Bổ sung dẫn chứng để lập luận thuyết phục hơn.",
+      "submittedAt": "2026-12-26T13:20:00.000Z",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "assignmentId": 3,
+      "userId": 1,
+      "content": "Thắng lợi tại Hà Nội ngày 19/8/1945 là một phần của quá trình giành chính quyền cả nước. Ngày 2/9, Tuyên ngôn Độc lập công bố sự ra đời của nhà nước mới. Hai mốc cần đặt trong tiến trình chung.",
+      "attachments": [],
+      "status": "submitted",
+      "score": null,
+      "feedback": "",
+      "submittedAt": "2026-12-29T12:45:00.000Z",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "assignmentId": 6,
+      "userId": 1,
+      "content": "Em chọn chiến thắng Điện Biên Phủ và đã đọc bài giới thiệu của Bảo tàng Lịch sử quốc gia.",
+      "attachments": [],
+      "status": "returned",
+      "score": null,
+      "feedback": "Em bổ sung đường dẫn nguồn, thông tin đã đối chiếu và một câu hỏi cụ thể trước khi nộp lại nhé.",
+      "submittedAt": "2026-12-28T09:10:00.000Z",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "assignmentId": 1,
+      "userId": 4,
+      "content": "Thành công của Cách mạng tháng Tám gắn với chuẩn bị lực lượng và nắm thời cơ. Việt Minh góp phần đoàn kết các lực lượng yêu nước.",
+      "attachments": [],
+      "status": "submitted",
+      "score": null,
+      "feedback": "",
+      "submittedAt": "2026-12-29T14:30:00.000Z",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "assignmentId": 2,
+      "userId": 5,
+      "content": "Thắng lợi ngày 7/5/1954 tạo thế thuận lợi cho đàm phán; cần đặt trong tổng thể đấu tranh quân sự, chính trị, ngoại giao.",
+      "attachments": [],
+      "status": "graded",
+      "score": 9,
+      "feedback": "Lập luận có trọng tâm, tránh giải thích bằng một nguyên nhân đơn lẻ.",
+      "submittedAt": "2026-12-26T10:15:00.000Z",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "assignmentId": 4,
+      "userId": 6,
+      "content": "Hai mốc 1954 và 1975 thuộc bối cảnh khác nhau. Cần tìm hiểu các giai đoạn trung gian thay vì nối chúng bằng một nguyên nhân trực tiếp.",
+      "attachments": [],
+      "status": "submitted",
+      "score": null,
+      "feedback": "",
+      "submittedAt": "2026-12-30T03:00:00.000Z",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "name": "12A1",
+      "grade": 12,
+      "schoolYear": "2026 - 2027",
+      "teacherId": 2,
+      "description": "Cùng khám phá lịch sử Việt Nam.",
+      "code": "LS12A1",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "name": "11A2",
+      "grade": 11,
+      "schoolYear": "2026 - 2027",
+      "teacherId": 2,
+      "description": "Hiểu quá khứ, kết nối hiện tại.",
+      "code": "LS11A2",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "name": "10A1",
+      "grade": 10,
+      "schoolYear": "2026 - 2027",
+      "teacherId": 2,
+      "description": "Bắt đầu hành trình Lịch sử.",
+      "code": "LS10A1",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Hành trình giành độc lập",
+      "description": "Những bước chuẩn bị và mùa thu lịch sử năm 1945.",
+      "grade": 12,
+      "periodId": 3,
+      "classIds": [
+        1,
+        2
+      ],
+      "teacherId": 2,
+      "image": "/assets/photos/history-3.jpg",
+      "sequential": true,
+      "status": "published",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Những bước chuẩn bị",
+          "description": "Kết nối tổ chức lãnh đạo và mặt trận đoàn kết.",
+          "eventIds": [
+            2,
+            3
+          ],
+          "timelineId": 1
+        },
+        {
+          "id": 2,
+          "title": "Mùa thu độc lập",
+          "description": "Các mốc 19/8 và 2/9 trong tiến trình chung.",
+          "eventIds": [
+            4,
+            5
+          ],
+          "timelineId": 5
+        }
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "title": "Chiến thắng Điện Biên Phủ",
+      "description": "Bối cảnh quân sự và mặt trận ngoại giao năm 1954.",
+      "grade": 12,
+      "periodId": 4,
+      "classIds": [
+        1,
+        2
+      ],
+      "teacherId": 2,
+      "image": "/assets/photos/history-5.jpg",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Dấu mốc 7/5/1954",
+          "description": "Thời gian, địa điểm và ý nghĩa chiến thắng.",
+          "eventIds": [
+            6
+          ],
+          "timelineId": 3
+        },
+        {
+          "id": 2,
+          "title": "Từ chiến trường tới hội nghị",
+          "description": "Phân tích tác động quân sự – ngoại giao.",
+          "eventIds": [
+            6,
+            7
+          ],
+          "timelineId": 3
+        }
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "title": "Việt Nam qua những dấu mốc",
+      "description": "Bức tranh tổng quan từ năm 1858 đến 1975.",
+      "grade": 11,
+      "periodId": 1,
+      "classIds": [
+        1,
+        2,
+        3
+      ],
+      "teacherId": 2,
+      "image": "/assets/photos/history-1.jpg",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Từ 1858 đến 1945",
+          "description": "Đặt sự kiện lên trục thời gian.",
+          "eventIds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "timelineId": 2
+        },
+        {
+          "id": 2,
+          "title": "Từ 1945 đến 1975",
+          "description": "So sánh dấu mốc và bối cảnh.",
+          "eventIds": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "timelineId": 2
+        }
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "title": "Mùa Xuân thống nhất",
+      "description": "Tiếp cận dấu mốc 30/4/1975 qua bối cảnh và tư liệu.",
+      "grade": 12,
+      "periodId": 5,
+      "classIds": [
+        1
+      ],
+      "teacherId": 2,
+      "image": "/assets/photos/history-6.jpg",
+      "sequential": false,
+      "status": "published",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Bối cảnh sau Genève",
+          "description": "Phân biệt bối cảnh năm 1954 và giai đoạn sau.",
+          "eventIds": [
+            7
+          ],
+          "timelineId": 4
+        },
+        {
+          "id": 2,
+          "title": "Dấu mốc 30/4/1975",
+          "description": "Ý nghĩa thắng lợi và tiến trình thống nhất.",
+          "eventIds": [
+            8
+          ],
+          "timelineId": 4
+        }
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "title": "Khởi đầu hành trình lịch sử",
+      "description": "Làm quen cách đọc thẻ sự kiện và kiểm chứng nguồn.",
+      "grade": 10,
+      "periodId": 1,
+      "classIds": [
+        3
+      ],
+      "teacherId": 2,
+      "image": "/assets/photos/history-2.jpg",
+      "sequential": true,
+      "status": "published",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Thời gian và địa điểm",
+          "description": "Đọc các trường dữ liệu sự kiện.",
+          "eventIds": [
+            1
+          ],
+          "timelineId": 2
+        },
+        {
+          "id": 2,
+          "title": "Nguồn và diễn giải",
+          "description": "Tách thông tin với đánh giá ý nghĩa.",
+          "eventIds": [
+            1,
+            2
+          ],
+          "timelineId": 2
+        }
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "title": "Tư duy nhân quả trong Lịch sử",
+      "description": "Bản nháp: tiền đề, nguyên nhân và bối cảnh.",
+      "grade": 12,
+      "periodId": 3,
+      "classIds": [
+        1
+      ],
+      "teacherId": 2,
+      "image": "/assets/photos/history-4.jpg",
+      "sequential": false,
+      "status": "draft",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Không chỉ học thuộc mốc",
+          "description": "Phân biệt thời gian và quan hệ nhân quả.",
+          "eventIds": [
+            3,
+            4,
+            5
+          ],
+          "timelineId": 1
+        }
+      ],
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "enrollments": [
+    {
+      "id": 1,
+      "userId": 1,
+      "courseId": 1,
+      "completedLessonIds": [
+        1
+      ],
+      "lastLessonId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "courseId": 2,
+      "completedLessonIds": [
+        1,
+        2
+      ],
+      "lastLessonId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "courseId": 3,
+      "completedLessonIds": [],
+      "lastLessonId": 1,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "userId": 4,
+      "courseId": 1,
+      "completedLessonIds": [
+        1
+      ],
+      "lastLessonId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "userId": 5,
+      "courseId": 2,
+      "completedLessonIds": [
+        1
+      ],
+      "lastLessonId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "exams": [
+    {
+      "id": 1,
+      "title": "Ôn tập: Hành trình giành độc lập",
+      "description": "Kiểm tra dấu mốc tiêu biểu và cách liên hệ bối cảnh.",
+      "classIds": [
+        1,
+        2
+      ],
+      "teacherId": 2,
+      "periodId": 3,
+      "questionIds": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "duration": 15,
+      "dueDate": "2027-01-03T16:59:00.000Z",
+      "status": "published",
+      "showResult": true,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "title": "Dòng chảy lịch sử Việt Nam",
+      "description": "Tám câu hỏi từ năm 1858 đến năm 1975.",
+      "classIds": [
+        1,
+        2,
+        3
+      ],
+      "teacherId": 2,
+      "periodId": 1,
+      "questionIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "duration": 20,
+      "dueDate": "2027-01-06T16:59:00.000Z",
+      "status": "published",
+      "showResult": true,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "title": "Mùa thu năm 1945",
+      "description": "Nhận biết và liên hệ các mốc năm 1945.",
+      "classIds": [
+        1
+      ],
+      "teacherId": 2,
+      "periodId": 3,
+      "questionIds": [
+        3,
+        4,
+        5
+      ],
+      "duration": 10,
+      "dueDate": "2027-01-04T16:59:00.000Z",
+      "status": "draft",
+      "showResult": true,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Cùng hoàn thành hành trình giành độc lập",
+      "content": "Các em mở khóa học Hành trình giành độc lập, khám phá timeline và hoàn thành bài phân tích trước ngày 2/1. Đừng quên đọc giải thích sau mỗi câu quiz nhé.",
+      "classIds": [
+        1,
+        2
+      ],
+      "teacherId": 2,
+      "pinned": true,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "title": "Một mẹo nhỏ khi đọc sơ đồ nhân quả",
+      "content": "Đọc nhãn mũi tên và phần giải thích. Hai sự kiện trước – sau chưa đủ để kết luận quan hệ nguyên nhân trực tiếp.",
+      "classIds": [
+        1,
+        2,
+        3
+      ],
+      "teacherId": 2,
+      "pinned": false,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "title": "Bài Điện Biên Phủ đã có nhận xét",
+      "content": "Cô đã trả nhận xét cho các bài đã chấm. Các em vào Được giao → Đã nộp để xem góp ý và rút kinh nghiệm.",
+      "classIds": [
+        1,
+        2
+      ],
+      "teacherId": 2,
+      "pinned": false,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "materials": [
+    {
+      "id": 1,
+      "title": "Tư liệu: Mở đầu cuộc xâm lược năm 1858",
+      "description": "Đọc nguồn chính thống và đối chiếu thời gian, địa điểm, ý nghĩa sự kiện.",
+      "periodId": 1,
+      "teacherId": 2,
+      "type": "document",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/12567/ngay-1-9-1858-lien-quan-phap-tay-ban-nha-no-sung-vao-thanh-dja-nang.html",
+      "image": "/assets/photos/history-1.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "title": "Tư liệu: Đảng Cộng sản Việt Nam ra đời",
+      "description": "Đọc nguồn chính thống và đối chiếu thời gian, địa điểm, ý nghĩa sự kiện.",
+      "periodId": 2,
+      "teacherId": 2,
+      "type": "document",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/15722/ky-niem-84-nam-thanh-lap-djang-cong-san-viet-nam-3-2-1930-3-2-2014-con-dau-cua-djang-cong-san-djong-duong.html",
+      "image": "/assets/photos/history-2.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "title": "Tư liệu: Mặt trận Việt Minh",
+      "description": "Đọc nguồn chính thống và đối chiếu thời gian, địa điểm, ý nghĩa sự kiện.",
+      "periodId": 3,
+      "teacherId": 2,
+      "type": "document",
+      "url": "https://luutru.gov.vn/tin-tong-hop/chuong-trinh-viet-minh-van-kien-lich-su-quan-trong-gop-phan-lam-nen-thang-loi-cua-cach-mang-thang-tam-nam-1945.htm",
+      "image": "/assets/photos/history-3.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "title": "Tư liệu: Ngày Độc lập",
+      "description": "Đọc nguồn chính thống và đối chiếu thời gian, địa điểm, ý nghĩa sự kiện.",
+      "periodId": 4,
+      "teacherId": 2,
+      "type": "document",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/3097/18462/nguoi-thiet-ke-le-djai-djoc-lap-ngay-2-9-1945.html",
+      "image": "/assets/photos/history-4.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "title": "Tư liệu: Chiến thắng Điện Biên Phủ",
+      "description": "Đọc nguồn chính thống và đối chiếu thời gian, địa điểm, ý nghĩa sự kiện.",
+      "periodId": 4,
+      "teacherId": 2,
+      "type": "document",
+      "url": "https://baotanglichsu.vn/DataFiles/2024/08/News/Tieng%20Viet/1.8.2024/Thong%20bao%20Khoa%20hoc%20so%201%20nam%202024/004.pdf",
+      "image": "/assets/photos/history-5.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "title": "Tư liệu: Dấu mốc 30/4/1975",
+      "description": "Đọc nguồn chính thống và đối chiếu thời gian, địa điểm, ý nghĩa sự kiện.",
+      "periodId": 5,
+      "teacherId": 2,
+      "type": "document",
+      "url": "https://baotanglichsuquocgia.vn/vi/Articles/3097/14153/chien-dich-ho-chi-minh-lich-su-26-4-30-4-1975.html",
+      "image": "/assets/photos/history-6.jpg",
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Bài làm của bạn đã được chấm",
+      "message": "Bài Điện Biên Phủ đã có điểm và nhận xét.",
+      "href": "student-submission.html?assignment=2",
+      "read": false,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Một hành trình đang chờ bạn",
+      "message": "Tiếp tục bài Mùa thu độc lập trong khóa Hành trình giành độc lập.",
+      "href": "student-courses.html?course=1",
+      "read": false,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "Nhớ bổ sung bài tư liệu",
+      "message": "Giáo viên đã góp ý để bạn hoàn thiện và nộp lại.",
+      "href": "student-submission.html?assignment=6",
+      "read": true,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "title": "Có bài nộp đang chờ chấm",
+      "message": "Mở danh sách bài nộp để phản hồi học sinh.",
+      "href": "teacher-assignment.html",
+      "read": false,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "title": "Không gian học tập đã sẵn sàng",
+      "message": "Dữ liệu mẫu Lịch sử đã được khởi tạo.",
+      "href": "admin-dashboard.html",
+      "read": false,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "progress": [
+    {
+      "id": 1,
+      "userId": 1,
+      "eventId": 2,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "eventId": 3,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "eventId": 4,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "eventId": 6,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 5,
+      "userId": 4,
+      "eventId": 3,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": 6,
+      "userId": 5,
+      "eventId": 6,
+      "createdAt": "2026-12-20T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:00:00.000Z",
+      "archived": false
+    }
+  ],
+  "settings": {
+    "appName": "Sử Ký Ngày Nay",
+    "subject": "Lịch sử",
+    "schoolYear": "2026 - 2027",
+    "dark": false
+  },
+  "metadata": {
+    "sampleData": true,
+    "note": "Tài khoản, lớp và bài nộp là dữ liệu mô phỏng. Hình SVG là minh họa. Quan hệ lịch sử thể hiện một số tiền đề hoặc bối cảnh, không phải nguyên nhân duy nhất.",
+    "sources": [
+      {
+        "key": "danang",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/12567/ngay-1-9-1858-lien-quan-phap-tay-ban-nha-no-sung-vao-thanh-dja-nang.html"
+      },
+      {
+        "key": "party",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/15722/ky-niem-84-nam-thanh-lap-djang-cong-san-viet-nam-3-2-1930-3-2-2014-con-dau-cua-djang-cong-san-djong-duong.html"
+      },
+      {
+        "key": "vietminh",
+        "url": "https://luutru.gov.vn/tin-tong-hop/chuong-trinh-viet-minh-van-kien-lich-su-quan-trong-gop-phan-lam-nen-thang-loi-cua-cach-mang-thang-tam-nam-1945.htm"
+      },
+      {
+        "key": "august",
+        "url": "https://baotanglichsu.vn/VI/Articles/3096/71018/ky-niem-74-nam-cach-mang-thang-tam-thanh-cong-19-8-1945-19-8-2019-tu-ve-ha-noi-trong-nhung-ngay-thang-tam-lich-su.html"
+      },
+      {
+        "key": "independence",
+        "url": "https://baotanglichsuquocgia.vn/vi/Articles/3097/18462/nguoi-thiet-ke-le-djai-djoc-lap-ngay-2-9-1945.html"
+      },
+      {
+        "key": "dienbien",
+        "url": "https://baotanglichsu.vn/DataFiles/2024/08/News/Tieng%20Viet/1.8.2024/Thong%20bao%20Khoa%20hoc%20so%201%20nam%202024/004.pdf"
+      },
+      {
+        "key": "geneva",
+        "url": "https://luutru.gov.vn/hiep-dinh-gionevo-va-loi-keu-goi-ngay-22-7-1954-cua-chu-tich-ho-chi-minh-sau-khi-hiep-dinh-gionevo-duoc-ky-ket.htm"
+      },
+      {
+        "key": "liberation",
+        "url": "https://baotanglichsuquocgia.vn/vi/Articles/3097/14153/chien-dich-ho-chi-minh-lich-su-26-4-30-4-1975.html"
+      }
+    ]
+  }
+}
